@@ -2,7 +2,11 @@
 
 Compare the real monthly cost of dorms you have already found. For Android and the web. It works offline and has no account.
 
-**Try it:** https://asoraledecnal.github.io/dorm-finder/
+**Website:** https://asoraledecnal.github.io/dorm-finder/  
+**Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases)  
+**Help:** [user guide](docs/user-guide.md)
+
+![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
 Status: 0.9.0, a test version. The automated tests pass. Tests on a real phone and with students are not done yet.
 
@@ -35,11 +39,47 @@ Use `tool/build_web.py`, not `flutter build web`. It adds the file list that off
 
 Test builds with 20 sample dorms, or where every save fails, are in `lib/dev/main_test_build.dart`.
 
+## How it works
+
+    screens -> logic (input rules, cost, sorting)
+       |
+       +---> photo service (resize, remove hidden data)
+       |          |
+       +----------+--> repository -> SQLite on the device or in the browser
+
+There is no server. Money is stored as whole centavos, so totals are exact. Deleting a dorm also deletes its costs, photos
+and answers.
+
+| Folder | Contents |
+|---|---|
+| `lib/logic/` | Input rules, cost calculation, sorting and checklist items |
+| `lib/data/` | Database tables and the repository |
+| `lib/photos/` | Photo picker and cleaning |
+| `lib/screens/` | All screens |
+| `web/` | Offline support (`sw.js`, `offline.js`) and the browser database files |
+| `test/` | Automated tests |
+
 ## Documents
 
-Claude agents in an [n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle) wrote the brief, requirements, design and test plan in `docs/`. They still mention Windows. The project owner removed it at the design approval, so this app is for Android and the web only.
+| Document | Written by |
+|---|---|
+| [User guide](docs/user-guide.md) | Claude Code |
+| [Project brief](docs/1-project-brief.md) | Claude agents in n8n |
+| [Requirements](docs/2-requirements.md) | Claude agents in n8n |
+| [Design](docs/3-design.md) | Claude agents in n8n |
+| [Test plan](docs/4-test-plan.md) | Claude agents in n8n |
+| [Test results](docs/5-test-results.md) | Claude Code |
+
+The agents ran in [this n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle). They also wrote starter code for
+adding a dorm and its cost. The rest was built with Claude Code. The project owner chose the project, approved the design
+and removed Windows. The agents' documents still mention Windows.
 
 Changes from the design:
 
 - A fifth small table remembers which dorm an open camera belongs to, so a photo is not lost if Android closes the app.
 - The website's security policy is in `index.html`, so it works on hosts that do not allow custom headers.
+
+## Licences
+
+Noto Sans is under the SIL Open Font License (`assets/fonts/OFL.txt`). The app lists all package licences under **About and
+privacy**.
