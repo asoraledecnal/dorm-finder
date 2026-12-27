@@ -3,20 +3,38 @@ import 'package:material_ui/material_ui.dart';
 
 import 'compare_screen.dart';
 
-const appVersion = '0.9.1';
+const appVersion = '0.10.0';
 
 /// The privacy notice and data loss warnings (FR-19).
 const aboutSections = [
   (
     'What this app does',
-    'It compares dorms you have already found. It does not search for '
-        'listings. Real monthly cost = rent + water + electricity + Wi-Fi + '
+    'It finds dorms near a school, workplace or area, and compares the ones '
+        'you save. Real monthly cost = rent + water + electricity + Wi-Fi + '
         'monthly fare. The deposit is separate.',
+  ),
+  (
+    'Where the dorm list comes from',
+    'OpenStreetMap, a map that volunteers write. © OpenStreetMap '
+        'contributors, under the Open Database License (ODbL). It has no '
+        'prices. Many dorms are missing, and some entries can be wrong or '
+        'old. Dorm Finder does not check or recommend any dorm.',
+  ),
+  (
+    'Your location',
+    'The app reads it only when you tap "Dorms near me". It is used on this '
+        'device to sort the list, and the position is not saved. Your phone or '
+        'browser finds the position, and its maker may receive data for that. '
+        'If you then open the map, the map server can tell which area you '
+        'look at.',
   ),
   (
     'What is stored',
     'Dorm details, photos, notes and checklists. Location data is removed '
-        'from saved photos. Your original photos do not change.',
+        'from saved photos. Your original photos do not change. Map pictures '
+        'you have seen are kept for a while so they load faster. They can '
+        'show which area you looked at. Clear the app cache or browser cache '
+        'to remove them.',
   ),
   (
     'Where it is stored',
@@ -25,8 +43,10 @@ const aboutSections = [
   ),
   (
     'Who receives it',
-    'Nobody receives it through this app. There is no account, no ads and no '
-        'tracking.',
+    'Nobody receives your saved dorms through this app. There is no account, '
+        'no ads and no tracking. The search works on this device. The map '
+        'loads its pictures from OpenStreetMap, which sees your IP address '
+        'and the area shown. Links open other apps with their own rules.',
   ),
   (
     'You can lose this data',
@@ -56,7 +76,10 @@ const aboutSections = [
 ];
 
 class AboutScreen extends StatelessWidget {
-  const AboutScreen({super.key});
+  const AboutScreen({super.key, this.dataDate});
+
+  /// The day the dorm list was downloaded.
+  final String? dataDate;
 
   @override
   Widget build(BuildContext context) {
@@ -78,7 +101,8 @@ class AboutScreen extends StatelessWidget {
                     Text(text),
                     const SizedBox(height: 16),
                   ],
-                  const Text('Dorm Finder $appVersion'),
+                  const Text('Dorm Finder $appVersion (test version)'),
+                  if (dataDate != null) Text('Dorm list from $dataDate'),
                   if (kIsWeb) const OfflineStatus(),
                   const SizedBox(height: 8),
                   OutlinedButton(

@@ -26,7 +26,8 @@ abstract class DormRepository {
 
   Stream<List<DormPhoto>> watchPhotos(int dormId);
 
-  /// Saves the dorm and its costs together. Returns the new dorm ID.
+  /// Saves the dorm and its costs together. Returns the dorm ID. A dorm from
+  /// the search list is saved once: a second save returns the first ID.
   Future<int> addDorm(DormDraft draft);
 
   Future<void> updateDorm(int id, DormDraft draft);
@@ -96,12 +97,21 @@ class DriftDormRepository implements DormRepository {
   @override
   Future<int> addDorm(DormDraft draft) {
     return _db.transaction(() async {
+      if (draft.listingId case final listingId?) {
+        // Another tab may have saved it already.
+        final saved = await (_db.select(
+          _db.dorms,
+        )..where((row) => row.listingId.equals(listingId))).get();
+        if (saved.isNotEmpty) return saved.first.id;
+      }
       final id = await _db
           .into(_db.dorms)
           .insert(
             DormsCompanion.insert(
               name: draft.name,
               travelMinutes: Value(draft.travelMinutes),
+              notes: Value(draft.notes),
+              listingId: Value(draft.listingId),
             ),
           );
       await _insertCosts(id, draft.costs);
@@ -250,6 +260,7 @@ class DriftDormRepository implements DormRepository {
           status: row.status,
           costs: costsByDorm[row.id]!,
           notes: row.notes,
+          listingId: row.listingId,
         ),
     ];
   }

@@ -19,6 +19,9 @@ class Dorms extends Table {
       textEnum<DormStatus>().withDefault(const Constant('newDorm'))();
   DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
 
+  /// The search list entry this dorm came from (version 2).
+  TextColumn get listingId => text().nullable()();
+
   @override
   List<String> get customConstraints => [
     'CHECK (travel_minutes IS NULL OR travel_minutes BETWEEN 0 AND 600)',
@@ -86,11 +89,14 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase(super.executor);
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onCreate: (migrator) => migrator.createAll(),
+    onUpgrade: (migrator, from, to) async {
+      if (from < 2) await migrator.addColumn(dorms, dorms.listingId);
+    },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
       await customStatement('PRAGMA secure_delete = ON');

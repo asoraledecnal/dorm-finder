@@ -1,6 +1,6 @@
 # Why there is a version for older Android phones
 
-Dorm Finder 0.9.1 runs on Android 7 and later. Version 0.9.0 needed Android 10 and a 64-bit phone.
+Dorm Finder 0.9.1 and later run on Android 7 and later. Version 0.9.0 needed Android 10 and a 64-bit phone.
 
 ## What happened
 
@@ -58,5 +58,5 @@ flutter build apk --release --target-platform android-arm,android-arm64
 
 ## Install it
 
-Get `dorm-finder-0.9.1.apk` from the [0.9.1 release](https://github.com/asoraledecnal/dorm-finder/releases/tag/v0.9.1) and
+Get the newest APK from the [releases page](https://github.com/asoraledecnal/dorm-finder/releases) and
 follow the [user guide](../docs/user-guide.md).

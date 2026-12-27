@@ -3,9 +3,9 @@
   "short_name": "Dorm Finder",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#00695C",
-  "theme_color": "#00695C",
-  "description": "Compare the real monthly cost of dorms you have found.",
+  "background_color": "#A8482C",
+  "theme_color": "#A8482C",
+  "description": "Find dorms near your school or work, and compare their real monthly cost.",
   "prefer_related_applications": false,
   "icons": [
     {

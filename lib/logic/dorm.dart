@@ -46,11 +46,17 @@ class DormDraft {
     required this.name,
     this.travelMinutes,
     this.costs = const {},
+    this.notes = '',
+    this.listingId,
   });
 
   final String name;
   final int? travelMinutes;
   final Map<CostType, Cost> costs;
+
+  /// Used only for a new dorm. An edit does not change these two.
+  final String notes;
+  final String? listingId;
 }
 
 class Dorm {
@@ -61,6 +67,7 @@ class Dorm {
     required this.status,
     required this.costs,
     this.notes = '',
+    this.listingId,
   });
 
   final int id;
@@ -69,4 +76,7 @@ class Dorm {
   final DormStatus status;
   final Map<CostType, Cost> costs;
   final String notes;
+
+  /// The search list entry this came from. Null if typed in by hand.
+  final String? listingId;
 }

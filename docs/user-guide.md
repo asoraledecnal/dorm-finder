@@ -16,16 +16,35 @@ incomplete. Check the Android version, then download the file again.
 **This is a test version.** It is signed with a test key. A later version signed with the final key cannot update it. You
 would have to remove the test version first, and that deletes its data.
 
-To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.9.1.apk`
+To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.10.0.apk`
 
 ## Use the website
 
 Open https://asoraledecnal.github.io/dorm-finder/. The website and the Android app keep separate data.
 
-The website also works offline. Wait until the first screen says **Ready for offline use**. That message shows while the
-list is empty, and always in **About and privacy** (the **i** button).
+The website also works offline. Wait until the first screen says **Ready for offline use**. That message is in
+**About and privacy** (the **i** button). The map always needs internet.
 
-## Add a dorm
+## Find a dorm
+
+1. On **Search**, type a school, OJT place, city or barangay. Short names such as `PUP`, `UPLB` or `MOA` work. Tap the right
+   place in the list.
+2. Or tap **Dorms near me** and allow location. If your location is only approximate, the app says so.
+3. Choose a distance: 2, 5, 10 or 25 km. The nearest dorm comes first. Distances are straight lines, so the trip is longer.
+4. Tap **Map** to see them on a map. Move the map and tap **Search this area** to look somewhere else. If pins cover each
+   other, tap one to choose from a list.
+5. Tap a dorm for its address, directions, and phone number if there is one.
+6. Tap **Save this dorm**. Then open it in **Saved** to add its price, photos and notes.
+
+If your OJT place is not in the list, search for its barangay or city.
+
+**The list has no prices, and nobody has checked the dorms.** It comes from OpenStreetMap, which volunteers write. Call or
+visit first. Never send a deposit for a room you have not seen.
+
+## Add a dorm yourself
+
+Open **Saved** first.
+
 
 1. Tap **Add dorm** and enter a name. Only the name is required.
 2. Enter the monthly costs. For each cost, choose one:
@@ -64,7 +83,9 @@ to leave out rejected dorms. Wide screens show a table.
 
 ## Your data
 
-- It stays on your device or in your browser. Nobody receives it through the app.
+- It stays on your device or in your browser. Nobody receives your saved dorms through the app.
+- Your position is used on the device to sort the list, and is not saved. If you open the map, OpenStreetMap can see your IP
+  address and the area shown. Links open other apps with their own rules.
 - It is not backed up. You lose it if you lose the device, remove the app or clear the browser data.
 - It is not separately encrypted, so use a screen lock.
 - GPS and other hidden data are removed from saved photos. Your original photos do not change.
@@ -76,4 +97,7 @@ to leave out rejected dorms. Wide screens show a table.
 |---|---|
 | The website stays blank | Wait 15 seconds, then reload. The first visit downloads about 14 MB |
 | "This photo could not be read" | Choose a JPG or PNG. Some phones save HEIC, which does not work |
+| No dorms near your school | Try a wider distance. The list is not complete, so also ask around |
+| Location does not work | Turn on location, allow it for the app, or search for a place instead |
+| The map is blank | The map needs internet. The list works without it |
 | "Could not save" | Your text is still there. Free some storage and try again |

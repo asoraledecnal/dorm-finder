@@ -4,10 +4,10 @@
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
-  <!-- Only this site's own files may load, and no data can be sent elsewhere. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <!-- Only this site's own files and OpenStreetMap map pictures may load. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org; connect-src 'self' data: blob: https://tile.openstreetmap.org; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Compare the real monthly cost of dorms you have found. Free, offline, no account.">
+  <meta name="description" content="Find dorms near your school or OJT in the Philippines, and compare their real monthly cost. Free, no account.">
 
 
   <meta name="mobile-web-app-capable" content="yes">

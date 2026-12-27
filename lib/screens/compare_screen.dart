@@ -19,10 +19,14 @@ class CompareScreen extends StatefulWidget {
     super.key,
     required this.repository,
     required this.photos,
+    required this.onSearch,
   });
 
   final DormRepository repository;
   final PhotoService photos;
+
+  /// Opens the Search tab.
+  final VoidCallback onSearch;
 
   @override
   State<CompareScreen> createState() => _CompareScreenState();
@@ -77,7 +81,7 @@ class _CompareScreenState extends State<CompareScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Dorm Finder'),
+        title: const Text('Saved dorms'),
         actions: [
           IconButton(
             tooltip: 'About and privacy',
@@ -107,9 +111,10 @@ class _CompareScreenState extends State<CompareScreen> {
               return const Center(child: CircularProgressIndicator());
             }
             if (all.isEmpty) {
-              return const _Message(
-                'Compare dorms you have already found. '
-                'This app does not search for listings.',
+              return _Message(
+                'No saved dorms yet. Save one from Search, or add one you '
+                'already know. Then compare the real monthly cost.',
+                onSearch: widget.onSearch,
               );
             }
             final dorms = sortDorms(all, _sort, hideRejected: _hideRejected);
@@ -174,9 +179,10 @@ class _CompareScreenState extends State<CompareScreen> {
 }
 
 class _Message extends StatelessWidget {
-  const _Message(this.text);
+  const _Message(this.text, {this.onSearch});
 
   final String text;
+  final VoidCallback? onSearch;
 
   @override
   Widget build(BuildContext context) {
@@ -196,6 +202,15 @@ class _Message extends StatelessWidget {
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyLarge,
             ),
+            if (onSearch != null) ...[
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                key: const Key('go_to_search'),
+                onPressed: onSearch,
+                icon: const Icon(Icons.search),
+                label: const Text('Search for dorms'),
+              ),
+            ],
             if (kIsWeb) const OfflineStatus(),
           ],
         ),

@@ -2,29 +2,38 @@ import 'package:material_ui/material_ui.dart';
 
 import 'data/dorm_repository.dart';
 import 'photos/photo_service.dart';
-import 'screens/compare_screen.dart';
+import 'screens/home_screen.dart';
+import 'search/directory.dart';
+import 'search/locator.dart';
+import 'theme.dart';
 
 class DormFinderApp extends StatelessWidget {
-  DormFinderApp({super.key, required this.repository, PhotoPicker? picker})
-    : photos = PhotoService(repository, picker ?? PhotoPicker());
+  DormFinderApp({
+    super.key,
+    required this.repository,
+    PhotoPicker? picker,
+    this.locator = const Locator(),
+    this.loadDirectory = Directory.load,
+  }) : photos = PhotoService(repository, picker ?? PhotoPicker());
 
   final DormRepository repository;
   final PhotoService photos;
-
-  ThemeData _theme(Brightness brightness) => ThemeData(
-    colorSchemeSeed: const Color(0xFF00695C),
-    brightness: brightness,
-    fontFamily: 'NotoSans',
-  );
+  final Locator locator;
+  final Future<Directory> Function() loadDirectory;
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Dorm Finder',
       debugShowCheckedModeBanner: false,
-      theme: _theme(Brightness.light),
-      darkTheme: _theme(Brightness.dark),
-      home: CompareScreen(repository: repository, photos: photos),
+      theme: homeTheme(Brightness.light),
+      darkTheme: homeTheme(Brightness.dark),
+      home: HomeScreen(
+        repository: repository,
+        photos: photos,
+        locator: locator,
+        loadDirectory: loadDirectory,
+      ),
     );
   }
 }

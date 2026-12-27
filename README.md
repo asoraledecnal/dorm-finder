@@ -1,6 +1,7 @@
 # Dorm Finder
 
-Compare the real monthly cost of dorms you have already found. For Android and the web. It works offline and has no account.
+Find dorms near your school, OJT place or area in the Philippines, then compare their real monthly cost. For Android and
+the web. No account.
 
 **Website:** https://asoraledecnal.github.io/dorm-finder/  
 **Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases) for Android 7 or later ([why older phones are supported](older-android/README.md))  
@@ -8,12 +9,19 @@ Compare the real monthly cost of dorms you have already found. For Android and t
 
 ![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
-Status: 0.9.1, a test version. The website is still 0.9.0, with the same features. The automated tests pass. Tests on a real phone and with students are not done yet.
+Status: 0.10.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
 
 **Real monthly cost = rent + water + electricity + Wi-Fi + monthly fare.** The deposit is shown separately.
 
+**The dorm list has no prices yet.** It has 760 dorms and boarding houses from OpenStreetMap. Many dorms are missing, and
+entries can be old or wrong.
+
 ## Features
 
+- Search by school, workplace, city or barangay. Short names such as PUP and UPLB work. The search works offline.
+- Find dorms near you with GPS. The app reads the location only when you tap the button.
+- See the results nearest first, as a list or on a map. The map needs internet.
+- Save a dorm, then add its price to compare it.
 - Add a dorm with rent, bills, fare, deposit and travel time. A cost can be unknown, included in rent or an estimate.
 - Add up to 5 photos and notes from a visit. GPS and other hidden data are removed from saved photos.
 - Answer a checklist of 10 safety and house rule items.
@@ -47,11 +55,16 @@ Test builds with 20 sample dorms, or where every save fails, are in `lib/dev/mai
        |          |
        +----------+--> repository -> SQLite on the device or in the browser
 
+The search reads two lists inside the app, made from OpenStreetMap by `tool/fetch_places.py`. The only thing loaded from the
+internet is the map pictures.
+
 There is no server. Money is stored as whole centavos, so totals are exact. Deleting a dorm also deletes its costs, photos
 and answers.
 
 | Folder | Contents |
 |---|---|
+| `lib/search/` | Search, distance and GPS |
+| `assets/data/` | The dorm and place lists, with their [licence](assets/data/README.md) |
 | `lib/logic/` | Input rules, cost calculation, sorting and checklist items |
 | `lib/data/` | Database tables and the repository |
 | `lib/photos/` | Photo picker and cleaning |
@@ -81,7 +94,19 @@ Changes from the design:
 - A fifth small table remembers which dorm an open camera belongs to, so a photo is not lost if Android closes the app.
 - The website's security policy is in `index.html`, so it works on hosts that do not allow custom headers.
 
+- The app now searches for dorms (0.10.0). The agents' requirements ruled that out for the first version.
+- The app now uses the internet for the map, and location for "Dorms near me".
+
+## Before many people use it
+
+- The map uses OpenStreetMap's own servers. Their [tile policy](https://operations.osmfoundation.org/policies/tiles/) allows
+  light use only, so a public launch needs another map provider.
+- To report a wrong dorm or ask for a removal, open an [issue](https://github.com/asoraledecnal/dorm-finder/issues).
+
 ## Licences
+
+The dorm and place data is © OpenStreetMap contributors, under the
+[Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 
 Noto Sans is under the SIL Open Font License (`assets/fonts/OFL.txt`). The app lists all package licences under **About and
 privacy**.

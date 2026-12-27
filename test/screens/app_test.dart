@@ -4,6 +4,7 @@ import 'package:dorm_finder/data/dorm_repository.dart';
 import 'package:dorm_finder/dev/main_test_build.dart' show FailingRepository;
 import 'package:dorm_finder/logic/dorm.dart';
 import 'package:dorm_finder/photos/photo_service.dart';
+import 'package:dorm_finder/search/directory.dart';
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:image/image.dart' as img;
@@ -63,8 +64,12 @@ Future<void> start(
     DormFinderApp(
       repository: using ?? repository,
       picker: picker ?? FakePicker(),
+      loadDirectory: () async =>
+          const Directory(dorms: [], places: [], date: '2026-12-27'),
     ),
   );
+  await tester.pumpAndSettle();
+  await tester.tap(find.text('Saved'));
   await tester.pumpAndSettle();
   // Close the app before the database, so no database timer is left.
   addTearDown(() async {
@@ -104,19 +109,21 @@ void main() {
 
   testWidgets('FR-18 and FR-19 first screen and About', (tester) async {
     await start(tester);
-    expect(find.textContaining('does not search'), findsOneWidget);
-    await tester.tap(find.byTooltip('About and privacy'));
+    expect(find.textContaining('No saved dorms yet'), findsOneWidget);
+    await tester.tap(find.byTooltip('About and privacy').last);
     await tester.pumpAndSettle();
     for (final text in [
       'Dorm details, photos, notes and checklists',
       'Only on this device',
       'does not sync',
-      'Nobody receives it',
+      'Nobody receives your saved dorms',
       'It is lost if you lose the device',
       'Delete a dorm in the app',
       'Ask before you take photos',
       'not separately encrypted',
       'IP addresses',
+      'only when you tap',
+      'Open Database License',
     ]) {
       expect(find.textContaining(text), findsOneWidget, reason: text);
     }
@@ -190,7 +197,7 @@ void main() {
     expect(find.text('₱6,500 · estimate'), findsOneWidget);
     await tapKey(tester, 'delete_dorm');
     await tapText(tester, 'Delete');
-    expect(find.textContaining('does not search'), findsOneWidget);
+    expect(find.textContaining('No saved dorms yet'), findsOneWidget);
   });
 
   testWidgets('FR-9 notes save, and leaving asks first', (tester) async {
@@ -347,7 +354,7 @@ void main() {
     await tapText(tester, 'Cancel');
     await tester.pageBack();
     await tester.pumpAndSettle();
-    await tester.tap(find.byTooltip('About and privacy'));
+    await tester.tap(find.byTooltip('About and privacy').last);
     await tester.pumpAndSettle();
     await tester.pageBack();
     await tester.pumpAndSettle();

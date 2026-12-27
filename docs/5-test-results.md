@@ -1,12 +1,65 @@
-# Test results, version 0.9.1
+# Test results
+
+**Release decision: not ready for 1.0.0.** Tests on a real phone and with students are not done.
+
+## Version 0.10.0
+
+Checked December 27, 2026. 113 of 113 automated tests pass, and `flutter analyze` finds no problems.
+
+| New automated tests | |
+|---|---|
+| Search ranking on the real data | 26 things students type, such as UST, ADMU, PGH, MOA and "St Louis University" |
+| Data quality | No jails, roads or offices as dorms. No phone numbers in names. All points are in the Philippines |
+| Distance | Nearest first, and only within the chosen distance |
+| GPS | Read only on tap. Every failure is explained. A late answer does not replace a newer search |
+| Map | Credit is visible, pins that overlap open a list, and no internet does not break it |
+| Saving | Saved once only. Dorms saved in 0.9 are kept |
+| Screens | 360 px wide with 200% text, contrast and touch size, light and dark |
+
+### Reviews
+
+Three Claude agents with separate roles reviewed the version before release: a tester, a security reviewer and a designer.
+
+| Found | Fixed |
+|---|---|
+| Jails, roads and offices were listed as dorms | Yes. 760 dorms are left from 787 |
+| Common short names such as ADMU, PGH and MOA failed | Yes |
+| Results opened scrolled down | Yes |
+| Wrong city beside some places in Metro Manila | Yes, with the real city borders |
+| Private places, and names of private people, were in the data | Yes, removed |
+| Map controls were off the screen, and pins covered each other | Yes |
+| The privacy text left out the map cache and the location provider | Yes |
+| Map pictures could fill 1 GB of the phone | Yes, limited to 60 MB |
+| The map address cannot change without an app update | No. Needed before a public launch |
+
+### Website in desktop Chrome, phone size
+
+| Check | Result |
+|---|---|
+| Search, GPS with a test position, map and dorm page | Pass |
+| Location refused | Pass, with a message |
+| Search uses no other server. The map loads only from OpenStreetMap | Pass |
+| Reload with the server off | Pass, on a local copy |
+
+### Android APK, inspected but not run
+
+It allows Android 7 or later, on 32-bit and 64-bit ARM. It asks for internet and location only.
+
+### Not done
+
+- Any test on a real phone, including GPS, the map, calls, directions and speed
+- Whether each listed dorm still exists or its phone number works
+- Other browsers and screen readers
+- The test with 5 students
+
+---
+
+## Version 0.9.1
 
 Checked December 26 and 27, 2026. The automated tests and the APK checks are for 0.9.1. The line coverage and the Chrome
 tests are from 0.9.0, which has the same app code except for the version number.
 
-**Release decision: not ready for 1.0.0.** The automated and Chrome tests pass. Tests on a real phone and with students are
-not done.
-
-## Automated tests
+### Automated tests
 
 64 of 64 pass. `flutter analyze` finds no problems. Line coverage was 91.4%, without generated code and test builds.
 
@@ -21,7 +74,7 @@ not done.
 
 The screen tests use a simulated photo picker.
 
-## Website in desktop Chrome
+### Website in desktop Chrome
 
 | Check | Result |
 |---|---|
@@ -34,7 +87,7 @@ The screen tests use a simulated photo picker.
 The public website passed the same checks, except the offline one. A second run there timed out because the connection to
 GitHub Pages was slow.
 
-## Android APK, inspected but not run
+### Android APK, inspected but not run
 
 | Check | Result |
 |---|---|
@@ -45,7 +98,7 @@ GitHub Pages was slow.
 
 Version 0.9.0 did not install on an old phone. See [older Android phones](../older-android/README.md).
 
-## Not done
+### Not done
 
 - Any test on a real Android phone, including the camera, speed, restart and restore (F-32, P-01, P-02, S-05)
 - The test with 5 students (NFR-5)
