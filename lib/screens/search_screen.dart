@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../data/dorm_repository.dart';
@@ -7,9 +9,12 @@ import '../photos/photo_service.dart';
 import '../search/directory.dart';
 import '../search/locator.dart';
 import 'about_screen.dart';
+import 'city_lights.dart';
+import 'city_photos.dart';
 import 'company_screen.dart';
 import 'dorm_map.dart';
 import 'listed_dorm_screen.dart';
+import 'page_layout.dart';
 import 'saved_company_screen.dart';
 
 const radiusChoices = [2.0, 5.0, 10.0, 25.0];
@@ -20,15 +25,15 @@ const _pageSize = 20;
 /// More pins than this are slow on old phones.
 const _maxPins = 150;
 
-const _startTowns = [
-  'Manila',
-  'Quezon City',
-  'Los Baños',
-  'Baguio',
-  'Cebu City',
-  'Iloilo City',
-  'Davao City',
-];
+const _startTowns = {
+  'Manila': Scene.city,
+  'Quezon City': Scene.city,
+  'Baguio': Scene.mountains,
+  'Los Baños': Scene.campus,
+  'Cebu City': Scene.sea,
+  'Davao City': Scene.city,
+  'Iloilo City': Scene.sea,
+};
 
 /// A search that another screen asks for. A null place keeps the search as is.
 typedef SearchRequest = ({
@@ -75,7 +80,7 @@ class _SearchScreenState extends State<SearchScreen> {
   bool _loadFailed = false;
 
   /// The point to search around, and what to call it.
-  ({GeoPoint point, String name, double? accuracy})? _around;
+  ({GeoPoint point, String name, String from, double? accuracy})? _around;
   double _radius = 5;
   bool _showMap = false;
 
@@ -116,6 +121,7 @@ class _SearchScreenState extends State<SearchScreen> {
     GeoPoint point,
     String name, {
     String? text,
+    bool isTown = false,
     double? accuracy,
   }) {
     _focus.unfocus();
@@ -123,7 +129,13 @@ class _SearchScreenState extends State<SearchScreen> {
     if (_scroll.hasClients) _scroll.jumpTo(0);
     setState(() {
       _text.text = text ?? '';
-      _around = (point: point, name: name, accuracy: accuracy);
+      _around = (
+        point: point,
+        name: name,
+        // A town is wide. Say which point the distances start from.
+        from: isTown ? 'the center of $name' : name,
+        accuracy: accuracy,
+      );
       _shown = _pageSize;
       _problem = null;
     });
@@ -137,7 +149,12 @@ class _SearchScreenState extends State<SearchScreen> {
         _field = wish.field;
       }
     }
-    _searchAround(place.point, place.name, text: place.name);
+    _searchAround(
+      place.point,
+      place.name,
+      text: place.name,
+      isTown: place.kind == PlaceKind.town || place.kind == PlaceKind.area,
+    );
   }
 
   void _switchTo({required bool companies}) => setState(() {
@@ -212,7 +229,7 @@ class _SearchScreenState extends State<SearchScreen> {
     // Fixed now. The search can change while the page is open.
     final distance = km == null || _around == null
         ? null
-        : '${distanceText(km)} from ${_around!.name}';
+        : '${distanceText(km)} from ${_around!.from}';
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => ListedDormScreen(
@@ -233,7 +250,7 @@ class _SearchScreenState extends State<SearchScreen> {
       MaterialPageRoute<void>(
         builder: (_) => CompanyScreen(
           company: company,
-          distance: '${distanceText(km)} from ${_around!.name}',
+          distance: '${distanceText(km)} from ${_around!.from}',
           dormCount: dormsNear(directory.dorms, company.point, _radius).length,
           radiusKm: _radius,
           dataDate: directory.date,
@@ -314,7 +331,7 @@ class _SearchScreenState extends State<SearchScreen> {
 
   Widget _middle(List<Widget> children) => Center(
     child: ConstrainedBox(
-      constraints: const BoxConstraints(maxWidth: 760),
+      constraints: const BoxConstraints(maxWidth: pageWidth),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
         child: Column(
@@ -328,103 +345,153 @@ class _SearchScreenState extends State<SearchScreen> {
   Widget _header({required bool compact}) {
     final theme = Theme.of(context);
     final colors = theme.colorScheme;
-    return Container(
-      decoration: BoxDecoration(
-        color: colors.primaryContainer,
-        borderRadius: const BorderRadius.vertical(bottom: Radius.circular(28)),
-      ),
-      child: SafeArea(
-        bottom: false,
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 760),
-            child: Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Row(
-                    children: [
-                      Icon(Icons.cottage, color: colors.primary),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(
-                          'Dorm & Internship Finder',
-                          style: theme.textTheme.titleLarge?.copyWith(
-                            color: colors.onPrimaryContainer,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
-                      IconButton(
-                        tooltip: 'About and privacy',
-                        icon: const Icon(Icons.info_outline),
-                        color: colors.onPrimaryContainer,
-                        onPressed: () => Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: (_) =>
-                                AboutScreen(dataDate: _directory?.date),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  if (!compact) ...[
-                    const SizedBox(height: 12),
-                    Text(
-                      _companies
-                          ? 'Find a company for your internship or OJT'
-                          : 'Find a dorm near your school or work',
-                      style: theme.textTheme.headlineSmall?.copyWith(
-                        color: colors.onPrimaryContainer,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  ],
-                  const SizedBox(height: 12),
-                  Row(
-                    children: [
-                      Expanded(child: _searchField(colors)),
-                      if (compact) ...[
-                        const SizedBox(width: 8),
-                        IconButton.filledTonal(
-                          key: const Key('near_me'),
-                          tooltip: _locating ? 'Finding you...' : _nearMeText,
-                          style: IconButton.styleFrom(
-                            backgroundColor: colors.surfaceContainerLow,
-                            foregroundColor: colors.primary,
-                            minimumSize: const Size.square(52),
-                          ),
-                          onPressed: _locating ? null : _nearMe,
-                          icon: _locating
-                              ? const SizedBox.square(
-                                  dimension: 24,
-                                  child: CircularProgressIndicator(
-                                    strokeWidth: 3,
-                                  ),
-                                )
-                              : const Icon(Icons.my_location),
-                        ),
-                      ],
-                    ],
-                  ),
-                  if (!compact) ...[
-                    const SizedBox(height: 10),
-                    OutlinedButton.icon(
-                      key: const Key('near_me'),
-                      style: OutlinedButton.styleFrom(
-                        minimumSize: const Size.fromHeight(48),
-                        foregroundColor: colors.onPrimaryContainer,
-                        side: BorderSide(color: colors.primary),
-                      ),
-                      onPressed: _locating ? null : _nearMe,
-                      icon: const Icon(Icons.my_location),
-                      label: Text(_locating ? 'Finding you...' : _nearMeText),
-                    ),
-                  ],
-                ],
-              ),
+    final bar = Row(
+      children: [
+        const Icon(Icons.cottage, color: Evening.lamp),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(
+            'Dorm & Internship Finder',
+            style: theme.textTheme.titleLarge?.copyWith(
+              color: Colors.white,
+              fontWeight: FontWeight.bold,
             ),
+          ),
+        ),
+        IconButton(
+          tooltip: 'About and privacy',
+          icon: const Icon(Icons.info_outline),
+          color: Colors.white,
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => AboutScreen(dataDate: _directory?.date),
+            ),
+          ),
+        ),
+      ],
+    );
+    final search = Row(
+      children: [
+        Expanded(child: _searchField(colors)),
+        if (compact) ...[
+          const SizedBox(width: 8),
+          IconButton.filled(
+            key: const Key('near_me'),
+            tooltip: _locating ? 'Finding you...' : _nearMeText,
+            style: IconButton.styleFrom(
+              backgroundColor: Evening.lamp,
+              foregroundColor: Evening.ground,
+              minimumSize: const Size.square(52),
+            ),
+            onPressed: _locating ? null : _nearMe,
+            icon: _locating
+                ? const SizedBox.square(
+                    dimension: 24,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 3,
+                      color: Evening.lamp,
+                    ),
+                  )
+                : const Icon(Icons.my_location),
+          ),
+        ],
+      ],
+    );
+    Widget part(double top, double bottom, List<Widget> children) => Center(
+      heightFactor: 1,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: pageWidth),
+        child: Padding(
+          padding: EdgeInsets.fromLTRB(16, top, 16, bottom),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: children,
+          ),
+        ),
+      ),
+    );
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: ClipRRect(
+        borderRadius: const BorderRadius.vertical(bottom: Radius.circular(28)),
+        child: ColoredBox(
+          color: Evening.ground,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: compact
+                      ? null
+                      : const LinearGradient(
+                          begin: Alignment.topCenter,
+                          end: Alignment.bottomCenter,
+                          colors: [Evening.night, Evening.dusk],
+                        ),
+                ),
+                child: SafeArea(
+                  bottom: false,
+                  child: part(8, compact ? 4 : 8, [
+                    bar,
+                    if (!compact) ...[
+                      const SizedBox(height: 12),
+                      Text(
+                        _companies
+                            ? 'Find a company for your internship or OJT'
+                            : 'Find a dorm near your school or work',
+                        style: theme.textTheme.headlineSmall?.copyWith(
+                          color: Colors.white,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ],
+                  ]),
+                ),
+              ),
+              if (!compact)
+                Stack(
+                  children: [
+                    const CityPhotoView(photo: headerPhoto, height: 150),
+                    // Blends the photo into the colours above and below it.
+                    Positioned.fill(
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                            colors: [
+                              Evening.dusk,
+                              Evening.dusk.withValues(alpha: 0),
+                              Evening.ground.withValues(alpha: 0),
+                              Evening.ground,
+                            ],
+                            stops: const [0, 0.4, 0.65, 1],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              part(12, 16, [
+                search,
+                if (!compact) ...[
+                  const SizedBox(height: 10),
+                  FilledButton.icon(
+                    key: const Key('near_me'),
+                    style: FilledButton.styleFrom(
+                      minimumSize: const Size.fromHeight(48),
+                      backgroundColor: Evening.lamp,
+                      foregroundColor: Evening.ground,
+                      disabledBackgroundColor: Evening.far,
+                      disabledForegroundColor: Colors.white,
+                    ),
+                    onPressed: _locating ? null : _nearMe,
+                    icon: const Icon(Icons.my_location),
+                    label: Text(_locating ? 'Finding you...' : _nearMeText),
+                  ),
+                ],
+              ]),
+            ],
           ),
         ),
       ),
@@ -451,7 +518,7 @@ class _SearchScreenState extends State<SearchScreen> {
       fillColor: colors.surfaceContainerLow,
       enabledBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(14),
-        borderSide: BorderSide(color: colors.primary, width: 2),
+        borderSide: const BorderSide(color: Evening.lamp, width: 2),
       ),
       prefixIcon: const Icon(Icons.search),
       suffixIcon: _text.text.isEmpty && _around == null
@@ -522,7 +589,7 @@ class _SearchScreenState extends State<SearchScreen> {
 
   List<Widget> _townChips(Directory directory) {
     final towns = [
-      for (final name in _startTowns)
+      for (final name in _startTowns.keys)
         ?directory.places
             .where((p) => p.kind == PlaceKind.town && p.name == name)
             .firstOrNull,
@@ -534,16 +601,31 @@ class _SearchScreenState extends State<SearchScreen> {
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 8),
-        Wrap(
-          spacing: 8,
-          runSpacing: 4,
-          children: [
-            for (final town in towns)
-              ActionChip(
-                label: Text(town.name),
-                onPressed: () => _choosePlace(town),
-              ),
-          ],
+        LayoutBuilder(
+          builder: (context, box) {
+            final columns = switch (box.maxWidth) {
+              >= 900 => 7,
+              >= 600 => 4,
+              _ => 2,
+            };
+            return Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                for (final (index, town) in towns.indexed)
+                  SizedBox(
+                    width: ((box.maxWidth - 10 * (columns - 1)) / columns)
+                        .floorToDouble(),
+                    child: _TownCard(
+                      name: town.name,
+                      scene: _startTowns[town.name]!,
+                      seed: index + 3,
+                      onTap: () => _choosePlace(town),
+                    ),
+                  ),
+              ],
+            );
+          },
         ),
         const SizedBox(height: 16),
       ],
@@ -646,7 +728,7 @@ class _SearchScreenState extends State<SearchScreen> {
 
   Widget _map(
     Directory directory,
-    ({GeoPoint point, String name, double? accuracy}) around,
+    ({GeoPoint point, String name, String from, double? accuracy}) around,
   ) => DormMap(
     center: around.point,
     radiusKm: _radius,
@@ -678,15 +760,30 @@ class _SearchScreenState extends State<SearchScreen> {
                 onOpen: () => _open(dorm, km: km),
               ),
           ],
+    from: around.from,
     onSearchHere: (at) => _searchAround(at, 'this point on the map'),
   );
 
   List<NearbyCompany> _companiesNear(Directory directory, GeoPoint point) =>
       companiesNear(directory.companies, point, _radius, field: _field);
 
+  /// A device can be wrong, so name the town that it found.
+  String _foundNear(Directory directory, GeoPoint point) {
+    final town = nearestTown(directory.places, point);
+    return [
+      if (town != null)
+        'Your device says you are near ${town.name}, ${town.town}.',
+      if (kIsWeb &&
+          defaultTargetPlatform != TargetPlatform.android &&
+          defaultTargetPlatform != TargetPlatform.iOS)
+        'A computer has no GPS, so it can be wrong by many kilometers.',
+      'Wrong place? Type your city or school above.',
+    ].join(' ');
+  }
+
   List<Widget> _resultControls(
     Directory directory,
-    ({GeoPoint point, String name, double? accuracy}) around,
+    ({GeoPoint point, String name, String from, double? accuracy}) around,
   ) {
     final theme = Theme.of(context);
     final found = _companies
@@ -708,6 +805,8 @@ class _SearchScreenState extends State<SearchScreen> {
           ),
         ),
       ),
+      if (around.accuracy != null)
+        Text(_foundNear(directory, around.point), key: const Key('found_near')),
       if (around.accuracy case final metres? when metres > 300)
         Text(
           'Your location is approximate. It can be off by about '
@@ -738,6 +837,7 @@ class _SearchScreenState extends State<SearchScreen> {
           ),
         ],
       ),
+      if (_companies) const SizedBox(height: 8),
       if (_companies)
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
@@ -784,13 +884,13 @@ class _SearchScreenState extends State<SearchScreen> {
           final saved = {
             for (final c in snapshot.data ?? <SavedCompany>[]) c.listingId,
           };
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
+          return CardGrid(
+            cards: [
               for (final (:company, :km) in found.take(_shown))
                 _CompanyCard(
                   company: company,
                   km: km,
+                  from: _around!.from,
                   dorms: dormsNear(
                     directory.dorms,
                     company.point,
@@ -840,11 +940,11 @@ class _SearchScreenState extends State<SearchScreen> {
           final saved = {
             for (final d in snapshot.data ?? <Dorm>[]) d.listingId,
           };
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
+          return CardGrid(
+            cards: [
               for (final item in dorms.take(_shown))
                 _ResultCard(
+                  from: _around!.from,
                   item: item,
                   isSaved: saved.contains(item.dorm.id),
                   onOpen: () => _open(item.dorm, km: item.km),
@@ -867,11 +967,15 @@ class _SearchScreenState extends State<SearchScreen> {
 class _ResultCard extends StatelessWidget {
   const _ResultCard({
     required this.item,
+    required this.from,
     required this.isSaved,
     required this.onOpen,
   });
 
   final NearbyDorm item;
+
+  /// What the distance is measured from.
+  final String from;
   final bool isSaved;
   final VoidCallback onOpen;
 
@@ -903,7 +1007,7 @@ class _ResultCard extends StatelessWidget {
                     if (dorm.address.isNotEmpty) Text(dorm.address),
                     const SizedBox(height: 4),
                     Text(
-                      '${distanceText(item.km)} away',
+                      '${distanceText(item.km)} from $from',
                       style: TextStyle(
                         color: theme.colorScheme.primary,
                         fontWeight: FontWeight.bold,
@@ -936,6 +1040,7 @@ class _CompanyCard extends StatelessWidget {
   const _CompanyCard({
     required this.company,
     required this.km,
+    required this.from,
     required this.dorms,
     required this.radiusKm,
     required this.isSaved,
@@ -944,6 +1049,9 @@ class _CompanyCard extends StatelessWidget {
 
   final Company company;
   final double km;
+
+  /// What the distance is measured from.
+  final String from;
   final int dorms;
   final double radiusKm;
   final bool isSaved;
@@ -977,7 +1085,7 @@ class _CompanyCard extends StatelessWidget {
                     if (company.address.isNotEmpty) Text(company.address),
                     const SizedBox(height: 4),
                     Text(
-                      '${distanceText(km)} away',
+                      '${distanceText(km)} from $from',
                       style: TextStyle(
                         color: theme.colorScheme.primary,
                         fontWeight: FontWeight.bold,
@@ -1002,4 +1110,47 @@ class _CompanyCard extends StatelessWidget {
       ),
     );
   }
+}
+
+class _TownCard extends StatelessWidget {
+  const _TownCard({
+    required this.name,
+    required this.scene,
+    required this.seed,
+    required this.onTap,
+  });
+
+  final String name;
+  final Scene scene;
+  final int seed;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Card(
+    margin: EdgeInsets.zero,
+    color: Evening.ground,
+    clipBehavior: Clip.antiAlias,
+    child: InkWell(
+      onTap: onTap,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          CityPhotoView(
+            photo: cityPhotos[name],
+            height: 88,
+            scene: scene,
+            seed: seed,
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+            child: Text(
+              name,
+              style: Theme.of(context).textTheme.titleSmall
+                  ?.copyWith(color: Colors.white, fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
 }

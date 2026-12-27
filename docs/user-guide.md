@@ -29,11 +29,13 @@ The website also works offline. Wait until the first screen says **Ready for off
 
 1. On **Search**, type a school, OJT place, city or barangay. Short names such as `PUP`, `UPLB` or `MOA` work. Tap the right
    place in the list.
-2. Or tap **Dorms near me** and allow location. If your location is only approximate, the app says so.
+2. Or tap **Dorms near me** and allow location. The app names the town that it found. If your location is only
+   approximate, the app says so. A computer has no GPS, so it can be wrong by many kilometers. Then type your city instead.
 3. Choose a distance: 2, 5, 10 or 25 km. The nearest dorm comes first. Distances are straight lines, so the trip is longer.
+   For a city, they start at its center.
 4. Tap **Map** to see them on a map. Move the map and tap **Search this area** to look somewhere else. If pins cover each
    other, tap one to choose from a list.
-5. Tap a dorm for its address, directions, and phone number if there is one.
+5. Tap a dorm for its address, directions (in Google Maps, check that the starting point is right), and phone number if there is one.
 6. Tap **Save this dorm**. Then open it in **Saved** to add its price, photos and notes.
 
 If your OJT place is not in the list, search for its barangay or city.

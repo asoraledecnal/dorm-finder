@@ -1,11 +1,42 @@
 # Test results
 
-**Release decision: not ready for 1.0.0.** Tests on a real phone and with students are not done.
+**Release decision: not ready for 1.0.0.** Tests on a real phone are only partly done, and tests with students are not done.
+
+## Version 0.13.0, website only
+
+Checked December 27, 2026. All 140 automated tests pass, and `flutter analyze` finds no problems. There is no Android app of
+this version yet. New: city photos, a laptop layout, clearer distances, and the town found by GPS.
+
+### Accuracy check
+
+| Check | Result |
+|---|---|
+| Distance formula against the WGS84 earth model, 20,000 pairs up to about 14 km | At most 0.55% off |
+| Town named for a position, on 650 dorms with a known town | 95.8% right, up from 86.8% |
+| First result of 54 searches, such as UST, FPIP and Lipa | All 54 right |
+| Town centers against Wikidata, 1,386 with the same name within 25 km | 94% within 2 km. The middle value is 0.2 km |
+| Entries with an impossible position | None |
+
+| Found | Fixed |
+|---|---|
+| 137 places were missing, such as First Philippine Industrial Park, LIMA Estate and Cavite Economic Zone | Yes |
+| GPS could name the neighboring town | Yes, for most. Near a border it can still be wrong |
+| "400 m away" did not say from where | Yes. It now says "from the center of Manila" |
+| `usc` gave USC Press first | Yes, the university is first |
+| Some companies have the wrong field, such as Cognizant under Other | No |
+| 25 towns have no province in the data | No |
+
+**Not checked:** whether each dorm and company still exists or is at that spot. OpenStreetMap volunteers added them.
+
+---
 
 ## Version 0.12.0
 
 Checked December 27, 2026. 131 of 131 automated tests pass, and `flutter analyze` finds no problems. See the
 [test sheet](6-test-sheet.md).
+
+On a real phone, the owner reported that the update kept the saved dorms, and that a saved company, its status and its
+notes remain after a restart. GPS and the map also work. 3 of 14 phone cases pass, and 11 are not complete.
 
 ---
 

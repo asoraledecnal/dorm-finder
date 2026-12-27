@@ -289,6 +289,10 @@ List<Place> searchPlaces(List<Place> places, String text, {int limit = 20}) {
     // Only for a match on its own name, not on its town.
     final topA = placeA.isPopular && scoreA <= 2;
     final topB = placeB.isPopular && scoreB <= 2;
+    // The town itself, when only its name is typed.
+    final townA = placeA.kind == PlaceKind.town && placeA._name == query;
+    final townB = placeB.kind == PlaceKind.town && placeB._name == query;
+    if (townA != townB) return townA ? -1 : 1;
     if (topA != topB) return topA ? -1 : 1;
     for (final order in [
       scoreA.compareTo(scoreB),
@@ -327,6 +331,49 @@ double distanceKm(GeoPoint a, GeoPoint b) {
       pow(sin(rad(b.lat - a.lat) / 2), 2) +
       cos(rad(a.lat)) * cos(rad(b.lat)) * pow(sin(rad(b.lon - a.lon) / 2), 2);
   return 2 * 6371 * asin(min(1, sqrt(h)));
+}
+
+/// The town that a point is most likely in. Null if no town is within 30 km.
+///
+/// The five nearest places that know their town decide, and closer ones count
+/// more. The nearest town center alone is wrong for about one place in seven,
+/// because towns differ in size.
+Place? nearestTown(List<Place> places, GeoPoint point) {
+  const boxDegrees = 0.3; // A little more than 30 km.
+  final towns = <(double, Place)>[];
+  final known = <(double, String)>[];
+  final withPlaces = <String>{};
+  for (final place in places) {
+    if ((place.point.lat - point.lat).abs() > boxDegrees ||
+        (place.point.lon - point.lon).abs() > boxDegrees) {
+      continue;
+    }
+    final km = distanceKm(point, place.point);
+    if (place.kind == PlaceKind.town) {
+      if (km < 30) towns.add((km, place));
+    } else if (place.town.isNotEmpty && !place.town.startsWith('near ')) {
+      withPlaces.add(place.town);
+      if (km < 5) known.add((km, place.town));
+    }
+  }
+  if (towns.isEmpty) return null;
+  towns.sort((a, b) => a.$1.compareTo(b.$1));
+  // OpenStreetMap has no border for some towns, so no place knows that it is
+  // there. Only the neighbors could win, so the nearest center decides.
+  if (!withPlaces.contains(towns.first.$2.name)) return towns.first.$2;
+  known.sort((a, b) => a.$1.compareTo(b.$1));
+  final votes = <String, double>{};
+  for (final (km, town) in known.take(5)) {
+    votes[town] = (votes[town] ?? 0) + 1 / (km + 0.05);
+  }
+  final names = votes.keys.toList()
+    ..sort((a, b) => votes[b]!.compareTo(votes[a]!));
+  for (final name in names) {
+    for (final (_, town) in towns) {
+      if (town.name == name) return town;
+    }
+  }
+  return towns.first.$2;
 }
 
 String distanceText(double km) {

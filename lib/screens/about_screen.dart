@@ -1,9 +1,11 @@
 import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'city_photos.dart';
+
 import 'compare_screen.dart';
 
-const appVersion = '0.12.0';
+const appVersion = '0.13.0';
 
 /// The privacy notice and data loss warnings (FR-19).
 const aboutSections = [
@@ -108,6 +110,16 @@ class AboutScreen extends StatelessWidget {
                   ),
                   if (dataDate != null) Text('Dorm list from $dataDate'),
                   if (kIsWeb) const OfflineStatus(),
+                  const SizedBox(height: 8),
+                  OutlinedButton(
+                    key: const Key('photo_credits'),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => const PhotoCreditsScreen(),
+                      ),
+                    ),
+                    child: const Text('Photo credits'),
+                  ),
                   const SizedBox(height: 8),
                   OutlinedButton(
                     onPressed: () => showLicensePage(

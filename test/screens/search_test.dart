@@ -4,9 +4,11 @@ import 'package:dorm_finder/app.dart';
 import 'package:dorm_finder/data/database.dart';
 import 'package:dorm_finder/data/dorm_repository.dart';
 import 'package:dorm_finder/dev/main_test_build.dart' show FailingRepository;
+import 'package:dorm_finder/screens/city_photos.dart';
 import 'package:dorm_finder/search/directory.dart';
 import 'package:dorm_finder/search/locator.dart';
 import 'package:drift/native.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -139,9 +141,10 @@ void main() {
       find.text('2 dorms within 5 km of Test State University'),
       findsOneWidget,
     );
+    // Two columns at this width, so the nearest is on the left.
     expect(
-      tester.getTopLeft(find.text('Near Dorm')).dy,
-      lessThan(tester.getTopLeft(find.text('Far Dorm')).dy),
+      tester.getTopLeft(find.text('Near Dorm')).dx,
+      lessThan(tester.getTopLeft(find.text('Far Dorm')).dx),
     );
     await tap(tester, key('radius_2'));
     expect(find.text('Far Dorm'), findsNothing);
@@ -601,5 +604,140 @@ void main() {
       await tester.pumpAndSettle();
       await tester.pumpWidget(const SizedBox());
     }
+  });
+
+  testWidgets('every city photo loads and has its credit', (tester) async {
+    addTearDown(tester.view.reset);
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(800, 4000);
+    for (final photo in [headerPhoto, ...cityPhotos.values]) {
+      final data = await rootBundle.load(photo.asset);
+      expect(data.lengthInBytes, inInclusiveRange(10000, 200000));
+      expect(photo.author, isNotEmpty);
+      expect(photo.licenseLink, startsWith('https://creativecommons.org/'));
+      expect(photo.source, startsWith('https://commons.wikimedia.org/wiki/'));
+    }
+    await start(tester);
+    await tester.tap(find.byTooltip('About and privacy'));
+    await tester.pumpAndSettle();
+    await tap(tester, key('photo_credits'));
+    expect(find.text('Original photo'), findsNWidgets(cityPhotos.length + 1));
+    expect(find.text('By Florante A. Cruz'), findsOneWidget);
+    await expectLater(tester, meetsGuideline(textContrastGuideline));
+    await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+  });
+
+  testWidgets('it says where the distance starts and which town GPS found', (
+    tester,
+  ) async {
+    final makati = Place(
+      kind: PlaceKind.town,
+      name: 'Testville',
+      otherNames: '',
+      town: 'Test Province',
+      point: school,
+    );
+    final towns = Directory(
+      dorms: directory.dorms,
+      places: [makati],
+      companies: directory.companies,
+      date: '',
+    );
+    await start(
+      tester,
+      load: () async => towns,
+      locator: FakeLocator(point: school),
+    );
+    await type(tester, 'testville');
+    await tap(tester, find.text('Testville').last);
+    expect(find.textContaining('from the center of Testville'), findsWidgets);
+    expect(find.textContaining(' away'), findsNothing);
+    expect(key('found_near'), findsNothing);
+
+    await tap(tester, key('near_me'));
+    expect(find.textContaining('m from you'), findsWidgets);
+    expect(
+      find.textContaining('you are near Testville, Test Province'),
+      findsOneWidget,
+    );
+  });
+
+  test('the nearest town is found, but not one that is far', () {
+    Place town(String name, double lat) => Place(
+      kind: PlaceKind.town,
+      name: name,
+      otherNames: '',
+      town: '',
+      point: (lat: lat, lon: 121.15),
+    );
+    final towns = [town('Lipa', 13.94), town('Santo Tomas', 14.108)];
+    expect(nearestTown(towns, (lat: 14.1, lon: 121.15))?.name, 'Santo Tomas');
+    expect(nearestTown(towns, (lat: 13.95, lon: 121.15))?.name, 'Lipa');
+    expect(nearestTown(towns, (lat: 16, lon: 121.15)), isNull);
+  });
+
+  test(
+    'places around a point decide its town, not only the nearest center',
+    () {
+      Place place(PlaceKind kind, String name, String town, double lat) =>
+          Place(
+            kind: kind,
+            name: name,
+            otherNames: '',
+            town: town,
+            point: (lat: lat, lon: 121.05),
+          );
+      final places = [
+        place(PlaceKind.town, 'Big City', 'Province', 14.70),
+        place(PlaceKind.town, 'Small Town', 'Province', 14.60),
+        place(PlaceKind.landmark, 'Mall', 'Big City', 14.621),
+        place(PlaceKind.landmark, 'Hall', 'Big City', 14.622),
+        place(PlaceKind.work, 'Office', 'near Small Town', 14.6201),
+        place(PlaceKind.landmark, 'Chapel', 'Small Town', 14.60),
+      ];
+      const point = (lat: 14.62, lon: 121.05);
+      expect(nearestTown(places, point)?.name, 'Big City');
+      expect(nearestTown(places.take(2).toList(), point)?.name, 'Small Town');
+      // No place knows that it is in Small Town, so its border is missing.
+      expect(nearestTown(places.take(5).toList(), point)?.name, 'Small Town');
+    },
+  );
+
+  test('a town comes before a popular school with its name in it', () {
+    Place place(PlaceKind kind, String name) => Place(
+      kind: kind,
+      name: name,
+      otherNames: 'NU Manila',
+      town: 'Manila',
+      point: school,
+      isPopular: kind == PlaceKind.school,
+    );
+    final places = [
+      place(PlaceKind.school, 'Ateneo de Manila University'),
+      place(PlaceKind.town, 'Manila'),
+    ];
+    expect(searchPlaces(places, 'manila').first.name, 'Manila');
+    expect(searchPlaces(places, 'ateneo').first.name, startsWith('Ateneo'));
+  });
+
+  testWidgets('a wide screen has a side menu and keeps the search', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(1440, 780);
+    await start(tester);
+    expect(find.byType(NavigationRail), findsOneWidget);
+    expect(find.byType(NavigationBar), findsNothing);
+    await tap(tester, key('near_me'));
+    expect(find.text('2 dorms within 5 km of you'), findsOneWidget);
+    await expectLater(tester, meetsGuideline(textContrastGuideline));
+
+    tester.view.physicalSize = const Size(390, 800);
+    await tester.pumpAndSettle();
+    expect(find.byType(NavigationBar), findsOneWidget);
+    expect(find.text('2 dorms within 5 km of you'), findsOneWidget);
   });
 }

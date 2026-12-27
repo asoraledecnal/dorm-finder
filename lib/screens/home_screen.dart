@@ -5,6 +5,7 @@ import '../photos/photo_service.dart';
 import '../search/directory.dart';
 import '../search/locator.dart';
 import 'compare_screen.dart';
+import 'page_layout.dart';
 import 'search_screen.dart';
 
 /// The two main tabs: Search and Saved.
@@ -46,8 +47,14 @@ class _HomeScreenState extends State<HomeScreen> {
   void _findDorms(GeoPoint point, String name) =>
       _search((companies: false, around: (point: point, name: name)));
 
+  void _openTab(int tab) {
+    FocusManager.instance.primaryFocus?.unfocus();
+    setState(() => _tab = tab);
+  }
+
   @override
   Widget build(BuildContext context) {
+    final wide = MediaQuery.sizeOf(context).width >= sideMenuWidth;
     return PopScope<Object?>(
       // Back on Saved goes to Search first.
       canPop: _tab == 0,
@@ -55,42 +62,70 @@ class _HomeScreenState extends State<HomeScreen> {
         if (!didPop && _tab != 0) setState(() => _tab = 0);
       },
       child: Scaffold(
-        body: IndexedStack(
-          index: _tab,
+        body: Row(
           children: [
-            SearchScreen(
-              repository: widget.repository,
-              photos: widget.photos,
-              locator: widget.locator,
-              loadDirectory: widget.loadDirectory,
-              isShown: _tab == 0,
-              request: _request,
-              onFindDorms: _findDorms,
-            ),
-            CompareScreen(
-              repository: widget.repository,
-              photos: widget.photos,
-              onSearch: ({required companies}) =>
-                  _search((companies: companies, around: null)),
-              onFindDorms: _findDorms,
+            if (wide)
+              NavigationRail(
+                selectedIndex: _tab,
+                onDestinationSelected: _openTab,
+                labelType: NavigationRailLabelType.all,
+                backgroundColor: Theme.of(context).colorScheme.surfaceContainer,
+                destinations: const [
+                  NavigationRailDestination(
+                    icon: Icon(Icons.search),
+                    label: Text('Search'),
+                  ),
+                  NavigationRailDestination(
+                    icon: Icon(Icons.bookmark_outline),
+                    selectedIcon: Icon(Icons.bookmark),
+                    label: Text('Saved'),
+                  ),
+                ],
+              ),
+            Expanded(
+              // Keeps the search when the window changes size.
+              key: const ValueKey('pages'),
+              child: IndexedStack(
+                index: _tab,
+                children: [
+                  SearchScreen(
+                    repository: widget.repository,
+                    photos: widget.photos,
+                    locator: widget.locator,
+                    loadDirectory: widget.loadDirectory,
+                    isShown: _tab == 0,
+                    request: _request,
+                    onFindDorms: _findDorms,
+                  ),
+                  CompareScreen(
+                    repository: widget.repository,
+                    photos: widget.photos,
+                    onSearch: ({required companies}) =>
+                        _search((companies: companies, around: null)),
+                    onFindDorms: _findDorms,
+                  ),
+                ],
+              ),
             ),
           ],
         ),
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: _tab,
-          onDestinationSelected: (tab) {
-            FocusManager.instance.primaryFocus?.unfocus();
-            setState(() => _tab = tab);
-          },
-          destinations: const [
-            NavigationDestination(icon: Icon(Icons.search), label: 'Search'),
-            NavigationDestination(
-              icon: Icon(Icons.bookmark_outline),
-              selectedIcon: Icon(Icons.bookmark),
-              label: 'Saved',
-            ),
-          ],
-        ),
+        bottomNavigationBar: wide
+            ? null
+            : NavigationBar(
+                selectedIndex: _tab,
+                onDestinationSelected: _openTab,
+                destinations: const [
+                  NavigationDestination(
+                    icon: Icon(Icons.search),
+                    label: 'Search',
+                  ),
+                  NavigationDestination(
+                    icon: Icon(Icons.bookmark_outline),
+                    selectedIcon: Icon(Icons.bookmark),
+                    label: 'Saved',
+                  ),
+                ],
+              ),
       ),
     );
   }

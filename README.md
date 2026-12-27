@@ -7,9 +7,11 @@ the real monthly cost. For Android and the web. No account.
 **Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases) for Android 7 or later ([why older phones are supported](older-android/README.md))  
 **Help:** [user guide](docs/user-guide.md)
 
+![The search page on a laptop](docs/images/search.png)
+
 ![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
-Status: 0.12.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
+Status: the website is 0.13.0 and the Android app is 0.12.0. Both are test versions, like every version before 1.0.0. The automated tests pass. The first tests on a real phone pass. The other phone tests and the tests with students are not done yet.
 
 **Real monthly cost = rent + water + electricity + Wi-Fi + monthly fare.** The deposit is shown separately.
 
@@ -24,7 +26,7 @@ the company first.
 - Find companies near a place by field, such as IT, engineering or finance. You can type `IT company OJT in Makati`.
 - Open a company and find the dorms near it.
 - Save a company, or add your own, and track it as To ask, Applied, Accepted or Rejected, with notes.
-- Search by school, workplace, city or barangay. Short names such as PUP and UPLB work. The search works offline.
+- Search by school, workplace, industrial park, city or barangay. Short names such as PUP, UPLB and FPIP work. The search works offline.
 - Find dorms near you with GPS. The app reads the location only when you tap the button.
 - See the results nearest first, as a list or on a map. The map needs internet.
 - Save a dorm, then add its price to compare it.
@@ -89,7 +91,7 @@ and answers.
 | [Design](docs/3-design.md) | Claude agents in n8n |
 | [Test plan](docs/4-test-plan.md) | Claude agents in n8n |
 | [Test results](docs/5-test-results.md) | Claude Code |
-| [Test sheet for 0.12.0](docs/6-test-sheet.md) | Claude Code |
+| [Test sheet for 0.12.0, on a phone](docs/6-test-sheet.md) | Claude Code |
 
 The agents ran in [this n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle). They also wrote starter code for
 adding a dorm and its cost. The rest was built with Claude Code. The project owner chose the project, approved the design
@@ -115,6 +117,8 @@ Changes from the design:
 
 The dorm, company and place data is © OpenStreetMap contributors, under the
 [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
+
+The city photos are from Wikimedia Commons. See the [photo credits](assets/photos/README.md).
 
 Noto Sans is under the SIL Open Font License (`assets/fonts/OFL.txt`). The app lists all package licences under **About and
 privacy**.

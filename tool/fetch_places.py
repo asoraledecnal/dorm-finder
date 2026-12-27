@@ -121,7 +121,10 @@ POPULAR = {
     ("Saint Louis University", "Baguio"): "SLU",
     ("Ateneo de Davao University", "Davao City"): "AdDU; Ateneo",
     ("Cebu Technological University", "Cebu City"): "CTU",
+    ("University of San Carlos Downtown Campus", "Cebu City"): "USC; USC Downtown",
     ("Philippine General Hospital", "Manila"): "PGH",
+    ("First Philippine Industrial Park", "near Tanauan"): "FPIP",
+    ("LIMA Estate", "near Lipa"): "LIMA; Lima Technology Center",
     ("SM Mall of Asia", "Pasay"): "MOA; Mall of Asia; SM MOA",
     ("SM Megamall", "Mandaluyong"): "Megamall; SM",
     ("SM City North Edsa", "Quezon City"): "SM North; SM North EDSA; SM",
@@ -144,7 +147,8 @@ QUERIES = {
     "public": f'[out:csv({COLUMNS})][timeout:50];{AREA}('
     'nwr["amenity"~"^(hospital|courthouse|townhall)$"]["name"](area.p);'
     'nwr["shop"="mall"]["name"](area.p);nwr["railway"="station"]["name"](area.p);'
-    'way["landuse"~"^(industrial|commercial)$"]["name"~"park|zone|estate|complex|hub|center|centre|district",i](area.p);'
+    # Large parks are often relations, such as First Philippine Industrial Park.
+    'wr["landuse"~"^(industrial|commercial)$"]["name"~"park|zone|estate|complex|hub|center|centre|district",i](area.p);'
     ");out center;",
     "cities": IN_CITY % (
         'node["place"~"^(suburb|quarter|borough)$"]["name"](area.p);'
@@ -278,6 +282,25 @@ def main():
     for town in towns:
         grid.setdefault((int(town["at"][0] * 4), int(town["at"][1] * 4)), []).append(town)
 
+    # Places inside a known border. The nearest five decide the town of a place without one, because
+    # the nearest town center is often across the border, such as Mandaue for Cebu IT Park.
+    town_names = {t["name"] for t in towns}
+    known = {}
+    for source in ("towns", "schools", "public", "companies"):
+        for row in rows(source):
+            city = city_of.get((row["@type"], row["@id"]))
+            if city in town_names:
+                known.setdefault((int(row["at"][0] * 20), int(row["at"][1] * 20)), []).append((row["at"], city))
+
+    def likely_town(at):
+        y, x = int(at[0] * 20), int(at[1] * 20)
+        close = sorted((km(at, other), city) for dy in (-1, 0, 1) for dx in (-1, 0, 1)
+                       for other, city in known.get((y + dy, x + dx), []))[:5]
+        votes = {}
+        for far, city in close:
+            votes[city] = votes.get(city, 0) + 1 / (far + 0.05)
+        return max(votes, key=votes.get, default="")
+
     def town_label(row):
         city = city_of.get((row["@type"], row["@id"])) or row["addr:city"] or row["addr:town"] or row["addr:municipality"]
         y, x = int(row["at"][0] * 4), int(row["at"][1] * 4)
@@ -285,6 +308,12 @@ def main():
         nearest = min(close, key=lambda t: km(row["at"], t["at"]), default=None)
         if city:
             return city
+        # A town without a border in the data has no votes, so its neighbors would win.
+        has_votes = nearest and any(
+            c == nearest["name"] for dy in range(-6, 7) for dx in range(-6, 7)
+            for _, c in known.get((int(row["at"][0] * 20) + dy, int(row["at"][1] * 20) + dx), []))
+        if has_votes and (likely := likely_town(row["at"])):
+            return "near " + likely
         return "near " + nearest["name"] if nearest and km(row["at"], nearest["at"]) < 25 else ""
 
     def other_names(row):
@@ -311,8 +340,8 @@ def main():
     add("school", once(rows("schools")), town_label)
     public = once(rows("public"))
     add("landmark", public, town_label)
-    known = {(plain(p["name"]), town_label(p)) for p in public}
-    add("work", [o for o in once(rows("companies")) if (plain(o["name"]), town_label(o)) not in known], town_label)
+    listed = {(plain(p["name"]), town_label(p)) for p in public}
+    add("work", [o for o in once(rows("companies")) if (plain(o["name"]), town_label(o)) not in listed], town_label)
     for key in POPULAR.keys() - used:
         print("Not found, so without its short names:", key)
 

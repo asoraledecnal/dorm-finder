@@ -27,6 +27,7 @@ class DormMap extends StatefulWidget {
     required this.center,
     required this.radiusKm,
     required this.pins,
+    required this.from,
     required this.noun,
     required this.icon,
     required this.onSearchHere,
@@ -35,6 +36,9 @@ class DormMap extends StatefulWidget {
   final GeoPoint center;
   final double radiusKm;
   final List<MapPin> pins;
+
+  /// What the distances are measured from.
+  final String from;
 
   /// Such as "dorms".
   final String noun;
@@ -115,7 +119,7 @@ class _DormMapState extends State<DormMap> {
               ListTile(
                 leading: Icon(widget.icon),
                 title: Text(other.name),
-                subtitle: Text('${distanceText(other.km)} away'),
+                subtitle: Text('${distanceText(other.km)} from ${widget.from}'),
                 onTap: () => Navigator.of(sheet).pop(other),
               ),
           ],

@@ -5,6 +5,7 @@ import '../logic/input_rules.dart';
 import '../logic/saved_company.dart';
 import '../platform/web_storage.dart';
 import 'dialogs.dart';
+import 'page_layout.dart';
 
 /// The list of saved companies in the Saved tab.
 class SavedCompanies extends StatefulWidget {
@@ -105,38 +106,43 @@ class _SavedCompaniesState extends State<SavedCompanies> {
                     textAlign: TextAlign.center,
                   ),
                 ),
-              for (final company in shown)
-                Card(
-                  clipBehavior: Clip.antiAlias,
-                  child: InkWell(
-                    onTap: () => widget.onOpen(company.id),
-                    child: Padding(
-                      padding: const EdgeInsets.all(16),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          Text(
-                            company.name,
-                            style: theme.textTheme.titleMedium?.copyWith(
-                              fontWeight: FontWeight.bold,
-                            ),
+              CardGrid(
+                cards: [
+                  for (final company in shown)
+                    Card(
+                      clipBehavior: Clip.antiAlias,
+                      child: InkWell(
+                        onTap: () => widget.onOpen(company.id),
+                        child: Padding(
+                          padding: const EdgeInsets.all(16),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Text(
+                                company.name,
+                                style: theme.textTheme.titleMedium?.copyWith(
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                              if (company.field case final field?)
+                                Text(field.label),
+                              if (company.address.isNotEmpty)
+                                Text(company.address),
+                              const SizedBox(height: 4),
+                              Text(
+                                'Status: ${company.status.label}',
+                                style: TextStyle(
+                                  color: theme.colorScheme.primary,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                            ],
                           ),
-                          if (company.field case final field?)
-                            Text(field.label),
-                          if (company.address.isNotEmpty) Text(company.address),
-                          const SizedBox(height: 4),
-                          Text(
-                            'Status: ${company.status.label}',
-                            style: TextStyle(
-                              color: theme.colorScheme.primary,
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                        ],
+                        ),
                       ),
                     ),
-                  ),
-                ),
+                ],
+              ),
             ],
           ],
         );

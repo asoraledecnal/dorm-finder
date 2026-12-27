@@ -11,6 +11,7 @@ import 'about_screen.dart';
 import 'dialogs.dart';
 import 'dorm_form_screen.dart';
 import 'dorm_screen.dart';
+import 'page_layout.dart';
 import 'saved_companies.dart';
 import 'saved_company_screen.dart';
 
@@ -137,82 +138,84 @@ class _CompareScreenState extends State<CompareScreen> {
         label: Text(_companies ? 'Add company' : 'Add dorm'),
       ),
       body: SafeArea(
-        child: _companies
-            ? SavedCompanies(
-                repository: widget.repository,
-                header: _switch(),
-                onOpen: _openCompany,
-                onSearch: () => widget.onSearch(companies: true),
-              )
-            : StreamBuilder<List<Dorm>>(
-                stream: _dorms,
-                builder: (context, snapshot) {
-                  if (snapshot.hasError) {
-                    return const _Message(
-                      'Could not load your dorms. Close the app and open it again.',
-                    );
-                  }
-                  final all = snapshot.data;
-                  if (all == null) {
-                    return const Center(child: CircularProgressIndicator());
-                  }
-                  if (all.isEmpty) {
-                    return Column(
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
-                          child: _switch(),
-                        ),
-                        Expanded(
-                          child: _Message(
-                            'No saved dorms yet. Save one from Search, or add one you '
-                            'already know. Then compare the real monthly cost.',
-                            onSearch: () => widget.onSearch(companies: false),
-                          ),
-                        ),
-                      ],
-                    );
-                  }
-                  final dorms = sortDorms(
-                    all,
-                    _sort,
-                    hideRejected: _hideRejected,
-                  );
-                  return LayoutBuilder(
-                    builder: (context, constraints) {
-                      final largeText =
-                          MediaQuery.textScalerOf(context).scale(10) > 13;
-                      final useTable =
-                          constraints.maxWidth >= tableWidth && !largeText;
-                      return ListView(
-                        padding: const EdgeInsets.fromLTRB(16, 8, 16, 120),
+        child: PageWidth(
+          child: _companies
+              ? SavedCompanies(
+                  repository: widget.repository,
+                  header: _switch(),
+                  onOpen: _openCompany,
+                  onSearch: () => widget.onSearch(companies: true),
+                )
+              : StreamBuilder<List<Dorm>>(
+                  stream: _dorms,
+                  builder: (context, snapshot) {
+                    if (snapshot.hasError) {
+                      return const _Message(
+                        'Could not load your dorms. Close the app and open it again.',
+                      );
+                    }
+                    final all = snapshot.data;
+                    if (all == null) {
+                      return const Center(child: CircularProgressIndicator());
+                    }
+                    if (all.isEmpty) {
+                      return Column(
                         children: [
-                          _switch(),
-                          _controls(),
-                          const SizedBox(height: 8),
-                          if (dorms.isEmpty)
-                            const Padding(
-                              padding: EdgeInsets.all(24),
-                              child: Text(
-                                'All your dorms are rejected. Turn off '
-                                '"Hide rejected" to see them.',
-                                textAlign: TextAlign.center,
-                              ),
-                            )
-                          else if (useTable)
-                            _DormTable(dorms: dorms, onOpen: _openDorm)
-                          else
-                            for (final dorm in dorms)
-                              _DormCard(
-                                dorm: dorm,
-                                onOpen: () => _openDorm(dorm.id),
-                              ),
+                          Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+                            child: _switch(),
+                          ),
+                          Expanded(
+                            child: _Message(
+                              'No saved dorms yet. Save one from Search, or add one you '
+                              'already know. Then compare the real monthly cost.',
+                              onSearch: () => widget.onSearch(companies: false),
+                            ),
+                          ),
                         ],
                       );
-                    },
-                  );
-                },
-              ),
+                    }
+                    final dorms = sortDorms(
+                      all,
+                      _sort,
+                      hideRejected: _hideRejected,
+                    );
+                    return LayoutBuilder(
+                      builder: (context, constraints) {
+                        final largeText =
+                            MediaQuery.textScalerOf(context).scale(10) > 13;
+                        final useTable =
+                            constraints.maxWidth >= tableWidth && !largeText;
+                        return ListView(
+                          padding: const EdgeInsets.fromLTRB(16, 8, 16, 120),
+                          children: [
+                            _switch(),
+                            _controls(),
+                            const SizedBox(height: 8),
+                            if (dorms.isEmpty)
+                              const Padding(
+                                padding: EdgeInsets.all(24),
+                                child: Text(
+                                  'All your dorms are rejected. Turn off '
+                                  '"Hide rejected" to see them.',
+                                  textAlign: TextAlign.center,
+                                ),
+                              )
+                            else if (useTable)
+                              _DormTable(dorms: dorms, onOpen: _openDorm)
+                            else
+                              for (final dorm in dorms)
+                                _DormCard(
+                                  dorm: dorm,
+                                  onOpen: () => _openDorm(dorm.id),
+                                ),
+                          ],
+                        );
+                      },
+                    );
+                  },
+                ),
+        ),
       ),
     );
   }

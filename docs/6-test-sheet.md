@@ -60,23 +60,25 @@ run on 0.11.0, and their automated tests again on 0.12.0. A person must run part
 
 ## Part B: for a person, on a real phone
 
-Phone: ____________  Android version: ____________  Tester: ____________  Date: ____________
+Phone: ____________  Android version: ____________  Tester: the app owner  Date: December 27, 2026
+
+The results below are what the tester reported after using the Android app. A blank result was not run in full.
 
 | ID | Kind | Steps and data | Expected | Actual | Result |
 |---|---|---|---|---|---|
-| B-01 | P | Install the 0.12.0 APK over the older version | It opens. Saved dorms are still there | | |
+| B-01 | P | Install the 0.12.0 APK over the older version | It opens. Saved dorms are still there | Reported OK | Pass |
 | B-02 | P | Type your course and city, such as `IT company OJT in Quezon City`. Tap the city | Companies in that field, nearest first | | |
 | B-03 | P | Tap two other fields | The list changes each time | | |
 | B-04 | P | Open a company, then tap **Find dorms near this company** | Dorms near it | | |
-| B-05 | P | Tap **Internships**, then **Companies near me**. Allow location | Companies that are really near you | | |
+| B-05 | P | Tap **Internships**, then **Companies near me**. Allow location | Companies that are really near you | GPS reported OK. The company list was not reported | |
 | B-06 | N | Refuse location, then search for a city | A clear message, and the search still works | | |
 | B-07 | P | Turn on airplane mode, close the app, open it and search | The search works. Only the map does not load | | |
-| B-08 | P | Open the map, move it, tap **Search this area** | Results for the new area | | |
+| B-08 | P | Open the map, move it, tap **Search this area** | Results for the new area | The map loads, reported OK. **Search this area** was not reported | |
 | B-09 | P | Tap **Directions** and, if shown, **Call** | The map or phone app opens | | |
 | B-10 | P | Choose 5 companies that you know | They exist, and the place is right | | |
 | B-11 | P | Scroll the list and the map for one minute | No freeze or crash | | |
-| B-12 | P | Save a company, close the app, open it again | It is in **Saved**, **Companies** | | |
-| B-13 | P | Set it to **Applied** and save a note | Both are still there after a restart of the phone | | |
+| B-12 | P | Save a company, close the app, open it again | It is in **Saved**, **Companies** | Reported OK | Pass |
+| B-13 | P | Set it to **Applied** and save a note | Both are still there after a restart of the phone | Reported OK | Pass |
 | B-14 | P | Tap **Add company** and add one you know | It is in the list | | |
 
 **Release decision:** 0.12.0 is a test version. It is not ready for 1.0.0 until part B passes.
