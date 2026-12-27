@@ -3,26 +3,27 @@ import 'package:material_ui/material_ui.dart';
 
 import 'compare_screen.dart';
 
-const appVersion = '0.10.0';
+const appVersion = '0.11.0';
 
 /// The privacy notice and data loss warnings (FR-19).
 const aboutSections = [
   (
     'What this app does',
-    'It finds dorms near a school, workplace or area, and compares the ones '
-        'you save. Real monthly cost = rent + water + electricity + Wi-Fi + '
+    'It finds dorms near a school, workplace or area, finds companies to '
+        'ask about OJT, and compares the dorms you save. Real monthly cost = rent + water + electricity + Wi-Fi + '
         'monthly fare. The deposit is separate.',
   ),
   (
-    'Where the dorm list comes from',
+    'Where the lists come from',
     'OpenStreetMap, a map that volunteers write. © OpenStreetMap '
         'contributors, under the Open Database License (ODbL). It has no '
-        'prices. Many dorms are missing, and some entries can be wrong or '
-        'old. Dorm Finder does not check or recommend any dorm.',
+        'prices, and does not say which companies accept OJT students. Many '
+        'dorms and companies are missing, and some entries can be wrong or '
+        'old. This app does not check or recommend any of them.',
   ),
   (
     'Your location',
-    'The app reads it only when you tap "Dorms near me". It is used on this '
+    'The app reads it only when you tap "Dorms near me" or "Companies near me". It is used on this '
         'device to sort the list, and the position is not saved. Your phone or '
         'browser finds the position, and its maker may receive data for that. '
         'If you then open the map, the map server can tell which area you '
@@ -101,14 +102,16 @@ class AboutScreen extends StatelessWidget {
                     Text(text),
                     const SizedBox(height: 16),
                   ],
-                  const Text('Dorm Finder $appVersion (test version)'),
+                  const Text(
+                    'Dorm & Internship Finder $appVersion (test version)',
+                  ),
                   if (dataDate != null) Text('Dorm list from $dataDate'),
                   if (kIsWeb) const OfflineStatus(),
                   const SizedBox(height: 8),
                   OutlinedButton(
                     onPressed: () => showLicensePage(
                       context: context,
-                      applicationName: 'Dorm Finder',
+                      applicationName: 'Dorm & Internship Finder',
                       applicationVersion: appVersion,
                     ),
                     child: const Text('Open-source licences'),

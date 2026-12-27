@@ -32,6 +32,23 @@ class FakeLocator extends Locator {
 const school = (lat: 14.60, lon: 121.00);
 final directory = Directory(
   date: '2026-12-27',
+  companies: const [
+    Company(
+      id: 'n9',
+      name: 'Test Software Inc.',
+      field: CompanyField.it,
+      town: 'Manila',
+      phone: '+63 900 000 0001',
+      link: 'https://example.com/jobs',
+      point: (lat: 14.602, lon: 121.00),
+    ),
+    Company(
+      id: 'n8',
+      name: 'Test Builders',
+      field: CompanyField.engineering,
+      point: (lat: 14.61, lon: 121.00),
+    ),
+  ],
   dorms: [
     ListedDorm(id: 'n2', name: 'Far Dorm', point: (lat: 14.63, lon: 121.00)),
     ListedDorm(
@@ -360,5 +377,93 @@ void main() {
     await tester.drag(find.byIcon(Icons.my_location).last, const Offset(60, 0));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('type a field and place, open a company, find dorms near it', (
+    tester,
+  ) async {
+    await start(tester);
+    await type(tester, 'IT company OJT near test state');
+    expect(find.text('Find IT and telecom companies near:'), findsOneWidget);
+    await tap(tester, find.text('Test State University'));
+    expect(
+      find.text('1 company within 5 km of Test State University'),
+      findsOneWidget,
+    );
+    expect(find.text('Test Builders'), findsNothing);
+    expect(find.text('2 dorms within 5 km'), findsOneWidget);
+    await tap(tester, key('field_all'));
+    expect(find.text('Test Builders'), findsOneWidget);
+
+    await tap(tester, find.text('Test Software Inc.'));
+    expect(find.text('OJT: not known. Ask the company.'), findsOneWidget);
+    expect(find.text('Open example.com'), findsOneWidget);
+    expect(key('call'), findsOneWidget);
+    await tap(tester, key('dorms_near_company'));
+    expect(
+      find.text('2 dorms within 5 km of Test Software Inc.'),
+      findsOneWidget,
+    );
+    expect(find.text('Near Dorm'), findsOneWidget);
+  });
+
+  testWidgets('switch between dorms and companies, and use GPS', (
+    tester,
+  ) async {
+    await start(tester);
+    await tap(tester, find.text('Internships'));
+    expect(
+      find.text('Find a company for your internship or OJT'),
+      findsOneWidget,
+    );
+    await tap(tester, find.text('Companies near me'));
+    expect(find.text('2 companies within 5 km of you'), findsOneWidget);
+    await tap(tester, key('field_media'));
+    expect(find.text('No companies within 5 km of you'), findsOneWidget);
+    expect(find.textContaining('Try a wider distance'), findsOneWidget);
+    await tap(tester, find.text('Dorms'));
+    expect(find.text('2 dorms within 5 km of you'), findsOneWidget);
+  });
+
+  testWidgets('a search without a place asks for one', (tester) async {
+    await start(tester);
+    await type(tester, 'it company');
+    expect(find.textContaining('Where? Add a city'), findsOneWidget);
+    await type(tester, 'ojt zzzz');
+    expect(find.textContaining('No match'), findsOneWidget);
+  });
+
+  testWidgets('companies on the map open their page', (tester) async {
+    await start(tester);
+    await type(tester, 'software ojt test state');
+    await tap(tester, find.text('Test State University'));
+    await tap(tester, key('toggle_map'));
+    await tester.tap(find.byIcon(Icons.location_on).last);
+    await tester.pumpAndSettle();
+    expect(find.text('OJT: not known. Ask the company.'), findsOneWidget);
+  });
+
+  testWidgets('company screens fit 360 px at 200% text, light and dark', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearAllTestValues);
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(360, 640);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    for (final mode in Brightness.values) {
+      tester.platformDispatcher.platformBrightnessTestValue = mode;
+      await start(tester);
+      await type(tester, 'ojt test state');
+      await tap(tester, find.text('Test State University'));
+      await expectLater(tester, meetsGuideline(textContrastGuideline));
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await tap(tester, find.text('Test Software Inc.'));
+      await expectLater(tester, meetsGuideline(textContrastGuideline));
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.pumpWidget(const SizedBox());
+    }
   });
 }

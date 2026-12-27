@@ -12,9 +12,9 @@ area	32-C East	La Paz East; Lapaz East	near Laoag	18.20251	120.54224
 area	33-A Proper	La Paz Proper; Lapaz Proper	near Laoag	18.20345	120.53782	
 area	33-B Proper	La Paz Proper; Lapaz Proper	near Laoag	18.20246	120.53710	
 area	33-D Bagoroma	33-D; Barangay 33-D; Barangay Bagoroma	Davao City	7.06699	125.61464	
-area	34-A Norte West	Barangay № 34-A	near Laoag	18.18656	120.52620	
-area	34-B Norte East	Barangay № 34-B	near Laoag	18.18721	120.52891	
-area	35 Sur	Barangay № 35	near Laoag	18.18420	120.52675	
+area	34-A Norte West	Barangay 34-A	near Laoag	18.18656	120.52620	
+area	34-B Norte East	Barangay 34-B	near Laoag	18.18721	120.52891	
+area	35 Sur	Barangay 35	near Laoag	18.18420	120.52675	
 area	5-A Bankerohan	5-A; Barangay 5-A; Barangay Bankerohan	Davao City	7.06961	125.59889	
 area	508		Manila	14.59997	121.01924	
 area	50th District		Ozamiz	8.14785	123.84182	
@@ -147,8 +147,8 @@ area	Ambulong		Tanauan	14.08982	121.06023
 area	Amihan		Quezon City	14.63226	121.06854	
 area	Amistad		Tayug	16.03103	120.74270	
 area	Ampayon		Butuan	8.96127	125.60253	
+area	Ampid	Ampid 2	San Mateo	14.68700	121.11903	
 area	Ampid I	Ampid 1	San Mateo	14.68100	121.11929	
-area	Ampid Ⅱ	Ampid 2	San Mateo	14.68700	121.11903	
 area	Anabu I-A	Anabu 1-A	Imus	14.40291	120.94132	
 area	Anabu I-B	Anabu 1-B	Imus	14.39575	120.93914	
 area	Anabu I-C	Anabu 1-C	Imus	14.39684	120.94138	
@@ -285,8 +285,8 @@ area	Bagacay		Dumaguete	9.29967	123.29328
 area	Bagasa		Davao City	7.05688	125.50894	
 area	Bagatabao		Bagamanoc	13.94120	124.29196	
 area	Bagbag		Quezon City	14.69667	121.03063	
-area	Bagbag I	Bagbag Ⅰ; Bagbag 1; Bagbag Uno	Rosario	14.42268	120.86804	
-area	Bagbag II	Bagbag Ⅱ; Bagbag 2; Bagbag Dos	Rosario	14.42223	120.86541	
+area	Bagbag I	Bagbag; Bagbag 1; Bagbag Uno	Rosario	14.42268	120.86804	
+area	Bagbag II	Bagbag; Bagbag 2; Bagbag Dos	Rosario	14.42223	120.86541	
 area	Bagbaguin		Caloocan	14.71967	121.00402	
 area	Bagbaguin		Meycauayan	14.75801	121.00618	
 area	Bagbaguin		Santa Maria	14.81735	120.95815	
@@ -431,7 +431,7 @@ area	Balusong	Sitio Balusong	Davao City	7.05991	125.56687
 area	Balut		Manila	14.63464	120.96549	
 area	Balut		Orani	14.80208	120.53413	
 area	Balut		Orion	14.62276	120.58046	
-area	Balut Ⅰ	Balut 1	Pilar	14.68625	120.55760	
+area	Balut	Balut 1	Pilar	14.68625	120.55760	
 area	Bambang		Bocaue	14.78826	120.92817	
 area	Bambang		Bulakan	14.77637	120.88218	
 area	Bambang		Los Baños	14.17788	121.21814	
@@ -447,7 +447,7 @@ area	Banaoang		near Mangaldan	16.06045	120.40919
 area	Banawa	Sitio Banawa	Cebu City	10.31802	123.87805	
 area	Banawang		Bato	13.60368	124.29874	
 area	Banay-Banay		Cabuyao	14.25263	121.12887	
-area	Banay-banay Ⅰ		San Jose	13.88836	121.10467	
+area	Banay-banay		San Jose	13.88836	121.10467	
 area	Banaybanay	Banay-banay	Lipa	13.93142	121.11380	
 area	Banaybanay II	Banaybanay 2	San Jose	13.91750	121.10499	
 area	Bancal		Guagua	14.95676	120.63111	
@@ -506,6 +506,22 @@ area	Bapor		near Masbate City	12.37054	123.61712
 area	Barabad		Tagum	7.44324	125.81587	
 area	Barak	Sitio Barak	Pililla	14.42260	121.34167	
 area	Barandal		Calamba	14.19647	121.12528	
+area	Barangay		Baler	15.75766	121.56157	
+area	Barangay		Silay	10.78801	122.97596	
+area	Barangay		near Balangiga	11.10782	125.38490	
+area	Barangay		near Daet	14.11261	122.95705	
+area	Barangay		near Daet	14.11978	122.95003	
+area	Barangay	Barangay 1	Victorias	10.90355	123.06629	
+area	Barangay	Barangay 2	Malilipot	13.31902	123.73844	
+area	Barangay	Barangay 5	San Carlos	10.47920	123.41283	
+area	Barangay	Barangay 8	near Tuburan	10.72140	123.81664	
+area	Barangay	Barangay Dos	Ilog	10.02829	122.76688	
+area	Barangay	Barangay Tres	Hinigaran	10.26872	122.85103	
+area	Barangay	Barangay Tres	Pontevedra	10.36767	122.86776	
+area	Barangay	Barangay Uno	Ilog	10.01767	122.76522	
+area	Barangay	Barangay Uno	Pontevedra	10.37710	122.86798	
+area	Barangay	Barangay Uno; Barangay 1	Buenavista	13.25565	121.93929	
+area	Barangay -A		Manapla	10.95854	123.12182	
 area	Barangay 1		Alabat	14.10253	122.01281	
 area	Barangay 1		Alaminos	14.06242	121.24993	
 area	Barangay 1		Bacacay	13.29651	123.79455	
@@ -672,10 +688,10 @@ area	Barangay 2		near Maria Aurora	15.79531	121.47546
 area	Barangay 2		near Mercedes	14.10807	123.00204	
 area	Barangay 2		near Salcedo	11.14458	125.66066	
 area	Barangay 2		near San Policarpo	12.17928	125.50797	
+area	Barangay 2	Barangay	San Francisco	8.50837	125.98113	
 area	Barangay 2	Barangay II	Kabankalan	9.99551	122.81313	
 area	Barangay 2	Barangay II	Sipalay	9.74661	122.40079	
 area	Barangay 2	Barangay II; Poblacion 2; Poblacion II; Poblacion Dos	Indang	14.19508	120.87670	
-area	Barangay 2	Barangay Ⅱ	San Francisco	8.50837	125.98113	
 area	Barangay 2	Jones	Tacloban	11.24779	125.00611	
 area	Barangay 2	Poblacion 2 Salug	Catbalogan	11.77817	124.88180	
 area	Barangay 2	Poblacion 2; Poblacion Dos; Barangay Dos	Mamburao	13.22108	120.59444	
@@ -750,16 +766,16 @@ area	Barangay 3		near Camalig	13.18210	123.65349
 area	Barangay 3		near General MacArthur	11.24753	125.53928	
 area	Barangay 3		near Igbaras	10.71633	122.26374	
 area	Barangay 3		near Maria Aurora	15.79856	121.47508	
+area	Barangay 3	Barangay	San Francisco	8.50781	125.97354	
+area	Barangay 3	Barangay	near Mercedes	14.11025	123.00640	
 area	Barangay 3	Barangay III	Kabankalan	9.99287	122.81382	
 area	Barangay 3	Barangay III	Sipalay	9.74937	122.40858	
 area	Barangay 3	Barangay III; Poblacion 3; Poblacion III; Poblacion Tres	Indang	14.19657	120.87681	
-area	Barangay 3	Barangay Ⅲ	San Francisco	8.50781	125.97354	
-area	Barangay 3	Barangay Ⅲ	near Mercedes	14.11025	123.00640	
 area	Barangay 3	Nuestra Señora del Rosario	near Laoag	18.20514	120.59089	
+area	Barangay 3	Poblacion	San Jose	12.35559	121.06531	
 area	Barangay 3	Poblacion 3	Catbalogan	11.77657	124.88092	
 area	Barangay 3	Poblacion 3	Mulanay	13.52336	122.40768	
 area	Barangay 3	Poblacion 3; Poblacion Tres; Barangay Tres	Mamburao	13.22454	120.59519	
-area	Barangay 3	Poblacion Ⅲ	San Jose	12.35559	121.06531	
 area	Barangay 3-A	3-A	Davao City	7.06816	125.60652	
 area	Barangay 30		Bacolod	10.66346	122.95232	
 area	Barangay 30		Cagayan de Oro	8.48154	124.65006	
@@ -822,10 +838,10 @@ area	Barangay 4		near Casiguran	16.27610	122.12179
 area	Barangay 4		near General MacArthur	11.24687	125.53913	
 area	Barangay 4		near Igbaras	10.71679	122.26072	
 area	Barangay 4		near Maria Aurora	15.80039	121.47153	
+area	Barangay 4	Barangay	San Francisco	8.50620	125.97948	
+area	Barangay 4	Barangay	near Mercedes	14.10794	123.00901	
 area	Barangay 4	Barangay IV	Kabankalan	9.98969	122.81763	
 area	Barangay 4	Barangay IV; Poblacion 4; Poblacion IV; Poblacion Kwatro	Indang	14.19705	120.87429	
-area	Barangay 4	Barangay Ⅳ	San Francisco	8.50620	125.97948	
-area	Barangay 4	Barangay Ⅳ	near Mercedes	14.10794	123.00901	
 area	Barangay 4	Poblacion 4	Catbalogan	11.77537	124.88130	
 area	Barangay 4	Poblacion 4	Mulanay	13.52016	122.40392	
 area	Barangay 4	Poblacion 4	near Nasipit	8.98758	125.34129	
@@ -862,10 +878,10 @@ area	Barangay 5		near Camalig	13.18001	123.65561
 area	Barangay 5		near Casiguran	16.27795	122.12557	
 area	Barangay 5		near General MacArthur	11.24617	125.53905	
 area	Barangay 5		near Igbaras	10.72046	122.25888	
+area	Barangay 5	Barangay	San Francisco	8.50409	125.97898	
 area	Barangay 5	Barangay V	Kabankalan	9.99127	122.81212	
 area	Barangay 5	Barangay V	Sipalay	9.75370	122.40082	
-area	Barangay 5	Barangay Ⅴ	San Francisco	8.50409	125.97898	
-area	Barangay 5	Barangay Ⅴ; Barangay Singko	near Mercedes	14.10932	123.01014	
+area	Barangay 5	Barangay; Barangay Singko	near Mercedes	14.10932	123.01014	
 area	Barangay 5	Poblacion 5	Catbalogan	11.77441	124.88088	
 area	Barangay 5	Poblacion 5; Poblacion Singko; Barangay Singko	Mamburao	13.22462	120.59243	
 area	Barangay 5	San Pedro	near Laoag	18.19539	120.58718	
@@ -891,8 +907,8 @@ area	Barangay 6		near Casiguran	16.27512	122.12213
 area	Barangay 6		near General MacArthur	11.24529	125.53889	
 area	Barangay 6		near Giporlos	11.12236	125.45046	
 area	Barangay 6		near Salcedo	11.14772	125.66383	
+area	Barangay 6	Barangay	near Mercedes	14.11060	123.01131	
 area	Barangay 6	Barangay VI	Kabankalan	9.99063	122.80941	
-area	Barangay 6	Barangay Ⅵ	near Mercedes	14.11060	123.01131	
 area	Barangay 6	Poblacion 6	Catbalogan	11.77377	124.88112	
 area	Barangay 6	Poblacion 6; Poblacion Sais; Barangay Sais	Mamburao	13.22620	120.59128	
 area	Barangay 6	San Agustin	near Laoag	18.19683	120.58876	
@@ -921,9 +937,9 @@ area	Barangay 7		Tigbauan	10.67373	122.38185
 area	Barangay 7		near Calbiga	11.62584	125.01698	
 area	Barangay 7		near Camalig	13.18209	123.65694	
 area	Barangay 7		near Giporlos	11.12114	125.44642	
+area	Barangay 7	Barangay	near Mercedes	14.11051	123.01317	
 area	Barangay 7	Barangay VII	Kabankalan	9.98918	122.81253	
 area	Barangay 7	Barangay VII; Poblacion 7; Poblacion VII	Cuenca	13.89948	121.04682	
-area	Barangay 7	Barangay Ⅶ	near Mercedes	14.11051	123.01317	
 area	Barangay 7	Poblacion 7; Poblacion Siete; Barangay Siete	Mamburao	13.22390	120.59036	
 area	Barangay 7-A	Nuestra Señora de Natividad	near Laoag	18.19612	120.59008	
 area	Barangay 7-B	Nuestra Señora del Natividad	near Laoag	18.20298	120.59365	
@@ -1064,22 +1080,6 @@ area	Barangay VII-C		San Pablo	14.06920	121.32520
 area	Barangay VII-D		San Pablo	14.06873	121.32566	
 area	Barangay VII-E		San Pablo	14.06813	121.32353	
 area	Barangay VIII	Barangay 8; Ocho	near Vigan	17.57088	120.38406	
-area	Barangay Ⅰ		near Daet	14.11261	122.95705	
-area	Barangay Ⅰ	Barangay 1	Victorias	10.90355	123.06629	
-area	Barangay Ⅰ	Barangay Uno	Ilog	10.01767	122.76522	
-area	Barangay Ⅰ	Barangay Uno	Pontevedra	10.37710	122.86798	
-area	Barangay Ⅰ	Barangay Uno; Barangay 1	Buenavista	13.25565	121.93929	
-area	Barangay Ⅱ	Barangay 2	Malilipot	13.31902	123.73844	
-area	Barangay Ⅱ	Barangay Dos	Ilog	10.02829	122.76688	
-area	Barangay Ⅱ-A		Manapla	10.95854	123.12182	
-area	Barangay Ⅲ		Baler	15.75766	121.56157	
-area	Barangay Ⅲ	Barangay Tres	Hinigaran	10.26872	122.85103	
-area	Barangay Ⅲ	Barangay Tres	Pontevedra	10.36767	122.86776	
-area	Barangay Ⅳ		near Daet	14.11978	122.95003	
-area	Barangay Ⅴ		Silay	10.78801	122.97596	
-area	Barangay Ⅴ		near Balangiga	11.10782	125.38490	
-area	Barangay Ⅴ	Barangay 5	San Carlos	10.47920	123.41283	
-area	Barangay Ⅷ	Barangay 8	near Tuburan	10.72140	123.81664	
 area	Barangka		Marikina	14.63279	121.08221	
 area	Barangka Ibaba		Mandaluyong	14.56846	121.04006	
 area	Barangka Ilaya		Mandaluyong	14.57038	121.04518	
@@ -1342,7 +1342,7 @@ area	Bucot		Aliaga	15.50310	120.87192
 area	Budbud		Davao City	7.22535	125.64034	
 area	Bued		Binalonan	16.04064	120.58988	
 area	Bued		Calasiao	16.01889	120.37442	
-area	Buena Suerte	Zone II; Zone Ⅱ; Zone 2	El Nido	11.18014	119.38880	
+area	Buena Suerte	Zone II; Zone; Zone 2	El Nido	11.18014	119.38880	
 area	Buenaflor		Tacurong	6.69896	124.65691	
 area	Buenavista		Baras	13.65874	124.36739	
 area	Buenavista		Santa Maria	14.80214	120.98841	
@@ -1838,7 +1838,7 @@ area	Centro San Antonio		near Ilagan	17.09223	121.95961
 area	Centro Sur		Pandan	11.71899	122.09744	
 area	Centro Sur		near Alcala	17.90202	121.65696	
 area	Centro Sur		near Santo Niño	17.88150	121.56868	
-area	Centro Uno	Centro Ⅰ; Centro 1	Sanchez Mira	18.55833	121.23534	
+area	Centro Uno	Centro; Centro 1	Sanchez Mira	18.55833	121.23534	
 area	Centro V		Tuguegarao	17.60846	121.72686	
 area	Centro VI		Tuguegarao	17.61053	121.72691	
 area	Centro VII		Tuguegarao	17.61318	121.72835	
@@ -1908,10 +1908,10 @@ area	Concepcion		San Pablo	14.07936	121.33890
 area	Concepcion		Virac	13.57760	124.22874	
 area	Concepcion		Zaragoza	15.44435	120.79595	
 area	Concepcion		near Cervantes	16.99146	120.73553	
-area	Concepcion Dos	Concepcion II; Concepcion Ⅱ; Concepcion 2	Marikina	14.64059	121.12082	
+area	Concepcion Dos	Concepcion II; Concepcion; Concepcion 2	Marikina	14.64059	121.12082	
 area	Concepcion Grande		Naga	13.61953	123.22143	
 area	Concepcion Pequeña		Naga	13.62106	123.20104	
-area	Concepcion Uno	Concepcion Ⅰ; Concepcion I; Concepcion 1	Marikina	14.65105	121.10412	
+area	Concepcion Uno	Concepcion; Concepcion I; Concepcion 1	Marikina	14.65105	121.10412	
 area	Concepcion-Montes		Iloilo City	10.69383	122.57938	
 area	Conchu		Trece Martires	14.24886	120.88651	
 area	Concordia		Bolinao	16.38589	119.88857	
@@ -1926,7 +1926,7 @@ area	Corazon		Calumpit	14.91357	120.76852
 area	Corazon		near Catmon	10.72078	124.01173	
 area	Corazon de Jesus		San Juan	14.60669	121.03148	
 area	Cormidal		Tabaco	13.36188	123.73542	
-area	Corong-corong	Zone IV; Zone Ⅳ; Zone 4	El Nido	11.16515	119.39849	
+area	Corong-corong	Zone IV; Zone; Zone 4	El Nido	11.16515	119.39849	
 area	Cota na Daco		Gubat	12.92699	124.12017	
 area	Cotcot	Kotkot	near Lilo-an	10.42758	124.00167	
 area	Cottonwood Heights	Cottonwood Heights Subdivision	Antipolo	14.60107	121.18621	
@@ -2107,6 +2107,10 @@ area	Dingle		Miagao	10.65884	122.27019
 area	Diniwid	Sitio Diniwid	Malay	11.97687	121.91215	
 area	Dionaela		Pandan	11.72106	122.09022	
 area	Dionisio S. Garcia	D. S. Garcia	Cabanatuan	15.47243	120.95932	
+area	District		Sibalom	10.79034	122.01867	
+area	District		near San Jacinto	12.56863	123.72894	
+area	District	District 1	Cuyapo	15.77947	120.66457	
+area	District	Poblacion	Jaro	11.19167	124.78268	
 area	District 1		Baguio	16.42312	120.62091	
 area	District 1		near Benito Soliven	16.97971	121.95862	
 area	District 10		Baguio	16.41142	120.59813	
@@ -2140,10 +2144,6 @@ area	District II-A	District 2-A; Barangay II-A; Barangay 2-A	Mataasnakahoy	13.95
 area	District III	District 3	Mataasnakahoy	13.96129	121.11075	
 area	District III	District 3; Distrito Tres; District Three	Cauayan	16.93273	121.77766	
 area	District IV	District 4	Mataasnakahoy	13.96053	121.11740	
-area	District Ⅰ	District 1	Cuyapo	15.77947	120.66457	
-area	District Ⅱ		Sibalom	10.79034	122.01867	
-area	District Ⅱ		near San Jacinto	12.56863	123.72894	
-area	District Ⅳ	Poblacion Ⅳ	Jaro	11.19167	124.78268	
 area	Disud		Sindangan	8.25303	123.00154	
 area	Dita		Santa Rosa	14.28261	121.11114	
 area	Diversion		San Leonardo	15.36590	120.93988	
@@ -2288,7 +2288,7 @@ area	Fatima		Liloy	8.11888	122.66668
 area	Fatima		San Pedro	14.35517	121.05363	
 area	Fatima		near Ubay	10.05612	124.47612	
 area	Fatima	Sitio Fatima	Santa Cruz	6.95910	125.47740	
-area	Fatima	Zone Ⅰ	Del Gallego	13.92104	122.59502	
+area	Fatima	Zone	Del Gallego	13.92104	122.59502	
 area	Fatima I	Area E; Fatima 1	San Jose del Monte	14.84675	121.04503	
 area	Fatima II	Fatima 2	San Jose del Monte	14.84325	121.04405	
 area	Fatima III	Fatima 3	San Jose del Monte	14.84534	121.04536	
@@ -2331,8 +2331,8 @@ area	Galicia I	Galicia 1	Mendez	14.12809	120.90557
 area	Galicia II	Galicia 2	Mendez	14.12638	120.90609	
 area	Galicia III	Galicia 3	Mendez	14.11978	120.90929	
 area	Gamaon		Bislig	8.18424	126.34818	
-area	Gamay Occidental Ⅱ		near Gamay	12.38591	125.29883	
-area	Gamay Oriental Ⅱ		near Gamay	12.38532	125.30232	
+area	Gamay Occidental		near Gamay	12.38591	125.29883	
+area	Gamay Oriental		near Gamay	12.38532	125.30232	
 area	Gampis		Sindangan	8.23156	122.99658	
 area	Gamuton		Alegria	9.46280	125.57545	
 area	Ganaderia		Palayan	15.54281	121.08796	
@@ -2892,10 +2892,10 @@ area	Ligas II	Ligas 2	Bacoor	14.44179	120.97222
 area	Ligaya		Odiongan	12.40372	121.98339	
 area	Ligid	Ligid-Tipas	Taguig	14.54197	121.08038	
 area	Ligtasan		Tarlac City	15.48508	120.59470	
-area	Ligtong I	Ligtong Ⅰ; Ligtong 1	Rosario	14.42798	120.86741	
-area	Ligtong II	Ligtong Ⅱ; Ligtong 2	Rosario	14.42619	120.87163	
-area	Ligtong III	Ligtong Ⅲ; Ligtong 3	Rosario	14.42283	120.87263	
-area	Ligtong IV	Ligtong Ⅳ; Ligtong 4	Rosario	14.42636	120.86647	
+area	Ligtong I	Ligtong; Ligtong 1	Rosario	14.42798	120.86741	
+area	Ligtong II	Ligtong; Ligtong 2	Rosario	14.42619	120.87163	
+area	Ligtong III	Ligtong; Ligtong 3	Rosario	14.42283	120.87263	
+area	Ligtong IV	Ligtong; Ligtong 4	Rosario	14.42636	120.86647	
 area	Likbah		near Panglima Estino	5.95663	121.19623	
 area	Likud Bakkao		Turtle Islands	6.07622	118.31752	
 area	Limaha	Barangay 14; Barangay Limaha	Butuan	8.95127	125.53331	
@@ -3025,7 +3025,7 @@ area	Lupa	Sitio Lupa	Mandaue	10.35061	123.93013
 area	Lupang Arenda		Taytay	14.53718	121.10972	
 area	Lupok		near Guiuan	11.03953	125.71509	
 area	Luquilu		near Cabagan	17.42634	121.75944	
-area	Luray Ⅱ	Luray Dos; Luray 2	near Toledo	10.38194	123.64398	
+area	Luray	Luray Dos; Luray 2	near Toledo	10.38194	123.64398	
 area	Lusad	District 6	Dagami	11.06288	124.90219	
 area	Luta del Norte	Luta Norte	Malvar	14.03950	121.15972	
 area	Luta del Sur	Luta Sur	Malvar	14.03585	121.16070	
@@ -3381,7 +3381,7 @@ area	Marulas		Caloocan	14.63827	120.97777
 area	Marulas		Kawit	14.44586	120.90875	
 area	Marulas		Valenzuela	14.67377	120.98174	
 area	Marvel		Isabel	10.92790	124.43429	
-area	Masagana	Zone III; Zone Ⅲ; Zone 3	El Nido	11.18725	119.39480	
+area	Masagana	Zone III; Zone; Zone 3	El Nido	11.18725	119.39480	
 area	Masalukot I		Candelaria	13.94072	121.42965	
 area	Masantol		Orani	14.80247	120.53541	
 area	Masaya		Rosario	13.83798	121.18478	
@@ -3523,7 +3523,7 @@ area	Muzon		Malabon	14.67418	120.95158
 area	Muzon		San Jose del Monte	14.80194	121.03466	
 area	Muzon		Taytay	14.54363	121.14449	
 area	Muzon East		San Jose del Monte	14.81099	121.03892	
-area	Muzon I	Muzon Ⅰ; Muzon 1	Rosario	14.41891	120.85740	
+area	Muzon I	Muzon; Muzon 1	Rosario	14.41891	120.85740	
 area	Muzon Proper		San Jose del Monte	14.80395	121.03412	
 area	Muzon South		San Jose del Monte	14.79239	121.03590	
 area	Muzon West		San Jose del Monte	14.80342	121.03171	
@@ -3558,7 +3558,7 @@ area	Nanaguan		near Ilagan	17.14077	121.99172
 area	Nancamaliran East		Urdaneta	15.97469	120.54756	
 area	Nancamaliran West		Urdaneta	15.97777	120.54060	
 area	Nancayasan		Urdaneta	15.95296	120.57715	
-area	Nangalisan East	Barangay № 51-A	near San Nicolas	18.18334	120.59137	
+area	Nangalisan East	Barangay 51-A	near San Nicolas	18.18334	120.59137	
 area	Nangka		Marikina	14.67291	121.10921	
 area	Nangka		Panabo	7.29936	125.67602	
 area	Nangka		near Consolacion	10.37075	123.96282	
@@ -3864,7 +3864,7 @@ area	Parang		Marikina	14.65886	121.11173
 area	Parang		near Jose Panganiban	14.28167	122.69317	
 area	Parang-Parang		Orani	14.79604	120.53801	
 area	Paratong		near Paoay	18.05760	120.51807	
-area	Paratong № 3		Bangar	16.88966	120.40412	
+area	Paratong 3		Bangar	16.88966	120.40412	
 area	Pari-an	Parian	Cebu City	10.29886	123.90266	
 area	Parian		Calamba	14.21372	121.15102	
 area	Parian		Mexico	15.06593	120.71808	
@@ -4209,6 +4209,7 @@ area	Poblacion		Puerto Galera	13.49789	120.95453
 area	Poblacion		Rapu-Rapu	13.18673	124.12557	
 area	Poblacion		Rizal	17.84878	121.34552	
 area	Poblacion		Sabangan	17.00473	120.92325	
+area	Poblacion		Sagay	10.89400	123.40241	
 area	Poblacion		Sagay	9.10511	124.72349	
 area	Poblacion		Samboan	9.52941	123.30698	
 area	Poblacion		Sampaloc	14.16180	121.63856	
@@ -4509,6 +4510,7 @@ area	Poblacion		near Siay	7.70752	122.85805
 area	Poblacion		near Sibonga	10.01678	123.61568	
 area	Poblacion		near Sierra Bullones	9.81083	124.29262	
 area	Poblacion		near Sigay	17.07935	120.60967	
+area	Poblacion		near Sikatuna	9.68726	123.97340	
 area	Poblacion		near Sinacaban	8.28489	123.84302	
 area	Poblacion		near Sogod	10.74950	124.00414	
 area	Poblacion		near Sugbongcogon	8.95606	124.78794	
@@ -4543,6 +4545,7 @@ area	Poblacion		near Vallehermoso	10.33557	123.32467
 area	Poblacion		near Villareal	11.56761	124.92796	
 area	Poblacion		near Villaviciosa	17.43727	120.62664	
 area	Poblacion	Bahbah	Prosperidad	8.60595	125.91277	
+area	Poblacion	Barangay 2; Poblacion 2; Poblacion Dos	Santa Cruz	13.07912	120.71900	
 area	Poblacion	Barrio Trece	Santo Niño	6.43763	124.67306	
 area	Poblacion	Bislig; Bislig Proper	Bislig	8.21786	126.31573	
 area	Poblacion	Can-avid Poblacion	near Can-avid	11.99689	125.44838	
@@ -4564,8 +4567,17 @@ area	Poblacion	Narra	Narra	9.26699	118.40289
 area	Poblacion	Oquendo	Calbayog	12.12950	124.53648	
 area	Poblacion	Pardo	Cebu City	10.27902	123.85550	
 area	Poblacion	Patay	Sagada	17.08454	120.90065	
+area	Poblacion	Poblacion 1; Poblacion Uno	near Tamparan	7.87601	124.32477	
+area	Poblacion	Poblacion 2	Hindang	10.43313	124.72783	
+area	Poblacion	Poblacion 3	Estancia	11.45705	123.15502	
+area	Poblacion	Poblacion 3	near Carcar	10.10867	123.64641	
+area	Poblacion	Poblacion 6; Ilaud; Barangay 6	Tanjay	9.51918	123.16285	
+area	Poblacion	Poblacion 7; Barangay 7	near Tuburan	10.72540	123.82331	
 area	Poblacion	Poblacion District	Baybay	10.67763	124.79756	
+area	Poblacion	Poblacion Dos; Poblacion 2	near Oroquieta	8.48257	123.80805	
 area	Poblacion	Poblacion Proper	near Sadanga	17.16819	121.02638	
+area	Poblacion	Poblacion Uno	near Victoria	13.17246	121.27973	
+area	Poblacion	Poblacion Uno; Poblacion 1	Nagcarlan	14.13758	121.41651	
 area	Poblacion	Salegseg	near Balbalan	17.50009	121.20187	
 area	Poblacion	San Pedro	near Sison	9.65822	125.52699	
 area	Poblacion	Santa Elena	Santa Elena	14.18263	122.39383	
@@ -4589,10 +4601,10 @@ area	Poblacion 1		near Pasuquin	18.33337	120.61841
 area	Poblacion 1		near Piat	17.78694	121.48269	
 area	Poblacion 1	Barangay 1	Romblon	12.57644	122.26835	
 area	Poblacion 1	Pob. 1; Poblacion I; Poblacion Uno; Barangay 1; Barangay I; Barangay Uno	General Mariano Alvarez	14.29440	121.00554	
+area	Poblacion 1	Poblacion	Siaton	9.06354	123.03218	
 area	Poblacion 1	Poblacion I	Cotabato City	7.22500	124.25556	
 area	Poblacion 1	Poblacion I	Pigcawayan	7.27575	124.42561	
-area	Poblacion 1	Poblacion Ⅰ	Siaton	9.06354	123.03218	
-area	Poblacion 1	Poblacion Ⅰ; Tinago; Poblacion Uno; Barangay 1	Dumaguete	9.30342	123.31108	
+area	Poblacion 1	Poblacion; Tinago; Poblacion Uno; Barangay 1	Dumaguete	9.30342	123.31108	
 area	Poblacion 10		near Lawa-an	11.14360	125.30374	
 area	Poblacion 11	Barangay 11	near Cabadbaran	9.12055	125.53557	
 area	Poblacion 12	Barangay 12	near Cabadbaran	9.11634	125.54022	
@@ -4609,11 +4621,11 @@ area	Poblacion 2		near Basud	14.06988	122.96245
 area	Poblacion 2		near Pasuquin	18.33130	120.61950	
 area	Poblacion 2		near Piat	17.79161	121.48144	
 area	Poblacion 2		near San Sebastian	11.71207	125.01695	
+area	Poblacion 2	Barangay 2	Dumaguete	9.30242	123.30657	
 area	Poblacion 2	Pob. 2; Poblacion II; Poblacion Dos; Barangay 2; Barangay II; Barangay Dos	General Mariano Alvarez	14.29649	121.00893	
 area	Poblacion 2	Poblacion II	Cotabato City	7.21739	124.25513	
 area	Poblacion 2	Poblacion II	Pigcawayan	7.27936	124.42063	
 area	Poblacion 2	Poblacion II	Siaton	9.06495	123.03808	
-area	Poblacion 2	Poblacion № 2; Barangay 2	Dumaguete	9.30242	123.30657	
 area	Poblacion 3		Daram	11.63842	124.79706	
 area	Poblacion 3		Hamtic	10.70076	121.98197	
 area	Poblacion 3		Midsayap	7.19024	124.53268	
@@ -4623,7 +4635,7 @@ area	Poblacion 3		Tagbilaran	9.64161	123.85970
 area	Poblacion 3		near Buenavista	8.97263	125.41388	
 area	Poblacion 3		near Pasuquin	18.33034	120.61492	
 area	Poblacion 3		near San Sebastian	11.71079	125.01775	
-area	Poblacion 3	Barangay Ⅲ	Coron	11.99681	120.20272	
+area	Poblacion 3	Barangay	Coron	11.99681	120.20272	
 area	Poblacion 3	Pob. 3; Poblacion III; Poblacion Tres; Barangay 3; Barangay III; Barangay Tres	General Mariano Alvarez	14.29544	121.00975	
 area	Poblacion 3	Poblacion III	Cotabato City	7.21541	124.25394	
 area	Poblacion 3	Poblacion III	Pigcawayan	7.27949	124.42676	
@@ -4651,9 +4663,9 @@ area	Poblacion 7	Barangay 7	near Cabadbaran	9.12583	125.53523
 area	Poblacion 7	Poblacion No. 7; Barangay 7	Dumaguete	9.30834	123.30471	
 area	Poblacion 7	Poblacion VII; Tukananes	Cotabato City	7.22661	124.25123	
 area	Poblacion 8		Midsayap	7.20662	124.54017	
+area	Poblacion 8	Barangay 8	Dumaguete	9.30320	123.30422	
 area	Poblacion 8	Barangay 8	near Cabadbaran	9.12331	125.53675	
 area	Poblacion 8	Poblacion VIII; Kakar	Cotabato City	7.19791	124.25665	
-area	Poblacion 8	Poblacion № 8; Barangay 8	Dumaguete	9.30320	123.30422	
 area	Poblacion 9	Poblacion IX; Biniruan	Cotabato City	7.20441	124.26224	
 area	Poblacion A		Camiling	15.69155	120.41605	
 area	Poblacion A		M'lang	6.94569	124.88684	
@@ -4683,13 +4695,13 @@ area	Poblacion Centro	Centro	near Clarin	9.96219	124.02623
 area	Poblacion D		Rosario	13.84427	121.20425	
 area	Poblacion D		Tarangnan	11.90760	124.74683	
 area	Poblacion D		near Dueñas	11.06307	122.62419	
+area	Poblacion District		San Miguel	13.64089	124.30234	
+area	Poblacion District	Poblacion - District 1	Julita	10.97273	124.95976	
+area	Poblacion District	Poblacion 3; Poblacion District 3	Dauin	9.19335	123.26641	
+area	Poblacion District	Poblacion; Poblacion 2	near Brooke's Point	8.77872	117.83607	
 area	Poblacion District I		Gigmoto	13.78054	124.39265	
 area	Poblacion District I	Poblacion 1; Poblacion I	Dauin	9.18829	123.26196	
 area	Poblacion District III		Gigmoto	13.77558	124.39229	
-area	Poblacion District Ⅰ	Poblacion - District 1	Julita	10.97273	124.95976	
-area	Poblacion District Ⅱ		San Miguel	13.64089	124.30234	
-area	Poblacion District Ⅱ	Poblacion Ⅱ; Poblacion 2	near Brooke's Point	8.77872	117.83607	
-area	Poblacion District Ⅲ	Poblacion 3; Poblacion District 3	Dauin	9.19335	123.26641	
 area	Poblacion Dos	Dos	Bansalan	6.78930	125.21043	
 area	Poblacion Dos	Poblacion 2	Hinabangan	11.70084	125.06695	
 area	Poblacion E		Rosario	13.84232	121.20489	
@@ -4731,6 +4743,7 @@ area	Poblacion I		Tuao	17.73766	121.45602
 area	Poblacion I		near Currimao	18.01950	120.48601	
 area	Poblacion I		near Talalora	11.52996	124.83535	
 area	Poblacion I	Barangay 1; Poblacion 1; Poblacion Uno	Santa Cruz	13.07303	120.72225	
+area	Poblacion I	Poblacion	near Clarin	8.20041	123.86262	
 area	Poblacion I	Poblacion 1	Mabini	9.86507	124.52400	
 area	Poblacion I	Poblacion 1	Mendez	14.12924	120.90603	
 area	Poblacion I	Poblacion 1	San Jose del Monte	14.80882	121.04560	
@@ -4741,7 +4754,6 @@ area	Poblacion I	Poblacion 1	near Santiago	9.26475	125.55901
 area	Poblacion I	Poblacion 1; Barangay I; Barangay 1	Alfonso	14.14044	120.85535	
 area	Poblacion I	Poblacion 1; Barangay I; Barangay 1	General Emilio Aguinaldo	14.18321	120.79765	
 area	Poblacion I	Poblacion 1; Barangay I; Barangay 1	Silang	14.22471	120.97312	
-area	Poblacion I	Poblacion Ⅰ	near Clarin	8.20041	123.86262	
 area	Poblacion I-A	Poblacion 1-A; Barangay I-A; Barangay 1-A	Ternate	14.28344	120.71929	
 area	Poblacion II		Agdangan	13.87796	121.91430	
 area	Poblacion II		Calatagan	13.83540	120.63107	
@@ -4864,20 +4876,21 @@ area	Poblacion Sur		near Talavera	15.57807	120.91828
 area	Poblacion Tabuc		Mambusao	11.42851	122.60002	
 area	Poblacion Ubos		near Loay	9.60040	124.00952	
 area	Poblacion Ubos		near Pintuyan	9.94487	125.24955	
+area	Poblacion Uno	Poblacion	Tagbilaran	9.63698	123.86149	
 area	Poblacion Uno	Poblacion 1	Hinabangan	11.70192	125.06782	
-area	Poblacion Uno	Poblacion Ⅰ	Tagbilaran	9.63698	123.86149	
 area	Poblacion Uno	Uno	Bansalan	6.78182	125.21658	
 area	Poblacion V	Poblacion 5	Mendez	14.13257	120.90349	
 area	Poblacion V	Poblacion 5; Barangay V; Barangay 5	Alfonso	14.13531	120.85422	
 area	Poblacion V	Poblacion 5; Barangay V; Barangay 5	Silang	14.21934	120.97038	
-area	Poblacion V	Poblacion Ⅴ; Poblacion 5; Poblacion Singko	Balabac	7.98851	117.06817	
+area	Poblacion V	Poblacion; Poblacion 5; Poblacion Singko	Balabac	7.98851	117.06817	
 area	Poblacion VI	Poblacion 6	Mendez	14.13354	120.90497	
-area	Poblacion VI	Poblacion Ⅵ; Poblacion 6; Poblacion Sais	Balabac	7.98365	117.05618	
+area	Poblacion VI	Poblacion; Poblacion 6; Poblacion Sais	Balabac	7.98365	117.05618	
 area	Poblacion VII	Poblacion 7	Mendez	14.13368	120.90270	
 area	Poblacion VII	Poblacion 7; Lawton; Barangay 7	Tanjay	9.51586	123.16566	
 area	Poblacion VIII	Poblacion 8; Pancil; Barangay 8	Tanjay	9.51030	123.15605	
 area	Poblacion Vieja		near Batuan	9.79976	124.13572	
 area	Poblacion Ward		near Guiuan	11.03076	125.72361	
+area	Poblacion Ward	Poblacion 1	near Minglanilla	10.24456	123.79796	
 area	Poblacion Ward 1		near Guiuan	11.02696	125.72694	
 area	Poblacion Ward 10		near Guiuan	11.03449	125.72032	
 area	Poblacion Ward 11		near Guiuan	11.03482	125.72023	
@@ -4891,7 +4904,6 @@ area	Poblacion Ward 7		near Guiuan	11.03007	125.72397
 area	Poblacion Ward 8		near Guiuan	11.03323	125.72568	
 area	Poblacion Ward 9		near Guiuan	11.03251	125.72116	
 area	Poblacion Ward 9-A		near Guiuan	11.03382	125.72326	
-area	Poblacion Ward Ⅰ	Poblacion 1	near Minglanilla	10.24456	123.79796	
 area	Poblacion West		Alcala	15.84536	120.51972	
 area	Poblacion West		Alitagtag	13.86420	121.00387	
 area	Poblacion West		Calasiao	16.00964	120.35537	
@@ -4918,6 +4930,7 @@ area	Poblacion West		near Umingan	15.92624	120.83908
 area	Poblacion West	East	Candoni	9.82828	122.63903	
 area	Poblacion Weste		near Catigbi-an	9.84951	123.99831	
 area	Poblacion Weste		near Santa Cruz	17.08274	120.44841	
+area	Poblacion Zone		Estancia	11.45525	123.14977	
 area	Poblacion Zone 1		Javier	10.79242	124.93948	
 area	Poblacion Zone 1		Mayorga	10.90537	125.00710	
 area	Poblacion Zone 2		Javier	10.78811	124.93919	
@@ -4926,19 +4939,6 @@ area	Poblacion Zone 3		Mayorga	10.90065	125.00504
 area	Poblacion Zone I		near San Quintin	15.98124	120.81308	
 area	Poblacion Zone II		near San Quintin	15.98506	120.81358	
 area	Poblacion Zone III		near San Quintin	15.98468	120.80991	
-area	Poblacion Zone Ⅱ		Estancia	11.45525	123.14977	
-area	Poblacion Ⅰ		near Sikatuna	9.68726	123.97340	
-area	Poblacion Ⅰ	Poblacion 1; Poblacion Uno	near Tamparan	7.87601	124.32477	
-area	Poblacion Ⅰ	Poblacion Uno	near Victoria	13.17246	121.27973	
-area	Poblacion Ⅰ	Poblacion Uno; Poblacion 1	Nagcarlan	14.13758	121.41651	
-area	Poblacion Ⅱ		Sagay	10.89400	123.40241	
-area	Poblacion Ⅱ	Barangay 2; Poblacion 2; Poblacion Dos	Santa Cruz	13.07912	120.71900	
-area	Poblacion Ⅱ	Poblacion 2	Hindang	10.43313	124.72783	
-area	Poblacion Ⅱ	Poblacion Dos; Poblacion 2	near Oroquieta	8.48257	123.80805	
-area	Poblacion Ⅲ	Poblacion 3	Estancia	11.45705	123.15502	
-area	Poblacion Ⅲ	Poblacion 3	near Carcar	10.10867	123.64641	
-area	Poblacion Ⅵ	Poblacion 6; Ilaud; Barangay 6	Tanjay	9.51918	123.16285	
-area	Poblacion Ⅶ	Poblacion 7; Barangay 7	near Tuburan	10.72540	123.82331	
 area	Pocal-pocal	Pocalpocal	Alaminos	16.14814	119.99621	
 area	Poctol		near Bulusan	12.75301	124.13390	
 area	Poctoy		Odiongan	12.41221	121.99294	
@@ -4957,7 +4957,7 @@ area	Pook		Taal	13.88612	120.92620
 area	Poro		San Fernando	16.60686	120.30460	
 area	Port Area		Isabela	6.70710	121.97064	
 area	Port Area		Manila	14.58896	120.96861	
-area	Port Holland Zone Ⅲ	Samal Village; Port Holland Zone 3	Maluso	6.54970	121.87085	
+area	Port Holland Zone	Samal Village; Port Holland Zone 3	Maluso	6.54970	121.87085	
 area	Poso	Barangay 5	Donsol	12.90727	123.59639	
 area	Post Proper Northside		Taguig	14.56357	121.05396	
 area	Post Proper Southside		Taguig	14.54167	121.04646	
@@ -5229,9 +5229,9 @@ area	Sagua Banua		Valladolid	10.45307	122.82480
 area	Saguin		San Fernando	15.09867	120.62077	
 area	Sahud Ulan	Sahud-Ulan	Tanza	14.37101	120.82406	
 area	Saimsim		Calamba	14.16744	121.14617	
+area	Saint Francis		Limay	14.57179	120.59325	
 area	Saint Francis		Meycauayan	14.73377	120.95697	
 area	Saint Francis Executive Village		Silay	10.79009	122.98220	
-area	Saint Francis Ⅱ		Limay	14.57179	120.59325	
 area	Saint Ignatius		Quezon City	14.61304	121.07304	
 area	Saint Joseph		Davao City	7.17676	125.59895	
 area	Saint Joseph Village	St. Joseph; Saint Joseph	Baguio	16.41737	120.61043	
@@ -5365,7 +5365,7 @@ area	San Antonio		near Aparri	18.35906	121.64050
 area	San Antonio		near Cabangan	15.16171	120.05385	
 area	San Antonio		near Candon	17.19365	120.44682	
 area	San Antonio	District 5	Dagami	11.06528	124.90475	
-area	San Antonio	Zone Ⅱ	Del Gallego	13.92306	122.59387	
+area	San Antonio	Zone	Del Gallego	13.92306	122.59387	
 area	San Antonio 1		San Pablo	14.01193	121.33801	
 area	San Antonio I	San Antonio 1	Noveleta	14.42507	120.88407	
 area	San Antonio II	San Antonio 2	Noveleta	14.41870	120.88561	
@@ -6240,8 +6240,8 @@ area	Silangan		Quezon City	14.62738	121.05925
 area	Silangan		San Mateo	14.65710	121.15215	
 area	Silangan		Santa Maria	14.88712	120.98761	
 area	Silangan		near San Fernando	12.48089	123.76469	
-area	Silangan I	Silangan Ⅰ; Silangan 1	Rosario	14.41966	120.86062	
-area	Silangan II	Silangan Ⅱ; Silangan 2	Rosario	14.41691	120.85876	
+area	Silangan I	Silangan; Silangan 1	Rosario	14.41966	120.86062	
+area	Silangan II	Silangan; Silangan 2	Rosario	14.41691	120.85876	
 area	Silucap		Liloy	8.07207	122.64735	
 area	Silway		General Santos	6.10610	125.16528	
 area	Sima	Poblacion Sima	near Dumanjug	10.05401	123.43600	
@@ -6473,7 +6473,7 @@ area	Tamnag	Poblacion	Lutayan	6.55986	124.85927
 area	Tampakan	Tampakan Laminusa	Siasi	5.55552	120.91375	
 area	Tampalan		Isabela	6.71009	121.96451	
 area	Tampo		near Botolan	15.29167	120.02373	
-area	Tampocon Ⅱ	Tampocon Dos; Tampocon 2	near Ayungon	9.85404	123.14211	
+area	Tampocon	Tampocon Dos; Tampocon 2	near Ayungon	9.85404	123.14211	
 area	Tampok		Hagonoy	14.84783	120.73607	
 area	Tan Pael		Tigbauan	10.67008	122.38021	
 area	Tanag	Sitio Tanag	Montalban	14.76145	121.15302	
@@ -6856,7 +6856,7 @@ area	Wawa		Pililla	14.47980	121.30609
 area	Wawa		Taguig	14.52171	121.07507	
 area	Wawa		Tanay	14.49181	121.28467	
 area	Wawa		near Pinamalayan	13.03720	121.49251	
-area	Wawa III	Wawa Ⅲ; Wawa 3	Rosario	14.40911	120.84715	
+area	Wawa III	Wawa; Wawa 3	Rosario	14.40911	120.84715	
 area	Wawandue		Subic	14.87808	120.23108	
 area	Wawang Pulo		Valenzuela	14.73340	120.92773	
 area	Wenceslao Village		Lubao	14.97310	120.56860	
@@ -6912,16 +6912,22 @@ area	Zapote		Las Piñas	14.46587	120.96805
 area	Zapote I	Zapote 1	Bacoor	14.46429	120.96392	
 area	Zapote II	Zapote 2	Bacoor	14.46394	120.96609	
 area	Zapote III	Zapote 3; Longos; Lungos	Bacoor	14.46937	120.96267	
+area	Zone		Del Gallego	13.92156	122.59839	
+area	Zone	Zone 2	Murcia	10.60663	123.04198	
+area	Zone	Zone 2	Zamboanga City	6.91869	122.07106	
+area	Zone	Zone 2	near San Mariano	16.98154	122.01498	
+area	Zone	Zone 3	near Socorro	13.05443	121.40795	
+area	Zone	Zone Uno; Zone 1	Zamboanga City	6.90618	122.07176	
 area	Zone 1		Atimonan	14.00126	121.92534	
 area	Zone 1		Baybay	10.68042	124.80646	
 area	Zone 1		Pulupandan	10.51542	122.80372	
 area	Zone 1		near San Roque	12.53452	124.87652	
+area	Zone 1	Zone	Talisay	10.74539	122.97120	
 area	Zone 1	Zone 1 Poblacion	near Bangued	17.60403	120.62082	
 area	Zone 1	Zone I	Dasmariñas	14.32986	120.93556	
 area	Zone 1	Zone I	Digos	6.75815	125.35614	
 area	Zone 1	Zone I	near Iba	15.32832	119.97611	
 area	Zone 1	Zone I	near Sogod	10.38402	124.97892	
-area	Zone 1	Zone Ⅰ	Talisay	10.74539	122.97120	
 area	Zone 1-A		Pulupandan	10.51296	122.80593	
 area	Zone 1-A	Zone I-A; Zone 1-B; Zone I-B	Dasmariñas	14.33504	120.93797	
 area	Zone 10		Talisay	10.73122	122.97759	
@@ -6940,9 +6946,9 @@ area	Zone 2		Atimonan	13.99994	121.92303
 area	Zone 2		Baybay	10.67959	124.80360	
 area	Zone 2		Pulupandan	10.51550	122.80705	
 area	Zone 2		near Bangued	17.60065	120.62011	
+area	Zone 2	Zone	Talisay	10.74355	122.96788	
 area	Zone 2	Zone II	Dasmariñas	14.32845	120.93298	
 area	Zone 2	Zone II	Digos	6.75122	125.35574	
-area	Zone 2	Zone Ⅱ	Talisay	10.74355	122.96788	
 area	Zone 20		Baybay	10.66896	124.80275	
 area	Zone 21		Baybay	10.66732	124.80356	
 area	Zone 22		Baybay	10.66488	124.80466	
@@ -7009,12 +7015,6 @@ area	Zone IV	Zone 4	near Lanuza	9.23343	126.06186
 area	Zone V		Luisiana	14.18542	121.51358	
 area	Zone V		Rosales	15.89132	120.63404	
 area	Zone VII		Bayambang	15.81724	120.45427	
-area	Zone Ⅰ	Zone Uno; Zone 1	Zamboanga City	6.90618	122.07176	
-area	Zone Ⅱ	Zone 2	Murcia	10.60663	123.04198	
-area	Zone Ⅱ	Zone 2	Zamboanga City	6.91869	122.07106	
-area	Zone Ⅱ	Zone 2	near San Mariano	16.98154	122.01498	
-area	Zone Ⅲ		Del Gallego	13.92156	122.59839	
-area	Zone Ⅲ	Zone 3	near Socorro	13.05443	121.40795	
 area	Zulueta District		Cabanatuan	15.47982	120.95720	
 area	Zumigui		near Luna	18.33822	121.35235	
 landmark	10th Avenue Shopper's Mall		Caloocan	14.65134	120.98424	
@@ -7056,13 +7056,14 @@ landmark	74-A Matina Crossing Barangay Hall		Davao City	7.05920	125.56860
 landmark	76-A Bucana Barangay Hall		Davao City	7.05921	125.61345	
 landmark	76-A Bucana Barangay Hall		Davao City	7.06305	125.60262	
 landmark	818 Mall		Manila	14.60281	120.96963	
+landmark	842 Zone 92 Barangay Hall		Manila	14.58586	121.00121	
 landmark	849 Barangay Hall		Manila	14.58454	121.00020	
 landmark	88 Square Mall		Parañaque	14.48952	120.98622	
 landmark	888 Chinatown		Bacolod	10.67335	122.94955	
 landmark	8A Shopping Center		Noveleta	14.42837	120.88019	
 landmark	999 Shopping Mall		Manila	14.60551	120.97331	
 landmark	999 Shopping Mall Caloocan		Caloocan	14.65101	120.97154	
-landmark	9Mart∑		Moncada	15.74234	120.57512	
+landmark	9Mart		Moncada	15.74234	120.57512	
 landmark	A Mall		Ormoc	11.00619	124.60781	
 landmark	A, Duque Memorial Hospital		Cabiao	15.25059	120.85823	
 landmark	A. O. Floirendo Barangay Hall		Panabo	7.39605	125.57927	
@@ -7486,7 +7487,7 @@ landmark	Antipolo Barangay Hall		Medellin	11.16235	123.95901
 landmark	Antipolo Barangay Hall		Pontevedra	10.35713	122.96376	
 landmark	Antipolo Barangay Hall		Santa Teresita	13.87459	120.97095	
 landmark	Antipolo Barangay Hall		near Marihatag	8.77756	126.27975	
-landmark	Antipolo City Community Hospital Annex	Rizal Provincial Hospital System Antipolo Annex Ⅱ	Antipolo	14.57808	121.18601	
+landmark	Antipolo City Community Hospital Annex	Rizal Provincial Hospital System Antipolo Annex	Antipolo	14.57808	121.18601	
 landmark	Antipolo City Hall		Antipolo	14.58614	121.17593	
 landmark	Antipolo City Hall Annex Building		Antipolo	14.58653	121.17619	
 landmark	Antipolo City Hospital System - Annex IV		Antipolo	14.62102	121.12849	
@@ -7674,7 +7675,7 @@ landmark	BF Maternity Clinic		Las Piñas	14.44230	120.99159
 landmark	BFAR Regional Fisheries Training Center		near Puerto Princesa	9.78518	118.73280	
 landmark	BHF Metropolis		near Iba	15.32816	119.97372	
 landmark	BIBAK Multipurpose Hall	BIMAAK Multipurpose Hall; BIBAK / BIMAAK Multipurpose Hall; BIBAK/BIMAAK Multipurpose Hall	Baguio	16.41036	120.59778	
-landmark	BMK E-Commerce Park 必茂客电商园		Manila	14.59428	120.98590	
+landmark	BMK E-Commerce Park		Manila	14.59428	120.98590	
 landmark	BR Town Square		Mandaue	10.33579	123.95072	
 landmark	BRGY. HALL		near Sogod	10.37860	124.97140	
 landmark	BRGY. HALL SA TAMPOONG		near Sogod	10.37860	124.97139	
@@ -7842,6 +7843,9 @@ landmark	Bahay Pamahalaan Kabuntalan		Kabuntalan	7.11849	124.36457
 landmark	Bahay Pamahalaan Lungsod ng Batangas		Batangas City	13.75574	121.05804	
 landmark	Bahay Pamahalaan at Pagamutang Pang-barangay ng Parada		Valenzuela	14.69598	120.98843	
 landmark	Bahay Pamahalaan ng Balaytigue		Nasugbu	14.13158	120.59809	
+landmark	Bahay Pamahalaan ng Barangay		Hinigaran	10.27044	122.84964	
+landmark	Bahay Pamahalaan ng Barangay		Silay	10.78791	122.97619	
+landmark	Bahay Pamahalaan ng Barangay		Silay	10.80246	122.97615	
 landmark	Bahay Pamahalaan ng Barangay 109-A		Tacloban	11.20480	124.99950	
 landmark	Bahay Pamahalaan ng Barangay 12		near Dolores	12.03623	125.48683	
 landmark	Bahay Pamahalaan ng Barangay 130		Manila	14.62826	120.96338	
@@ -7852,6 +7856,7 @@ landmark	Bahay Pamahalaan ng Barangay 162		Pasay	14.53623	121.00690
 landmark	Bahay Pamahalaan ng Barangay 168		Caloocan	14.74047	121.02461	
 landmark	Bahay Pamahalaan ng Barangay 187		Caloocan	14.76351	121.06220	
 landmark	Bahay Pamahalaan ng Barangay 21		Bacolod	10.66995	122.94921	
+landmark	Bahay Pamahalaan ng Barangay 22		Bacolod	10.66678	122.95439	
 landmark	Bahay Pamahalaan ng Barangay 227		Manila	14.62127	120.97707	
 landmark	Bahay Pamahalaan ng Barangay 228		Manila	14.62190	120.97531	
 landmark	Bahay Pamahalaan ng Barangay 23		Bacolod	10.66641	122.95575	
@@ -7895,7 +7900,7 @@ landmark	Bahay Pamahalaan ng Barangay Alicia		Quezon City	14.66012	121.02578
 landmark	Bahay Pamahalaan ng Barangay Alimodias		Miagao	10.70210	122.14838	
 landmark	Bahay Pamahalaan ng Barangay Amagbagan		near Sison	16.16670	120.49150	
 landmark	Bahay Pamahalaan ng Barangay Ambuetel		Calasiao	15.98707	120.33564	
-landmark	Bahay Pamahalaan ng Barangay Ampid Ⅰ	Ampid 1 Barangay Hall	San Mateo	14.68114	121.11935	
+landmark	Bahay Pamahalaan ng Barangay Ampid	Ampid 1 Barangay Hall	San Mateo	14.68114	121.11935	
 landmark	Bahay Pamahalaan ng Barangay Anahaw		Hinigaran	10.30432	122.87456	
 landmark	Bahay Pamahalaan ng Barangay Anahaw		Labo	14.15110	122.83456	
 landmark	Bahay Pamahalaan ng Barangay Anajao		Argao	9.98613	123.50711	
@@ -7934,11 +7939,11 @@ landmark	Bahay Pamahalaan ng Barangay Baculod		Ilagan	17.14782	121.89257
 landmark	Bahay Pamahalaan ng Barangay Badiang		Sikatuna	9.70055	123.99554	
 landmark	Bahay Pamahalaan ng Barangay Badja		Tipo-Tipo	6.55828	122.15386	
 landmark	Bahay Pamahalaan ng Barangay Bagasawe		Tuburan	10.76325	123.83884	
-landmark	Bahay Pamahalaan ng Barangay Bagbag Ⅱ		Rosario	14.42221	120.86549	
+landmark	Bahay Pamahalaan ng Barangay Bagbag		Rosario	14.42221	120.86549	
 landmark	Bahay Pamahalaan ng Barangay Bagoainguid		Ditsaan-Ramain	7.97797	124.35543	
 landmark	Bahay Pamahalaan ng Barangay Bagong Barrio		San Ildefonso	15.01311	120.98874	
 landmark	Bahay Pamahalaan ng Barangay Bagong Bayan		El Nido	10.99881	119.41506	
-landmark	Bahay Pamahalaan ng Barangay Bagong Buhay Ⅰ		San Jose del Monte	14.85563	121.05860	
+landmark	Bahay Pamahalaan ng Barangay Bagong Buhay		San Jose del Monte	14.85563	121.05860	
 landmark	Bahay Pamahalaan ng Barangay Bagong Ilog		Pasig	14.56463	121.07110	
 landmark	Bahay Pamahalaan ng Barangay Bagong Nayon		Antipolo	14.62597	121.16854	
 landmark	Bahay Pamahalaan ng Barangay Bagong Niing		San Antonio	13.89948	121.28793	
@@ -7967,10 +7972,10 @@ landmark	Bahay Pamahalaan ng Barangay Balong-balong		Pintuyan	9.92151	125.25368
 landmark	Bahay Pamahalaan ng Barangay Balud		Tobias Fornier	10.53214	121.94926	
 landmark	Bahay Pamahalaan ng Barangay Baluno		Zamboanga City	6.98182	121.99974	
 landmark	Bahay Pamahalaan ng Barangay Balut		Orion	14.62270	120.58040	
-landmark	Bahay Pamahalaan ng Barangay Balut Ⅰ		Pilar	14.68607	120.55752	
+landmark	Bahay Pamahalaan ng Barangay Balut		Pilar	14.68607	120.55752	
 landmark	Bahay Pamahalaan ng Barangay Baluyan		Cabatuan	10.90730	122.49165	
 landmark	Bahay Pamahalaan ng Barangay Banaba		San Mateo	14.67616	121.10973	
-landmark	Bahay Pamahalaan ng Barangay Banay-banay Ⅰ		San Jose	13.90138	121.10477	
+landmark	Bahay Pamahalaan ng Barangay Banay-banay		San Jose	13.90138	121.10477	
 landmark	Bahay Pamahalaan ng Barangay Bancaan		Naic	14.31918	120.74975	
 landmark	Bahay Pamahalaan ng Barangay Bancao-bancao		Puerto Princesa	9.73775	118.75619	
 landmark	Bahay Pamahalaan ng Barangay Banga		Meycauayan	14.72782	120.96110	
@@ -7978,21 +7983,21 @@ landmark	Bahay Pamahalaan ng Barangay Bangculasi		Navotas	14.65001	120.95214
 landmark	Bahay Pamahalaan ng Barangay Bantaoay		San Vicente	17.59867	120.37204	
 landmark	Bahay Pamahalaan ng Barangay Bantilan		Infanta	14.75228	121.64953	
 landmark	Bahay Pamahalaan ng Barangay Banugao		Infanta	14.74643	121.62017	
+landmark	Bahay Pamahalaan ng Barangay Barangay		Balangiga	11.10784	125.38484	
+landmark	Bahay Pamahalaan ng Barangay Barangay		Hinoba-an	9.60059	122.47192	
+landmark	Bahay Pamahalaan ng Barangay Barangay		Ilog	10.02815	122.76655	
+landmark	Bahay Pamahalaan ng Barangay Barangay		Victorias	10.85359	123.09069	
+landmark	Bahay Pamahalaan ng Barangay Barangay		Victorias	10.90345	123.06614	
+landmark	Bahay Pamahalaan ng Barangay Barangay -A		Manapla	10.95873	123.12181	
 landmark	Bahay Pamahalaan ng Barangay Barangay 1		Catanauan	13.59366	122.31879	
 landmark	Bahay Pamahalaan ng Barangay Barangay 18		Caloocan	14.64808	120.97155	
+landmark	Bahay Pamahalaan ng Barangay Barangay 20		Bacolod	10.66841	122.95656	
 landmark	Bahay Pamahalaan ng Barangay Barangay 3		Mulanay	13.52346	122.40771	
 landmark	Bahay Pamahalaan ng Barangay Barangay 4		Mulanay	13.51991	122.40407	
 landmark	Bahay Pamahalaan ng Barangay Barangay 70		Caloocan	14.65454	120.97913	
 landmark	Bahay Pamahalaan ng Barangay Barangay 71		Caloocan	14.65414	120.98174	
 landmark	Bahay Pamahalaan ng Barangay Barangay 8		Catanauan	13.59181	122.32375	
 landmark	Bahay Pamahalaan ng Barangay Barangay 887	Barangay 887 Zone 98 Hall	Manila	14.58267	121.01677	
-landmark	Bahay Pamahalaan ng Barangay Barangay № 20		Bacolod	10.66841	122.95656	
-landmark	Bahay Pamahalaan ng Barangay Barangay Ⅰ		Victorias	10.90345	123.06614	
-landmark	Bahay Pamahalaan ng Barangay Barangay Ⅱ		Hinoba-an	9.60059	122.47192	
-landmark	Bahay Pamahalaan ng Barangay Barangay Ⅱ		Ilog	10.02815	122.76655	
-landmark	Bahay Pamahalaan ng Barangay Barangay Ⅱ-A		Manapla	10.95873	123.12181	
-landmark	Bahay Pamahalaan ng Barangay Barangay Ⅴ		Balangiga	11.10784	125.38484	
-landmark	Bahay Pamahalaan ng Barangay Barangay ⅤⅢ		Victorias	10.85359	123.09069	
 landmark	Bahay Pamahalaan ng Barangay Barangbang		Leon	10.81680	122.33089	
 landmark	Bahay Pamahalaan ng Barangay Barangka Ibaba		Mandaluyong	14.56844	121.04013	
 landmark	Bahay Pamahalaan ng Barangay Barangka Itaas		Mandaluyong	14.57155	121.04110	
@@ -8002,7 +8007,7 @@ landmark	Bahay Pamahalaan ng Barangay Basacdacu		Albuquerque	9.64671	123.95526
 landmark	Bahay Pamahalaan ng Barangay Basdacu		Loon	9.78260	123.78622	
 landmark	Bahay Pamahalaan ng Barangay Basiao		Ivisan	11.55040	122.63712	
 landmark	Bahay Pamahalaan ng Barangay Batbatan		Culasi	11.46425	121.91307	
-landmark	Bahay Pamahalaan ng Barangay Bato Ⅱ		Maasin	10.19126	124.87910	
+landmark	Bahay Pamahalaan ng Barangay Bato		Maasin	10.19126	124.87910	
 landmark	Bahay Pamahalaan ng Barangay Batobato		Libacao	11.42340	122.27895	
 landmark	Bahay Pamahalaan ng Barangay Batobato		San Isidro	6.83790	126.09445	
 landmark	Bahay Pamahalaan ng Barangay Batungan		near Tungawan	7.54186	122.34083	
@@ -8021,7 +8026,7 @@ landmark	Bahay Pamahalaan ng Barangay Bentig		Calape	9.89822	123.89622
 landmark	Bahay Pamahalaan ng Barangay Bershiba		Kitaotao	7.67005	124.93911	
 landmark	Bahay Pamahalaan ng Barangay Betag		La Trinidad	16.45251	120.58944	
 landmark	Bahay Pamahalaan ng Barangay Biga		Tanza	14.36265	120.85577	
-landmark	Bahay Pamahalaan ng Barangay Bigain Ⅰ	Bagain 1.0 Multipurpose Hall	San Jose	13.88484	121.08088	
+landmark	Bahay Pamahalaan ng Barangay Bigain	Bagain 1.0 Multipurpose Hall	San Jose	13.88484	121.08088	
 landmark	Bahay Pamahalaan ng Barangay Bigbiga		Sudipen	16.82226	120.45694	
 landmark	Bahay Pamahalaan ng Barangay Bikil		Tubungan	10.81232	122.28139	
 landmark	Bahay Pamahalaan ng Barangay Biking		Dauis	9.59259	123.84175	
@@ -8261,7 +8266,7 @@ landmark	Bahay Pamahalaan ng Barangay Desamparados		Iloilo City	10.72168	122.554
 landmark	Bahay Pamahalaan ng Barangay Diezmo		Cabuyao	14.23058	121.09263	
 landmark	Bahay Pamahalaan ng Barangay Dila		Bay	14.18048	121.28663	
 landmark	Bahay Pamahalaan ng Barangay Diplo		Kumalarang	7.78125	123.11919	
-landmark	Bahay Pamahalaan ng Barangay District Ⅱ		Sibalom	10.79035	122.01875	
+landmark	Bahay Pamahalaan ng Barangay District		Sibalom	10.79035	122.01875	
 landmark	Bahay Pamahalaan ng Barangay Doljo		Panglao	9.58611	123.73368	
 landmark	Bahay Pamahalaan ng Barangay Donacion		Angat	14.94310	120.98169	
 landmark	Bahay Pamahalaan ng Barangay Donghol		Ormoc	11.03993	124.62766	
@@ -8367,7 +8372,7 @@ landmark	Bahay Pamahalaan ng Barangay Jereos		Iloilo City	10.71905	122.56630
 landmark	Bahay Pamahalaan ng Barangay Jinalinan		Barbaza	11.22077	122.05289	
 landmark	Bahay Pamahalaan ng Barangay Kahayagan		Bayog	7.85571	123.04795	
 landmark	Bahay Pamahalaan ng Barangay Kahirupan		Iloilo City	10.69303	122.56080	
-landmark	Bahay Pamahalaan ng Barangay Kalawag Ⅱ		near Isulan	6.63090	124.60245	
+landmark	Bahay Pamahalaan ng Barangay Kalawag		near Isulan	6.63090	124.60245	
 landmark	Bahay Pamahalaan ng Barangay Kalinawan		Binangonan	14.42686	121.20841	
 landmark	Bahay Pamahalaan ng Barangay Kalusugan		Quezon City	14.62568	121.02244	
 landmark	Bahay Pamahalaan ng Barangay Kamuning		Puerto Princesa	9.52781	118.63659	
@@ -8465,7 +8470,7 @@ landmark	Bahay Pamahalaan ng Barangay Luna		near Natividad	16.01374	120.78956
 landmark	Bahay Pamahalaan ng Barangay Lunang		Hilongos	10.34557	124.78557	
 landmark	Bahay Pamahalaan ng Barangay Lunas		Asturias	10.63746	123.77509	
 landmark	Bahay Pamahalaan ng Barangay Lupok		Guiuan	11.03967	125.71506	
-landmark	Bahay Pamahalaan ng Barangay Luray Ⅱ		Toledo	10.38219	123.64387	
+landmark	Bahay Pamahalaan ng Barangay Luray		Toledo	10.38219	123.64387	
 landmark	Bahay Pamahalaan ng Barangay Luuk Bait		Sumisip	6.41431	122.00439	
 landmark	Bahay Pamahalaan ng Barangay Luyang		Siquijor	9.22973	123.56782	
 landmark	Bahay Pamahalaan ng Barangay Luyo		Dimiao	9.60466	124.15916	
@@ -8560,7 +8565,7 @@ landmark	Bahay Pamahalaan ng Barangay Minien West		near Mapandan	15.97906	120.47
 landmark	Bahay Pamahalaan ng Barangay Minsulao		Siay	7.73093	122.95143	
 landmark	Bahay Pamahalaan ng Barangay Miputak		Dipolog	8.58431	123.33819	
 landmark	Bahay Pamahalaan ng Barangay Misom		Baliangao	8.63631	123.62180	
-landmark	Bahay Pamahalaan ng Barangay Molino Ⅲ		Bacoor	14.39823	120.97844	
+landmark	Bahay Pamahalaan ng Barangay Molino		Bacoor	14.39823	120.97844	
 landmark	Bahay Pamahalaan ng Barangay Molo Boulevard		Iloilo City	10.68892	122.54985	
 landmark	Bahay Pamahalaan ng Barangay Monching		Siay	7.73738	122.83469	
 landmark	Bahay Pamahalaan ng Barangay Mone		Bislig	8.17583	126.27458	
@@ -8639,7 +8644,7 @@ landmark	Bahay Pamahalaan ng Barangay Pangihawan		Dimiao	9.64401	124.14089
 landmark	Bahay Pamahalaan ng Barangay Panginay		Balagtas	14.81856	120.89596	
 landmark	Bahay Pamahalaan ng Barangay Panilao		Pilar	14.67009	120.54981	
 landmark	Bahay Pamahalaan ng Barangay Panipiason		Madalag	11.43532	122.24951	
-landmark	Bahay Pamahalaan ng Barangay Panpanan Ⅰ		San Remigio	10.92590	122.25039	
+landmark	Bahay Pamahalaan ng Barangay Panpanan		San Remigio	10.92590	122.25039	
 landmark	Bahay Pamahalaan ng Barangay Pantaon		Poona Piagapo	8.05862	124.09060	
 landmark	Bahay Pamahalaan ng Barangay Pantok		Binangonan	14.49419	121.18047	
 landmark	Bahay Pamahalaan ng Barangay Panubigan		Zamboanga City	7.13266	122.24940	
@@ -8676,7 +8681,7 @@ landmark	Bahay Pamahalaan ng Barangay Pili		Siquijor	9.21685	123.56189
 landmark	Bahay Pamahalaan ng Barangay Pinagbayanan		Macalelon	13.75196	122.14282	
 landmark	Bahay Pamahalaan ng Barangay Pinagbuhatan		Pasig	14.55722	121.09094	
 landmark	Bahay Pamahalaan ng Barangay Pinaglabanan		Quezon	9.21222	118.04395	
-landmark	Bahay Pamahalaan ng Barangay Pinagsabahan Ⅱ		Naujan	13.26780	121.26290	
+landmark	Bahay Pamahalaan ng Barangay Pinagsabahan		Naujan	13.26780	121.26290	
 landmark	Bahay Pamahalaan ng Barangay Pinamacalan		Tubungan	10.79466	122.30022	
 landmark	Bahay Pamahalaan ng Barangay Pinamucan		Batangas City	13.69599	121.05247	
 landmark	Bahay Pamahalaan ng Barangay Pineda		Pasig	14.56645	121.05949	
@@ -8716,17 +8721,23 @@ landmark	Bahay Pamahalaan ng Barangay Poblacion		Makato	11.71193	122.29203
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Margosatubig	7.57591	123.16593	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		New Lucena	10.87883	122.59781	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Sablayan	12.83460	120.76847	
+landmark	Bahay Pamahalaan ng Barangay Poblacion		Sagay	10.89388	123.40219	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		San Vicente	17.59389	120.37391	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Santander	9.41714	123.33361	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Sebaste	11.59167	122.09430	
+landmark	Bahay Pamahalaan ng Barangay Poblacion		Sikatuna	9.68718	123.97352	
+landmark	Bahay Pamahalaan ng Barangay Poblacion		Sikatuna	9.69580	123.97691	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Sindangan	8.23396	122.99894	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Sudipen	16.90361	120.46002	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Talibon	10.15013	124.32553	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Taytay	10.82463	119.51528	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		Toledo	10.37196	123.63764	
+landmark	Bahay Pamahalaan ng Barangay Poblacion		Tuburan	10.72665	123.82472	
+landmark	Bahay Pamahalaan ng Barangay Poblacion		Victoria	13.18607	121.27766	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		near Basilisa	9.99785	125.51102	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		near Cataingan	11.99967	123.99735	
 landmark	Bahay Pamahalaan ng Barangay Poblacion		near Sierra Bullones	9.80829	124.29160	
+landmark	Bahay Pamahalaan ng Barangay Poblacion -A		Imus	14.43202	120.93486	
 landmark	Bahay Pamahalaan ng Barangay Poblacion 1		Brooke's Point	8.77643	117.83357	
 landmark	Bahay Pamahalaan ng Barangay Poblacion 1		General Mariano Alvarez	14.29528	121.00604	
 landmark	Bahay Pamahalaan ng Barangay Poblacion 1		Hamtic	10.70055	121.97614	
@@ -8736,7 +8747,7 @@ landmark	Bahay Pamahalaan ng Barangay Poblacion 2		near Igbaras	10.71506	122.267
 landmark	Bahay Pamahalaan ng Barangay Poblacion 2		near San Sebastian	11.71213	125.01698	
 landmark	Bahay Pamahalaan ng Barangay Poblacion 3		San Sebastian	11.71076	125.01779	
 landmark	Bahay Pamahalaan ng Barangay Poblacion 4		near San Sebastian	11.71151	125.01914	
-landmark	Bahay Pamahalaan ng Barangay Poblacion District Ⅱ		Brooke's Point	8.77869	117.83629	
+landmark	Bahay Pamahalaan ng Barangay Poblacion District		Brooke's Point	8.77869	117.83629	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ibabao		Loay	9.60012	124.01525	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ilawod		Dao	11.39714	122.68729	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ilawod		San Enrique	11.07003	122.65450	
@@ -8752,6 +8763,7 @@ landmark	Bahay Pamahalaan ng Barangay Poblacion South		Oton	10.68920	122.47437
 landmark	Bahay Pamahalaan ng Barangay Poblacion Sur		Batuan	9.77477	124.14502	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Sur		Sigma	11.42033	122.66594	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Vieja		Batuan	9.79785	124.13490	
+landmark	Bahay Pamahalaan ng Barangay Poblacion Ward	Poblacion Ward 4 Barangay Hall	Minglanilla	10.24658	123.79406	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 1		Guiuan	11.02693	125.72666	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 1		Minglanilla	10.24450	123.79803	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 10		Guiuan	11.03446	125.72040	
@@ -8764,17 +8776,10 @@ landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 5		Guiuan	11.02932	125.7236
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 7		Guiuan	11.03119	125.72165	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 8		Guiuan	11.03317	125.72569	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Ward 9-A		Guiuan	11.03373	125.72329	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ward Ⅳ	Poblacion Ward 4 Barangay Hall	Minglanilla	10.24658	123.79406	
 landmark	Bahay Pamahalaan ng Barangay Poblacion West		Oton	10.69503	122.47308	
 landmark	Bahay Pamahalaan ng Barangay Poblacion West		Umingan	15.92740	120.83939	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Zone 1		Javier	10.79226	124.93975	
 landmark	Bahay Pamahalaan ng Barangay Poblacion Zone 8		Taal	13.87827	120.92718	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ⅰ		Sikatuna	9.68718	123.97352	
-landmark	Bahay Pamahalaan ng Barangay Poblacion ⅠⅢ-A		Imus	14.43202	120.93486	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ⅱ		Sagay	10.89388	123.40219	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ⅱ		Sikatuna	9.69580	123.97691	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ⅳ		Tuburan	10.72665	123.82472	
-landmark	Bahay Pamahalaan ng Barangay Poblacion Ⅳ		Victoria	13.18607	121.27766	
 landmark	Bahay Pamahalaan ng Barangay Poctol		Unisan	13.88327	122.00414	
 landmark	Bahay Pamahalaan ng Barangay Pondol		Balamban	10.48929	123.71173	
 landmark	Bahay Pamahalaan ng Barangay Ponglo-Baleg		Mangatarem	15.79604	120.26176	
@@ -9173,17 +9178,13 @@ landmark	Bahay Pamahalaan ng Barangay Yukos		Nagcarlan	14.13395	121.41237
 landmark	Bahay Pamahalaan ng Barangay Yumbing		Mambajao	9.24339	124.66317	
 landmark	Bahay Pamahalaan ng Barangay Zaragosa		Aloguinsan	10.16612	123.60013	
 landmark	Bahay Pamahalaan ng Barangay Zaragosa		near Badian	9.88242	123.38303	
+landmark	Bahay Pamahalaan ng Barangay Zone		Murcia	10.60381	123.04182	
+landmark	Bahay Pamahalaan ng Barangay Zone		Pinamalayan	13.03463	121.48349	
+landmark	Bahay Pamahalaan ng Barangay Zone		Soccoro	13.05583	121.40320	
+landmark	Bahay Pamahalaan ng Barangay Zone		Zamboanga City	6.90599	122.07161	
 landmark	Bahay Pamahalaan ng Barangay Zone 12		Talisay	10.73772	122.96917	
 landmark	Bahay Pamahalaan ng Barangay Zone 15		Talisay	10.73247	122.96380	
 landmark	Bahay Pamahalaan ng Barangay Zone 3		Talisay	10.74177	122.96496	
-landmark	Bahay Pamahalaan ng Barangay Zone Ⅰ		Zamboanga City	6.90599	122.07161	
-landmark	Bahay Pamahalaan ng Barangay Zone Ⅲ		Pinamalayan	13.03463	121.48349	
-landmark	Bahay Pamahalaan ng Barangay Zone Ⅳ		Soccoro	13.05583	121.40320	
-landmark	Bahay Pamahalaan ng Barangay Zone Ⅴ		Murcia	10.60381	123.04182	
-landmark	Bahay Pamahalaan ng Barangay № 22		Bacolod	10.66678	122.95439	
-landmark	Bahay Pamahalaan ng Barangay Ⅰ		Silay	10.80246	122.97615	
-landmark	Bahay Pamahalaan ng Barangay Ⅲ		Hinigaran	10.27044	122.84964	
-landmark	Bahay Pamahalaan ng Barangay Ⅴ		Silay	10.78791	122.97619	
 landmark	Bahay Pamahalaan ng Bayan Calanogas		near Calanogas	7.67008	124.08062	
 landmark	Bahay Pamahalaan ng Bayan Maguing		Maguing	7.88935	124.37151	
 landmark	Bahay Pamahalaan ng Bayan San Francisco		San Francisco	13.34700	122.52064	
@@ -9545,7 +9546,7 @@ landmark	Barangay 15 Barangay Hall		Batangas City	13.75781	121.05711
 landmark	Barangay 15 Zone 2 Hall		Caloocan	14.65121	120.97477	
 landmark	Barangay 15-B Hall		Davao City	7.08011	125.62148	
 landmark	Barangay 151 Zone 13 District II Multipurpose Hall		Manila	14.61819	120.97043	
-landmark	Barangay 154 Zone 14	Bulwagang Pambarangay ng № 154	Manila	14.61898	120.97128	
+landmark	Barangay 154 Zone 14	Bulwagang Pambarangay ng 154	Manila	14.61898	120.97128	
 landmark	Barangay 156 Multi-purpose Hall		Quezon City	14.66483	121.00060	
 landmark	Barangay 16 Barangay Hall		Batangas City	13.75731	121.05716	
 landmark	Barangay 16 Brgy Hall		Bacolod	10.66572	122.93888	
@@ -9824,7 +9825,7 @@ landmark	Barangay Cinco Barangay Hall		Lipa	13.94123	121.16231
 landmark	Barangay City Supermarket Community Hall		Cabanatuan	15.48846	120.96334	
 landmark	Barangay Complex		Lemery	13.89094	120.91158	
 landmark	Barangay Concepcion Hall		near Maranding	7.92019	123.71985	
-landmark	Barangay Cuatro Barangay Hall	Barangay Ⅳ Barangay Hall	Lucena	13.93606	121.61702	
+landmark	Barangay Cuatro Barangay Hall	Barangay Barangay Hall	Lucena	13.93606	121.61702	
 landmark	Barangay Cupang People's Park		near Muntinlupa	14.43847	121.05099	
 landmark	Barangay D' Ledesma Hall		Tacurong	6.72978	124.68366	
 landmark	Barangay Dalangin Muslim		near Titay	7.86328	122.54201	
@@ -9840,6 +9841,7 @@ landmark	Barangay Hall		Alitagtag	13.86302	121.00038
 landmark	Barangay Hall		Anda	9.75471	124.57178	
 landmark	Barangay Hall		Angat	14.95301	121.02277	
 landmark	Barangay Hall		Antipolo	14.63331	121.13847	
+landmark	Barangay Hall		Bais	9.59090	123.11807	
 landmark	Barangay Hall		Batangas City	13.63692	121.05317	
 landmark	Barangay Hall		Batangas City	13.68396	121.10969	
 landmark	Barangay Hall		Batangas City	13.70613	121.09381	
@@ -9869,6 +9871,7 @@ landmark	Barangay Hall		Naic	14.31867	120.76695
 landmark	Barangay Hall		Pagsanjan	14.26450	121.43272	
 landmark	Barangay Hall		Rizal	12.45949	120.96399	
 landmark	Barangay Hall		San Carlos	10.45436	123.36646	
+landmark	Barangay Hall		San Carlos	10.48456	123.42360	
 landmark	Barangay Hall		San Narciso	13.53919	122.53002	
 landmark	Barangay Hall		San Pedro	14.33635	121.04850	
 landmark	Barangay Hall		San Rafael	14.95603	120.96756	
@@ -9998,6 +10001,7 @@ landmark	Barangay Hall of San Isidro Zone II		Tayabas	14.02262	121.58925
 landmark	Barangay Hall of San Isidro Zone III		Tayabas	14.02545	121.58908	
 landmark	Barangay Hall of San Isidro Zone IV		Tayabas	14.02621	121.58811	
 landmark	Barangay Hall of San Ricardo		near Talavera	15.59618	120.97322	
+landmark	Barangay Hall, Daet, Camarines Norte		near Daet	14.10500	122.95510	
 landmark	Barangay Hall, Tatala		Binangonan	14.48379	121.20745	
 landmark	Barangay Hall-Zone IV		Sogod	10.38503	124.98146	
 landmark	Barangay Hall/Health Center		Panitan	11.44438	122.77195	
@@ -10078,14 +10082,11 @@ landmark	Barangay hall Mabini		San Jose	12.36981	121.09402
 landmark	Barangay hall Magbay		San Jose	12.40663	121.08983	
 landmark	Barangay hall Mangarin		San Jose	12.35821	121.10212	
 landmark	Barangay hall Murtha		San Jose	12.43608	121.09907	
+landmark	Barangay hall Poblacion		San Jose	12.35591	121.06657	
 landmark	Barangay hall Poblacion I		San Jose	12.35247	121.06460	
 landmark	Barangay hall Poblacion II		San Jose	12.35561	121.06616	
 landmark	Barangay hall Poblacion VIII		San Jose	12.35480	121.06953	
-landmark	Barangay hall Poblacion Ⅲ		San Jose	12.35591	121.06657	
 landmark	Barangay hall San Isidro		San Jose	12.42280	121.06784	
-landmark	Barangay Ⅰ Hall		Bais	9.59090	123.11807	
-landmark	Barangay Ⅱ Hall, Daet, Camarines Norte		near Daet	14.10500	122.95510	
-landmark	Barangay Ⅲ Hall		San Carlos	10.48456	123.42360	
 landmark	Barangca Barangay Hall		Candaba	15.11649	120.91632	
 landmark	Barangcuag Community Center		near Jones	16.49914	121.66802	
 landmark	Baranggay 902 Hall		Manila	14.58593	121.01113	
@@ -10169,8 +10170,8 @@ landmark	BatStateU KIST Park		Alangilan, Batangas City	13.78247	121.07428
 landmark	Bataan Doctors Hospital		Balanga	14.68299	120.54253	
 landmark	Bataan General Hospital and Medical Center	Bataan Provincial Hospital	Balanga	14.67871	120.53036	
 landmark	Bataan Peninsula Medical Center		Dinalupihan	14.86908	120.46071	
-landmark	Bataan Regional Trial Court Branch № 93		Balanga	14.67448	120.52987	
-landmark	Bataan Regional Trial Court Branch № 95		Balanga	14.67451	120.53002	
+landmark	Bataan Regional Trial Court Branch 93		Balanga	14.67448	120.52987	
+landmark	Bataan Regional Trial Court Branch 95		Balanga	14.67451	120.53002	
 landmark	Bataan Saint Joseph Hospital and Medical Center		Balanga	14.68150	120.54158	
 landmark	Batac City Government Complex		near Batac	18.06460	120.55917	
 landmark	Batac City Hall		near Batac	18.05573	120.56496	
@@ -10189,6 +10190,7 @@ landmark	Batang-baglas Barangay Hall		Palimbang	6.34418	124.12226
 landmark	Batang-batang Barangay Hall		near Narra	9.19923	118.34023	
 landmark	Batangan Barangay Hall		Bindoy	9.73155	123.13077	
 landmark	Batangan Barangay Hall		Gonzaga	18.28463	122.00411	
+landmark	Batangas Barangay Hall		Mariveles	14.50052	120.60013	
 landmark	Batangas City Hall of Justice		Batangas City	13.75418	121.06804	
 landmark	Batangas City Water District/Prime Water Batangas City		near Batangas City	13.78792	121.06531	
 landmark	Batangas Healthcare Hospital Jesus of Nazareth		Batangas City	13.75970	121.07689	
@@ -10196,7 +10198,6 @@ landmark	Batangas Healthcare Specialists' Medical Center		Batangas City	13.78767
 landmark	Batangas Medical Center	Batangas Regional Hospital	Batangas City	13.76702	121.06677	
 landmark	Batangas Provincial Hospital		Lemery	13.89517	120.90735	
 landmark	Batangas Regional Trial Court		Lipa	13.95810	121.16419	
-landmark	Batangas Ⅱ Barangay Hall		Mariveles	14.50052	120.60013	
 landmark	Batangbatang Barangay Hall		Victoria	15.53546	120.68919	
 landmark	Bataraza District Hospital		near Bataraza	8.68157	117.62470	
 landmark	Bataraza Municipal Hall		near Bataraza	8.67207	117.62936	
@@ -10759,7 +10760,7 @@ landmark	Bulwagang Barangay ng Bagumbayan		General Trias	14.38648	120.88127
 landmark	Bulwagang Barangay ng Balala		Culion	11.89445	120.01875	
 landmark	Bulwagang Barangay ng Banaba Silangan		Batangas City	13.81312	121.06697	
 landmark	Bulwagang Barangay ng Banago		Bacolod	10.69231	122.95230	
-landmark	Bulwagang Barangay ng Barangay Ⅵ		San Carlos	10.47955	123.42250	
+landmark	Bulwagang Barangay ng Barangay		San Carlos	10.47955	123.42250	
 landmark	Bulwagang Barangay ng Berong			9.47253	118.20643	
 landmark	Bulwagang Barangay ng Bonbonon		Siaton	9.06262	123.11264	
 landmark	Bulwagang Barangay ng Bucana		El Nido	11.33441	119.45791	
@@ -10790,14 +10791,14 @@ landmark	Bulwagang Barangay ng Napacao		Siaton	9.10832	123.11654
 landmark	Bulwagang Barangay ng Nicanor Zabala		near Roxas	10.14529	119.21474	
 landmark	Bulwagang Barangay ng Ortiz		Iloilo City	10.69025	122.57164	
 landmark	Bulwagang Barangay ng Pasong Tamo		Quezon City	14.67475	121.04812	
+landmark	Bulwagang Barangay ng Poblacion		Siaton	9.06191	123.03481	
 landmark	Bulwagang Barangay ng Poblacion 4		Siaton	9.07734	123.03405	
 landmark	Bulwagang Barangay ng Poblacion 5		Dumaguete	9.30966	123.30784	
-landmark	Bulwagang Barangay ng Poblacion Ⅰ		Siaton	9.06191	123.03481	
 landmark	Bulwagang Barangay ng Salipsip		Polillo	14.82151	121.88923	
 landmark	Bulwagang Barangay ng Sambag		Iloilo City	10.74142	122.54048	
 landmark	Bulwagang Barangay ng San Jose		Hagonoy	14.83042	120.73039	
 landmark	Bulwagang Barangay ng San Jose		near Catmon	10.72908	124.01334	
-landmark	Bulwagang Barangay ng San Martin Ⅱ		San Jose del Monte	14.86248	121.05560	
+landmark	Bulwagang Barangay ng San Martin		San Jose del Monte	14.86248	121.05560	
 landmark	Bulwagang Barangay ng San Rafael		near Burdeos	14.82023	121.99358	
 landmark	Bulwagang Barangay ng San Roque		City of Talisay	10.25575	123.86064	
 landmark	Bulwagang Barangay ng San Vicente		Sablayan	12.88320	120.83090	
@@ -10811,7 +10812,7 @@ landmark	Bulwagang Barangay ng Tangke		near Talisay	10.25085	123.86124
 landmark	Bulwagang Barangay ng Tapul		Talisay	10.28880	123.80349	
 landmark	Bulwagang Barangay ng Teneguiban		El Nido	11.35849	119.50692	
 landmark	Bulwagang Barangay ng West Poblacion		Bacong	9.24681	123.29443	
-landmark	Bulwagang Barangay ng Zone Ⅲ		near Sogod	10.38362	124.98340	
+landmark	Bulwagang Barangay ng Zone		near Sogod	10.38362	124.98340	
 landmark	Bulwagang Bayan ng Catmon		Catmon	10.72340	124.01344	
 landmark	Bulwagang Bayan ng Dumanjug		near Dumanjug	10.05711	123.43589	
 landmark	Bulwagang Bayan ng Getafe		near Getafe	10.14999	124.15313	
@@ -10822,6 +10823,8 @@ landmark	Bulwagang Bayan ng Siquijor		Siquijor	9.21402	123.51392
 landmark	Bulwagang Bayan ng Sogod		near Sogod	10.38476	124.98082	
 landmark	Bulwagang Bayan ng Sogod		near Sogod	10.74712	124.00440	
 landmark	Bulwagang Bayan ng Tabuelan		near Tabuelan	10.82252	123.87247	
+landmark	Bulwagang Pambarangay ng 275 Zone 25		Manila	14.59839	120.96046	
+landmark	Bulwagang Pambarangay ng 38 Zone 5		Pasay	14.55080	120.99537	
 landmark	Bulwagang Pambarangay ng 386		Manila	14.59511	120.98952	
 landmark	Bulwagang Pambarangay ng 391		Manila	14.59945	120.98858	
 landmark	Bulwagang Pambarangay ng 578		Manila	14.60425	121.00993	
@@ -10855,6 +10858,7 @@ landmark	Bulwagang Pambarangay ng Balangkas		Valenzuela	14.72052	120.93372
 landmark	Bulwagang Pambarangay ng Balingasa		Quezon City	14.65068	121.00165	
 landmark	Bulwagang Pambarangay ng Banaag		Guiuan	10.97728	125.64372	
 landmark	Bulwagang Pambarangay ng Bantigue		Ormoc	10.98948	124.62219	
+landmark	Bulwagang Pambarangay ng Barangay		Quezon	14.00678	122.18393	
 landmark	Bulwagang Pambarangay ng Barangay 111		Manila	14.61770	120.96342	
 landmark	Bulwagang Pambarangay ng Barangay 127		Manila	14.63437	120.96569	
 landmark	Bulwagang Pambarangay ng Barangay 13		Caloocan	14.65242	120.97311	
@@ -10898,7 +10902,6 @@ landmark	Bulwagang Pambarangay ng Barangay 839		Manila	14.58988	121.01276
 landmark	Bulwagang Pambarangay ng Barangay 895		Manila	14.58787	121.02113	
 landmark	Bulwagang Pambarangay ng Barangay 99		Manila	14.62654	120.96275	
 landmark	Bulwagang Pambarangay ng Barangay Cuatro		Lucena	13.93543	121.61511	
-landmark	Bulwagang Pambarangay ng Barangay Ⅳ		Quezon	14.00678	122.18393	
 landmark	Bulwagang Pambarangay ng Barangka Ilaya		Mandaluyong	14.56922	121.04498	
 landmark	Bulwagang Pambarangay ng Baring		Lapu-Lapu	10.28614	124.06348	
 landmark	Bulwagang Pambarangay ng Bayanihan		Quezon City	14.61475	121.06911	
@@ -10943,7 +10946,7 @@ landmark	Bulwagang Pambarangay ng Doña Aurora		Quezon City	14.61570	121.00863
 landmark	Bulwagang Pambarangay ng Doña Francisca Barangay Hall		Balanga	14.68346	120.54327	
 landmark	Bulwagang Pambarangay ng Duljo		Cebu City	10.29178	123.88478	
 landmark	Bulwagang Pambarangay ng Duyan-duyan		Quezon City	14.63039	121.06702	
-landmark	Bulwagang Pambarangay ng Escopa Ⅲ		Quezon City	14.62770	121.07231	
+landmark	Bulwagang Pambarangay ng Escopa		Quezon City	14.62770	121.07231	
 landmark	Bulwagang Pambarangay ng Esperanza		Culasi	11.45825	122.06603	
 landmark	Bulwagang Pambarangay ng Gogon		Legazpi	13.15563	123.74726	
 landmark	Bulwagang Pambarangay ng Guimbaun		Luuk	5.90530	121.33983	
@@ -11030,9 +11033,9 @@ landmark	Bulwagang Pambarangay ng Pinagsama		Taguig	14.52309	121.05561
 landmark	Bulwagang Pambarangay ng Pinagtung-ulan		San Jose	13.92312	121.08694	
 landmark	Bulwagang Pambarangay ng Pindongan		near Kiangan	16.77910	121.09091	
 landmark	Bulwagang Pambarangay ng Poblacion		Amlan	9.46414	123.22438	
+landmark	Bulwagang Pambarangay ng Poblacion	Poblacion 3 Barangay Hall	Tagbilaran	9.64162	123.85977	
 landmark	Bulwagang Pambarangay ng Poblacion Ilawod		near Passi	11.10544	122.64254	
 landmark	Bulwagang Pambarangay ng Poblacion Uno		Tagbilaran	9.63711	123.86107	
-landmark	Bulwagang Pambarangay ng Poblacion Ⅲ	Poblacion 3 Barangay Hall	Tagbilaran	9.64162	123.85977	
 landmark	Bulwagang Pambarangay ng Port Barton		near San Vicente	10.41152	119.17824	
 landmark	Bulwagang Pambarangay ng Post Proper Southside		Taguig	14.54168	121.04635	
 landmark	Bulwagang Pambarangay ng Puerto Rivas Ibaba		Balanga	14.69163	120.55822	
@@ -11104,7 +11107,7 @@ landmark	Bulwagang Pambarangay ng Tumana		Marikina	14.65630	121.09708
 landmark	Bulwagang Pambarangay ng Ubujan		Tagbilaran	9.68633	123.85988	
 landmark	Bulwagang Pambarangay ng Ugong		Valenzuela	14.69512	121.01117	
 landmark	Bulwagang Pambarangay ng Ulingao		San Rafael	14.97160	120.91311	
-landmark	Bulwagang Pambarangay ng Ungka Ⅱ		Pavia	10.75250	122.53765	
+landmark	Bulwagang Pambarangay ng Ungka		Pavia	10.75250	122.53765	
 landmark	Bulwagang Pambarangay ng Upper Bicutan		Taguig	14.49689	121.05025	
 landmark	Bulwagang Pambarangay ng Valladolid		near Loboc	9.63463	124.02422	
 landmark	Bulwagang Pambarangay ng Victoria		near Tubungan	10.83550	122.28640	
@@ -11119,8 +11122,6 @@ landmark	Bulwagang Pambarangay ng Western Bicutan		Taguig	14.50957	121.03811
 landmark	Bulwagang Pambarangay ng White Plains		Quezon City	14.60332	121.07118	
 landmark	Bulwagang Pambarangay ng Zone 1		Talisay	10.74547	122.97135	
 landmark	Bulwagang Pambarangay ng Zone 2		Tubungan	10.76440	122.31678	
-landmark	Bulwagang Pambarangay ng № 275 Zone 25		Manila	14.59839	120.96046	
-landmark	Bulwagang Pambarangay ng № 38 Zone 5		Pasay	14.55080	120.99537	
 landmark	Bulwagang Pambayan ng Amlan		Amlan	9.46421	123.22303	
 landmark	Bulwagang Pambayan ng Arteche		near Arteche	12.26933	125.37132	
 landmark	Bulwagang Pambayan ng Babatngon		Babatngon	11.42079	124.84338	
@@ -12315,7 +12316,7 @@ landmark	Curva RHU		Ormoc	11.03651	124.52534
 landmark	Cut-cut 1 Barangay Hall		Tarlac City	15.48699	120.58668	
 landmark	Cut-cut II Barangay Hall	Cutcut 2nd Barangay Hall	Capas	15.33142	120.58920	
 landmark	Cutay Barangay Hall		Carigara	11.26507	124.69881	
-landmark	Cutcut Ⅰ Barangay Hall		Capas	15.32044	120.58856	
+landmark	Cutcut Barangay Hall		Capas	15.32044	120.58856	
 landmark	Cuyapa Barangay Hall		Gabaldon	15.44218	121.34690	
 landmark	Cuyapo Infirmary		Cuyapo	15.77912	120.66304	
 landmark	Cuyapo Town Hall		Cuyapo	15.77877	120.66399	
@@ -13610,7 +13611,7 @@ landmark	Habag Barangay Hall		Guiuan	10.82081	125.70114
 landmark	Habag Barangay Hall		near Lanuza	9.23569	126.06722	
 landmark	Habana Barangay Hall		Nabas	11.87433	122.02807	
 landmark	Habay Barangay Hall		near San Francisco	10.06922	125.15664	
-landmark	Habay I Barangay Hall	Habay I Brgy. Hall; Habay 1 Brgy. Hall; Habay Ⅰ Brgy. Hall; Habay 1 Barangay Hall; Habay Ⅰ Barangay Hall	Bacoor	14.45106	120.94331	
+landmark	Habay I Barangay Hall	Habay I Brgy. Hall; Habay 1 Brgy. Hall; Habay Brgy. Hall; Habay 1 Barangay Hall; Habay Barangay Hall	Bacoor	14.45106	120.94331	
 landmark	Habilities Center for Intervention (Therapy Center)		Malolos	14.86051	120.80633	
 landmark	Hacienda Dolores Barangay Hall		Porac	15.09675	120.52615	
 landmark	Hacienda Torrentira Agri-Tourism Park		Davao City	7.14346	125.45793	
@@ -14594,8 +14595,8 @@ landmark	Laurel Municipal Hall		Laurel	14.05034	120.93306
 landmark	Laviña General Hospital		Valencia	7.90784	125.09211	
 landmark	Lawa Barangay Hall		Meycauayan	14.73410	120.97792	
 landmark	Lawa Barangay Hall		Obando	14.72583	120.92577	
+landmark	Lawa-an Barangay Hall		Talisay	10.26530	123.83134	
 landmark	Lawa-an Municipal Hall		Lawa-an	11.14184	125.30203	
-landmark	Lawa-an Ⅲ Barangay Hall		Talisay	10.26530	123.83134	
 landmark	Lawaan II Barangay Hall		Talisay	10.25298	123.83073	
 landmark	Lawang Bato Barangay Hall		Valenzuela	14.73000	120.99321	
 landmark	Lawigan Barangay Hall		Bislig	8.23586	126.43398	
@@ -16156,7 +16157,7 @@ landmark	Municipal Trial Court		Mariveles	14.43605	120.49058
 landmark	Municipal Trial Court		San Leonardo	15.36189	120.94103	
 landmark	Municipal Trial Court		Tanauan	11.11062	125.01830	
 landmark	Municipal Trial Court - Bongabong		near Bongabong	12.74902	121.48743	
-landmark	Municipal Trial Court - Branch № 45	Hall of Justice	near Initao	8.49548	124.30442	
+landmark	Municipal Trial Court - Branch 45	Hall of Justice	near Initao	8.49548	124.30442	
 landmark	Municipal Trial Court - Camiling		Camiling	15.68602	120.41478	
 landmark	Municipal Trial Court Building		Bacolor	14.99635	120.65237	
 landmark	Municipal Trial Court Building		Cuyapo	15.77870	120.66462	
@@ -17516,12 +17517,12 @@ landmark	Poblacion Brangay Hall		Pamplona	9.47199	123.11894
 landmark	Poblacion C Barangay Hall		Rosario	13.84576	121.20346	
 landmark	Poblacion Center Barangay Hall		Ramos	15.66542	120.64001	
 landmark	Poblacion Central Barangay Hall		Dumanjug	10.05859	123.43657	
+landmark	Poblacion District Barangay Hall		Dauin	9.19326	123.26649	
 landmark	Poblacion District II Barangay Hall		Burauen	10.97596	124.89081	
 landmark	Poblacion District III Barangay Hall		Burauen	10.97028	124.88799	
 landmark	Poblacion District IV Barangay Hall		Burauen	10.97022	124.89249	
 landmark	Poblacion District V Barangay Hall		Burauen	10.97400	124.89453	
 landmark	Poblacion District VII Barangay Hall		Burauen	10.97300	124.89155	
-landmark	Poblacion District Ⅲ Barangay Hall		Dauin	9.19326	123.26649	
 landmark	Poblacion Dos Barangay Hall		Bansalan	6.78615	125.20920	
 landmark	Poblacion East Barangay Hall		Bautista	15.80973	120.47674	
 landmark	Poblacion East Barangay Hall		Lagawe	16.80072	121.12591	
@@ -18913,10 +18914,10 @@ landmark	San Marcos Barangay Hall		Cabarroguis	16.53124	121.52021
 landmark	San Marcos Barangay Hall		San Pablo	14.10314	121.30156	
 landmark	San Mariano Barangay Hall		Santa Rosa	15.41373	120.93746	
 landmark	San Mariano Community Hospital		near San Mariano	16.98387	122.00105	
+landmark	San Martin Barangay Hall		San Jose del Monte	14.86101	121.05512	
 landmark	San Martin Barangay Hall		San Luis	13.84180	120.96442	
 landmark	San Martin Barangay Hall		near Maddela	16.39149	121.77997	
 landmark	San Martin de Porres Barangay Hall		Quezon City	14.61714	121.04906	
-landmark	San Martin Ⅳ Barangay Hall		San Jose del Monte	14.86101	121.05512	
 landmark	San Mateo Barangay Hall		Aleosan	7.15155	124.58093	
 landmark	San Mateo Barangay Hall		Arayat	15.20229	120.79471	
 landmark	San Mateo Barangay Hall		Batac	18.04437	120.59685	
@@ -19025,6 +19026,7 @@ landmark	San Pedro Barangay Hall		Janiuay	10.95098	122.50178
 landmark	San Pedro Barangay Hall		Lubao	14.94338	120.51086	
 landmark	San Pedro Barangay Hall		Luisiana	14.17441	121.52544	
 landmark	San Pedro Barangay Hall		MacArthur	10.80067	125.00246	
+landmark	San Pedro Barangay Hall		Magalang	15.21387	120.65724	
 landmark	San Pedro Barangay Hall		Minalin	14.97737	120.68951	
 landmark	San Pedro Barangay Hall		Pateros	14.54704	121.06635	
 landmark	San Pedro Barangay Hall		Polanco	8.40410	123.39923	
@@ -19049,7 +19051,6 @@ landmark	San Pedro Palcarangan Barangay Hall		Lubao	14.92323	120.52097
 landmark	San Pedro Saug Barangay Hall		Lubao	14.91368	120.52405	
 landmark	San Pedro Water District		near San Pedro	14.35621	121.05957	
 landmark	San Pedro West Barangay Hall		Rosales	15.89788	120.64211	
-landmark	San Pedro Ⅰ Barangay Hall		Magalang	15.21387	120.65724	
 landmark	San Perfecto Barangay Hall		San Juan	14.60293	121.02170	
 landmark	San Policarpo Municipal Hall		near San Policarpo	12.17982	125.50726	
 landmark	San Quintin Barangay Hall		Rizal	17.53881	121.61417	
@@ -20724,7 +20725,7 @@ landmark	Unidos Barangay Hall		San Francisco	10.60436	124.32512
 landmark	Unidos Barangay Hall		Tago	8.98523	126.20196	
 landmark	Unihealth Southwoods Hospital and Medical Center	USHMC	Biñan	14.33165	121.04759	
 landmark	Unihealth-Baypointe Hospital and Medical Center	Baypointe Hospital	Olongapo	14.82397	120.27232	
-landmark	Unihealth-Parañaque Hospital and Medical Center	Unihealth-Parañaque	Parañaque	14.46443	121.01957	
+landmark	Unihealth-Parañaque Hospital and Medical Center	Unihealth-Parañaque	Parañaque	14.46443	121.01957	
 landmark	Unihub		near General Santos	6.11777	125.17003	
 landmark	Union Barangay Hall		Lingig	7.98570	126.37313	
 landmark	Union Barangay Hall		near Madrid	9.26753	125.99731	
@@ -21159,6 +21160,8 @@ landmark	Zone 3 Barangay Hall		near Tubungan	10.76354	122.31684
 landmark	Zone 4 Barangay Hall		Bangued	17.59760	120.61699	
 landmark	Zone 4 Barangay Hall		Dasmariñas	14.32823	120.93727	
 landmark	Zone 4 Barangay Hall		Pulupandan	10.51934	122.80477	
+landmark	Zone Barangay Hall		Iba	15.32614	119.98040	
+landmark	Zone Barangay Hall	Zone 2 Barangay Hall	Digos	6.75295	125.34825	
 landmark	Zone I Barangay Hall		near Lanuza	9.23195	126.05667	
 landmark	Zone I Barangay Hall	Zone 1 Barangay Hall	Santa Cruz	6.85144	125.42120	
 landmark	Zone II Barangay Hall		Koronadal	6.49458	124.85672	
@@ -21174,8 +21177,6 @@ landmark	Zone IV Barangay Hall		near Lanuza	9.23259	126.06203
 landmark	Zone Medical and Intervention Hospital, Inc.		near Ligao	13.23917	123.53092	
 landmark	Zone V Barangay Hall		Rosales	15.89101	120.63397	
 landmark	Zone V Barangay Hall		near Santa Barbara	10.82112	122.53400	
-landmark	Zone Ⅱ Barangay Hall	Zone 2 Barangay Hall	Digos	6.75295	125.34825	
-landmark	Zone Ⅴ Barangay Hall		Iba	15.32614	119.98040	
 landmark	Zumarraga Hospital Building		Zumarraga	11.63668	124.83914	
 landmark	Zumarraga Municipal Hall		Zumarraga	11.63839	124.83993	
 landmark	Zummaraga Municipal Hall		Zumarraga	11.63819	124.84053	
@@ -21200,7 +21201,6 @@ landmark	pau dayrit		San Fernando	15.04365	120.67675
 landmark	poblacion # 2		Gerona	15.60475	120.59732	
 landmark	renmar specialist		near Reina Mercedes	17.00515	121.80617	
 landmark	sison residence		near Lingayen	15.98973	120.21907	
-landmark	№ 842 Zone 92 Barangay Hall		Manila	14.58586	121.00121	
 school	A.U.P. College of Arts and Humanities		Silang	14.21910	121.04184	
 school	ABADA College		near Pinamalayan	13.04142	121.47896	
 school	ABE - International Business College		Manila	14.60033	120.99596	
@@ -23157,8 +23157,8 @@ school	Saint Pedro Poveda College		Quezon City	14.59009	121.05859
 school	Saint Peter Velle Technical Training Center		Valenzuela	14.67645	120.98090	
 school	Saint Peter's College		Ormoc	11.00609	124.61012	
 school	Saint Peter's Seminary		San Jose de Buenavista	10.80233	121.95306	
+school	Saint Pius Institute		Cuyapo	15.77956	120.66349	
 school	Saint Pius Seminary		Roxas City	11.56831	122.75660	
-school	Saint Pius Ⅹ Institute		Cuyapo	15.77956	120.66349	
 school	Saint Theresa College		Tandag	9.07918	126.19704	
 school	Saint Theresa's College		Cebu City	10.31190	123.89626	
 school	Saint Therese - MTC College		Iloilo City	10.71153	122.56708	
@@ -26346,7 +26346,7 @@ work	Atty. Norman Fiangolao Orchangon		La Trinidad	16.44627	120.59126
 work	Atty. Ra Enriquez Law Office		near Carcar	10.10700	123.64433	
 work	Atty. Reyes		San Miguel	15.14146	120.97652	
 work	Atty. Reynaldo Alconaba		near Borongan	11.60495	125.43478	
-work	Atty. Ricardo H. Casimiro Ⅱ		Zamboanga City	6.90563	122.07833	
+work	Atty. Ricardo H. Casimiro		Zamboanga City	6.90563	122.07833	
 work	Atty. Tañola & Associates Law Office		Kalilangan	7.74012	124.74676	
 work	Atty. Terre, Jose Renante R. Law & Notary Office		Ormoc	11.00679	124.60425	
 work	Atty.Eulogio i. Prima Law Office		Baao	13.45279	123.36629	
@@ -26455,7 +26455,7 @@ work	BFAR Multi-Species Hatchery		near Ubay	10.04137	124.53193
 work	BFAR National Brakishwater Aquaculture Training and Research Center		Pagbilao	13.98169	121.73906	
 work	BFAR PFO Rizal		Cardona	14.48382	121.23262	
 work	BFAR RFATDEC		near Paoay	18.11699	120.55116	
-work	BFAR Region Ⅲ Field Office		San Fernando	15.06390	120.65803	
+work	BFAR Region Field Office		San Fernando	15.06390	120.65803	
 work	BFAR San Jose (Pag-asa)		San Jose	12.33950	121.06991	
 work	BFAR-PFO-Southern Palawan		Puerto Princesa	9.79094	118.73627	
 work	BFAR-TOS Tagabuli Station		Santa Cruz	6.80335	125.38166	
@@ -26510,34 +26510,34 @@ work	BIR RDO 68 Sorsogon		near Sorsogon City	12.98210	124.02299
 work	BIR RDO No. 091	BIR Dipolog City	Dipolog	8.61604	123.36464	
 work	BIR Regional Office 02		Tuguegarao	17.65444	121.74953	
 work	BIR Revenue Collection Office		near Hinundayan	10.35181	125.25315	
-work	BIR Revenue Distric Office №.46	BIR RDO № 46; BIR RDO № 46 Cainta-Taytay (2F)	Taytay	14.55203	121.13034	
+work	BIR Revenue Distric Office .46	BIR RDO 46; BIR RDO 46 Cainta-Taytay (2F)	Taytay	14.55203	121.13034	
+work	BIR Revenue District 104		Bayugan	8.71129	125.74821	
+work	BIR Revenue District 89		Ormoc	10.99364	124.62074	
 work	BIR Revenue District Office		Jolo	6.05282	120.99970	
+work	BIR Revenue District Office 080		Mandaue	10.34987	123.94867	
+work	BIR Revenue District Office 1		Laoag	18.20577	120.59416	
+work	BIR Revenue District Office 105		Surigao City	9.76150	125.48390	
+work	BIR Revenue District Office 28		Quezon City	14.71762	121.05555	
 work	BIR Revenue District Office 39	BIR RDO 39; Bureau of Internal Revenue Revenue District Office 39	Quezon City	14.63902	121.02977	
 work	BIR Revenue District Office 43-A	BIR RDO 43-A	Pasig	14.57543	121.06087	
 work	BIR Revenue District Office 44	BIR RDO 04	Taguig	14.55503	121.04489	
 work	BIR Revenue District Office 54A		Trece Martires	14.27987	120.86845	
 work	BIR Revenue District Office 58		Batangas City	13.76464	121.06180	
+work	BIR Revenue District Office 74		Iloilo City	10.71066	122.55086	
 work	BIR Revenue District Office No. 53A	BIR RDO 53A	Las Piñas	14.43543	121.01121	
-work	BIR Revenue District Office № 080		Mandaue	10.34987	123.94867	
-work	BIR Revenue District Office № 1		Laoag	18.20577	120.59416	
-work	BIR Revenue District Office № 105		Surigao City	9.76150	125.48390	
-work	BIR Revenue District Office № 28		Quezon City	14.71762	121.05555	
-work	BIR Revenue District Office № 74		Iloilo City	10.71066	122.55086	
-work	BIR Revenue District № 104		Bayugan	8.71129	125.74821	
-work	BIR Revenue District № 89		Ormoc	10.99364	124.62074	
+work	BIR Revenue Region 11	BIR	Iloilo City	10.69774	122.54795	
+work	BIR Revenue Region 14		Palo	11.17872	125.00299	
 work	BIR Revenue Region 8B - South NCR	Bureau of Internal Revenue Revenue Region 8	Makati	14.56197	121.01806	
-work	BIR Revenue Region № 11	BIR	Iloilo City	10.69774	122.54795	
-work	BIR Revenue Region № 14		Palo	11.17872	125.00299	
 work	BIR Tarlac		Tarlac City	15.47457	120.59698	
 work	BIR Training Office		Quezon City	14.64365	121.04252	
-work	BIR-RDO № 127 Large Taxpayers Division		Davao City	7.08894	125.62341	
+work	BIR-RDO 127 Large Taxpayers Division		Davao City	7.08894	125.62341	
 work	BISU Admin		Candijay	9.83525	124.52956	
 work	BITAG Media Unlimited Inc.		Quezon City	14.63342	121.04093	
 work	BJMP - Camiling Municipal Jail Office		Camiling	15.68064	120.43020	
 work	BJMP Buenavista		Buenavista	10.67172	122.63766	
 work	BJMP Dumaguete City District		Dumaguete	9.28745	123.28156	
 work	BJMP Negros Oriental Provincial Office		Dumaguete	9.31129	123.30166	
-work	BJMP Regional Office Ⅲ	BJMP X; BJMP Region 3	San Fernando	15.06392	120.65879	
+work	BJMP Regional Office	BJMP X; BJMP Region 3	San Fernando	15.06392	120.65879	
 work	BJMP STAR-RO2		Tuguegarao	17.65613	121.75075	
 work	BJMP Surigao del Norte		near Surigao City	9.78054	125.48905	
 work	BKDL		Digos	6.75306	125.35582	
@@ -26759,8 +26759,8 @@ work	Balud Barangay Disaster Risk Reduction and Management Committee	Balud BDRRM
 work	Balud Local Government Unit		Tobias Fornier	10.53212	121.94932	
 work	Baluno Barangay Disaster Risk Reduction and Management Committee	Baluno BDRRMC	Zamboanga City	6.98180	121.99979	
 work	Baluno Local Government Unit		Zamboanga City	6.98184	121.99969	
-work	Balut Ⅱ Barangay Disaster Risk Reduction and Management Committee	Balut Ⅱ BDRRMC	Pilar	14.68847	120.55987	
-work	Balut Ⅱ Local Government Unit		Pilar	14.68844	120.55986	
+work	Balut Barangay Disaster Risk Reduction and Management Committee	Balut BDRRMC	Pilar	14.68847	120.55987	
+work	Balut Local Government Unit		Pilar	14.68844	120.55986	
 work	Baluyan Barangay Disaster Risk Reduction and Management Committee	Baluyan BDRRMC	Cabatuan	10.90728	122.49162	
 work	Baluyan Local Government Unit		Cabatuan	10.90729	122.49167	
 work	Baluyut Dairy Farm		San Jose del Monte	14.79434	121.08072	
@@ -26772,7 +26772,7 @@ work	Banaba West Barangay Disaster Risk Reduction and Management Committee	Banab
 work	Banaba West RWSA Office		Batangas City	13.80483	121.05406	
 work	Banac Law Office		Surigao City	9.78353	125.49983	
 work	Banangan Senior Building		near Sablan	16.45383	120.52593	
-work	Banay-banay Ⅰ Local Government Unit		San Jose	13.90141	121.10471	
+work	Banay-banay Local Government Unit		San Jose	13.90141	121.10471	
 work	Banayoyo Municipal Health Office		near Banayoyo	17.23531	120.47798	
 work	Banban Barangay Disaster Risk Reduction and Management Committee	Banban BDRRMC	Siquijor	9.22581	123.56051	
 work	Banban Local Government Unit		Siquijor	9.22586	123.56048	
@@ -26821,6 +26821,7 @@ work	Bangsamoro Peace Center		Pantukan	7.09504	125.92849
 work	Banilad Cebu Tradecenter Inc.		Cebu City	10.33307	123.91061	
 work	Banner Plasticard, Inc.		Pasig	14.60783	121.09016	
 work	Bansalan Coop		Bansalan	6.77583	125.21750	
+work	Bansalan Coop		near Kapatagan	6.93062	125.33195	
 work	Bansud Local Government Unit		Bansud	12.86251	121.45384	
 work	Bantay Dagat Headquarters		Jagna	9.65081	124.37071	
 work	Bantay Dagat Office		Orion	14.62462	120.58408	
@@ -27012,9 +27013,9 @@ work	Batasang Pambayan		Siocon	7.70586	122.13649
 work	Batasang Panlalawigan		Calapan	13.40544	121.17641	
 work	Batelec 1		Lemery	13.88076	120.91506	
 work	Batino Barangay Hall		Calamba	14.20149	121.13228	
+work	Bato Barangay Disaster Risk Reduction and Management Committee	Bato BDRRMC	Maasin	10.19126	124.87907	
+work	Bato Local Government Unit		Maasin	10.19130	124.87905	
 work	Bato Terminal Management Office	TMO Bato	Bato	10.32768	124.78714	
-work	Bato Ⅱ Barangay Disaster Risk Reduction and Management Committee	Bato Ⅱ BDRRMC	Maasin	10.19126	124.87907	
-work	Bato Ⅱ Local Government Unit		Maasin	10.19130	124.87905	
 work	Batobato Barangay Disaster Risk Reduction and Management Committee	Batobato BDRRMC	Libacao	11.42341	122.27894	
 work	Batobato Barangay Disaster Risk Reduction and Management Committee	Batobato BDRRMC	San Isidro	6.83788	126.09448	
 work	Batobato Local Government Unit		Libacao	11.42338	122.27897	
@@ -27620,8 +27621,8 @@ work	Bureau of Internal Revenue - Revenue District Office No. 53A	BIR RDO 53A	La
 work	Bureau of Internal Revenue - Revenue District Office No. 7		near Bangued	17.59835	120.61491	
 work	Bureau of Internal Revenue Calamba		Calamba	14.19727	121.16253	
 work	Bureau of Internal Revenue DO 54-B		Kawit	14.42916	120.89387	
+work	Bureau of Internal Revenue District Office 37	BIR Revenue District Office 37	San Jose	12.35352	121.06209	
 work	Bureau of Internal Revenue District Office No. 110		General Santos	6.11658	125.17058	
-work	Bureau of Internal Revenue District Office № 37	BIR Revenue District Office № 37	San Jose	12.35352	121.06209	
 work	Bureau of Internal Revenue Manila		Manila	14.58504	120.99473	
 work	Bureau of Internal Revenue Office		Santa Rita	15.00092	120.61732	
 work	Bureau of Internal Revenue Pampanga Revenue Region No. 4		San Fernando	15.08095	120.63620	
@@ -27656,7 +27657,7 @@ work	Bureau of Jail Management and Penology - Regional Office 2		Tuguegarao	17.6
 work	Bureau of Jail Management and Penology Mimaropa		Batangas City	13.75985	121.07331	
 work	Bureau of Jail Management and Penology Soccsksargen	BJMP XII; BJMP 12	Koronadal	6.45266	124.87821	
 work	Bureau of Jail Management and Penology, Pagadian	BJMP Pagadian	near Pagadian	7.84976	123.46126	
-work	Bureau of Jail Management and Penology, Regional Office Ⅹ	BJMP Regional Ⅹ	near Pagadian	7.84998	123.46104	
+work	Bureau of Jail Management and Penology, Regional Office	BJMP Regional	near Pagadian	7.84998	123.46104	
 work	Bureau of Land		Iloilo City	10.69019	122.57771	
 work	Bureau of Lands		Manila	14.59377	120.96833	
 work	Bureau of Lands		San Fernando	15.06502	120.65792	
@@ -27873,7 +27874,7 @@ work	COA Provincial Satellite Auditing Office		Pagbilao	13.96089	121.65331
 work	COA Provincial Satellite Auditing Office - Zamboanga del Sur		near Pagadian	7.83776	123.40132	
 work	COA Provincial Satellite Office		Jordan	10.60067	122.59062	
 work	COA R.O. No. VIII Main Building		Palo	11.17831	125.00503	
-work	COA Regional Office № Ⅶ		Cebu City	10.33044	123.89418	
+work	COA Regional Office		Cebu City	10.33044	123.89418	
 work	COA-PSAO Ilocos Sur		near Vigan	17.57766	120.38820	
 work	COED DEPARTMENT		near Tabuk	17.40154	121.43865	
 work	COM ELEC		Malaybalay	8.15223	125.13079	
@@ -27905,7 +27906,7 @@ work	COMELEC Pres. M.A. Roxas		President Manuel A. Roxas	8.52012	123.23165
 work	COMELEC Region 6		Iloilo City	10.69994	122.54873	
 work	COMELEC Region VII		Cebu City	10.29416	123.90349	
 work	COMELEC Sorsogon		near Sorsogon City	12.98171	124.02197	
-work	COMELEC, Region Ⅲ Office		San Fernando	15.02934	120.69207	
+work	COMELEC, Region Office		San Fernando	15.02934	120.69207	
 work	COMFAC Corporation		Cagayan de Oro	8.48631	124.63456	
 work	COMM TREND Construction Corp.		Malabon	14.67053	120.96798	
 work	COMPASS Seaman Training Center		San Jose de Buenavista	10.73940	121.95030	
@@ -28498,7 +28499,7 @@ work	Cha Printing Shop		Padada	6.63918	125.34681
 work	Chakra Yoga Center		near San Vicente	10.39851	119.17598	
 work	Chaks Artshoppe		Digos	6.74121	125.35546	
 work	Chamber of Commerce of the Philippine Islands		Manila	14.59465	120.97613	
-work	Champaca Ⅰ Homeowners Association		Marikina	14.66379	121.12722	
+work	Champaca Homeowners Association		Marikina	14.66379	121.12722	
 work	Champola Wafer Stick/ Universal APA Corp.		Guiguinto	14.81900	120.88482	
 work	Chancery		Puerto Princesa	9.73964	118.73024	
 work	ChannelPlus Cable Network		near Pinamalayan	13.03755	121.48348	
@@ -28529,6 +28530,7 @@ work	Children's Garden of the Philippines, Inc.		Antipolo	14.57614	121.19332
 work	Children's Joy Foundation		Quezon City	14.66588	121.02318	
 work	Children's Learning Center		Hinolaso, Dolores	12.07711	125.29476	
 work	China Airlines		Manila	14.57613	120.97985	
+work	China Mobile	CMI; China Mobile International	Makati	14.55654	121.02230	
 work	Chinese Commercial News		Manila	14.59795	120.97661	
 work	Chinese Embassy		Makati	14.56164	121.02163	
 work	Choice Cable TV Office		Muñoz	15.73136	120.93164	
@@ -28880,7 +28882,7 @@ work	Comelec		Pamplona	9.47344	123.12078
 work	Comelec		Zamboanga City	6.90392	122.07857	
 work	Comelec Building		near Badiangan	10.98769	122.53775	
 work	Comelec Office	Commission on Elections Marikina Office	Marikina	14.63277	121.09558	
-work	Comelec Regional Office Ⅹ		Cagayan de Oro	8.48660	124.63577	
+work	Comelec Regional Office		Cagayan de Oro	8.48660	124.63577	
 work	Comfoods		Iloilo City	10.69038	122.57451	
 work	Comission On Population	POPCOM	Mandaluyong	14.58424	121.03336	
 work	Comission on Audit		near Maasin	10.13383	124.86017	
@@ -28930,7 +28932,7 @@ work	Commission on Audit Provincial Satellite Office		Palo	11.17464	125.00962
 work	Commission on Audit Region IV-A		Quezon City	14.69059	121.08784	
 work	Commission on Audit Regional Office V		Legazpi	13.16678	123.75284	
 work	Commission on Audit Regional Office VI	COA Region 6	Pavia	10.76431	122.53792	
-work	Commission on Audit, Regional Office Ⅸ		Zamboanga City	6.93878	122.05567	
+work	Commission on Audit, Regional Office		Zamboanga City	6.93878	122.05567	
 work	Commission on Election		Balanga	14.67512	120.53123	
 work	Commission on Election		Malita	6.41514	125.61167	
 work	Commission on Election		San Antonio	15.30737	120.85711	
@@ -28987,7 +28989,7 @@ work	Commission on Elections Office		Santa Rita	15.00077	120.61746
 work	Commission on Elections Region V		Legazpi	13.16476	123.75402	
 work	Commission on Elections Region VIII		Tacloban	11.25085	125.00254	
 work	Commission on Elections Tarlac City		Tarlac City	15.48018	120.58819	
-work	Commission on Elections, Ⅸ Regional Office		Zamboanga City	6.91600	122.07978	
+work	Commission on Elections, Regional Office		Zamboanga City	6.91600	122.07978	
 work	Commission on Filipinos Overseas		Pasay	14.53528	120.98701	
 work	Commission on Higher Education		Butuan	8.95955	125.59756	
 work	Commission on Higher Education		Cotabato City	7.19810	124.24660	
@@ -29533,9 +29535,9 @@ work	DOLE		Puerto Princesa	9.75215	118.74827
 work	DOLE - Central Pangasinan Field Office		Dagupan	16.04566	120.35718	
 work	DOLE - Quezon City Field Office		Quezon City	14.63087	121.01686	
 work	DOLE Cagayan Field Office		Tuguegarao	17.60966	121.72453	
+work	DOLE Regional Office	DOLE Region Office	Cebu City	10.31079	123.90419	
+work	DOLE Regional Office	Iloilo Field Office	Iloilo City	10.69415	122.57464	
 work	DOLE Regional Office No. 5		Legazpi	13.13909	123.73736	
-work	DOLE Regional Office Ⅵ	Iloilo Field Office	Iloilo City	10.69415	122.57464	
-work	DOLE Regional Office Ⅶ	DOLE Region Office Ⅶ	Cebu City	10.31079	123.90419	
 work	DOLE Samar		Catbalogan	11.77756	124.88364	
 work	DOLE San Jose		San Jose	12.35110	121.06503	
 work	DOLE Surigao del Norte Field Office		near Surigao City	9.78329	125.48734	
@@ -29692,7 +29694,7 @@ work	DPWH Region V		Legazpi	13.14856	123.73148
 work	DPWH Regional Office 1 Motorpool		Bauang	16.52636	120.34022	
 work	DPWH Regional Office IV-A		Calamba	14.21234	121.12830	
 work	DPWH Regional Office IV-B		Quezon City	14.63696	121.04315	
-work	DPWH Regional Office VII	DPWH Region Office Ⅶ	Cebu City	10.26316	123.87098	
+work	DPWH Regional Office VII	DPWH Region Office	Cebu City	10.26316	123.87098	
 work	DPWH Samar 2nd District Engineering Office	DPWH Samar 2nd District	Catbalogan	11.77229	124.88736	
 work	DPWH San Agustin Sub-Office		San Agustin	12.56714	122.13366	
 work	DPWH Sarangani		near Alabel	6.05942	125.28476	
@@ -29739,11 +29741,11 @@ work	DSWD Borogan		near Borongan	11.61663	125.43500
 work	DSWD CAR Regional Office		La Trinidad	16.44149	120.59386	
 work	DSWD FO VI - SWAD Guimaraa		Jordan	10.59976	122.59002	
 work	DSWD FO VI Satellite Office - SWAD GUIMARAS		Jordan	10.59983	122.59009	
+work	DSWD Field Office		Iloilo City	10.69829	122.54768	
 work	DSWD Field Office - Cordillera Administrative Region		Baguio	16.41202	120.60520	
 work	DSWD Field Office Caraga		Butuan	8.94357	125.53399	
 work	DSWD Field Office VII		Dumaguete	9.32244	123.29596	
 work	DSWD Field Office VII	DSWD-7 Field Office	Cebu City	10.30873	123.90769	
-work	DSWD Field Office Ⅵ		Iloilo City	10.69829	122.54768	
 work	DSWD KALAHI CIDSS-NCDDP		Santa Josefa	7.98377	126.02985	
 work	DSWD KALAHI Sub-Regional Office		San Francisco	8.50856	125.97531	
 work	DSWD Knowledge Exchange Center (KEC)	DSWD-KEC	Quezon City	14.69644	121.09673	
@@ -29799,7 +29801,7 @@ work	DTI Pamplona		Pamplona	9.47223	123.11868
 work	DTI Philippines		Digos	6.74570	125.35940	
 work	DTI Puerto Princesa		Puerto Princesa	9.75820	118.74750	
 work	DTI Region 3 Regional Office		San Fernando	15.06666	120.65683	
-work	DTI Regional Office Ⅶ		Cebu City	10.29453	123.90334	
+work	DTI Regional Office		Cebu City	10.29453	123.90334	
 work	DTI Romblon Provincial Office		Odiongan	12.39880	121.98397	
 work	DTI Zamboanga del Norte Provincial Office		Dipolog	8.57708	123.33934	
 work	DTI- B.I.S.		Makati	14.55881	121.03206	
@@ -29997,7 +29999,7 @@ work	DepED Albay Division Office		Legazpi	13.15692	123.72896
 work	DepED Catbalogan		Catbalogan	11.80194	124.86710	
 work	DepED Katipunan I District Office		Katipunan	8.51108	123.28147	
 work	DepED Legazpi City Division Office		Legazpi	13.14052	123.73564	
-work	DepED Regional Office I	DepED Region 1; DepED Region Ⅰ; DepED Region I; DepED Ilocos Region	San Fernando	16.61035	120.31544	
+work	DepED Regional Office I	DepED Region 1; DepED Region; DepED Region I; DepED Ilocos Region	San Fernando	16.61035	120.31544	
 work	DepED Santa Cruz District		Santa Cruz	13.47652	122.02760	
 work	DepED Schools Division Office of Calapan		Calapan	13.41613	121.18219	
 work	DepEd Aborlan District Office		near Aborlan	9.43290	118.54971	
@@ -30020,15 +30022,15 @@ work	DepEd Eastern Samar Division		Borongan	11.60280	125.43734
 work	DepEd Ilagan City Schools Division Office		near Ilagan	17.14398	121.88701	
 work	DepEd Ilocos Sur		Bantay	17.57693	120.39079	
 work	DepEd Kidapawan City Division Office		Kidapawan	7.00701	125.09126	
-work	DepEd Lanao del Sur Ⅰ Schools Division Office		near Saguiaran	8.03339	124.26928	
+work	DepEd Lanao del Sur Schools Division Office		near Saguiaran	8.03339	124.26928	
 work	DepEd Malaybalay City		Malaybalay	8.13102	125.12679	
 work	DepEd Misamis Occidental		near Oroquieta	8.48793	123.80152	
 work	DepEd Naga City Schools Division	DepEd Region V	Naga	13.61628	123.19009	
 work	DepEd Northern Samar Division Office		Catarman	12.50061	124.63730	
-work	DepEd Office, District Ⅰ Supervisor		Kalibo	11.70734	122.36749	
+work	DepEd Office, District Supervisor		Kalibo	11.70734	122.36749	
 work	DepEd Oroquieta		near Oroquieta	8.48765	123.80175	
 work	DepEd Panabo City		Panabo	7.28330	125.67065	
-work	DepEd Regional Office II	DepED Region 2; DepED Region II; DepED Region Ⅱ; DepEd Cagayan Valley	Tuguegarao	17.65492	121.74567	
+work	DepEd Regional Office II	DepED Region 2; DepED Region II; DepED Region; DepEd Cagayan Valley	Tuguegarao	17.65492	121.74567	
 work	DepEd Regional Office XI		Davao City	7.07948	125.60755	
 work	DepEd Rizal District Office		Rizal	15.71202	121.10292	
 work	DepEd SDO Bacolod City		Bacolod	10.66500	122.94280	
@@ -30368,7 +30370,7 @@ work	Department of Human Settlements and Urban Development		Davao City	7.05260	1
 work	Department of Human Settlements and Urban Development		Quezon City	14.64785	121.05206	
 work	Department of Human Settlements and Urban Development Region 6		Iloilo City	10.70964	122.55385	
 work	Department of Human Settlements and Urban Development Soccsksargen	DHSUD - ROXII; DHSUD - RO12; Department of Human Settlements and Urban Development - Regional Office 12	Koronadal	6.50005	124.85284	
-work	Department of Human Settlements and Urban Development, Region Ⅺ	DHSUD	Davao City	7.05656	125.58916	
+work	Department of Human Settlements and Urban Development, Region	DHSUD	Davao City	7.05656	125.58916	
 work	Department of Human Settlements and Urban Development/Human Settlements Adjudication Commission		Quezon City	14.64780	121.05203	
 work	Department of Humanities		Los Baños	14.16577	121.24118	
 work	Department of Infomation, Communications and Technology		Tacloban	11.21077	125.00988	
@@ -30412,8 +30414,8 @@ work	Department of Interior and Local Government	DILG	Mamburao	13.22032	120.6067
 work	Department of Interior and Local Government	DILG	Nabunturan	7.58030	125.99385	
 work	Department of Interior and Local Government	DILG	New Corella	7.58767	125.82386	
 work	Department of Interior and Local Government	DILG Regional Office VI	Iloilo City	10.69008	122.58175	
+work	Department of Interior and Local Government - Region Office	DILG Region Office	Ramon Magsaysay	8.00511	123.48674	
 work	Department of Interior and Local Government - Regional Office		San Fernando	16.60905	120.31864	
-work	Department of Interior and Local Government - Ⅸ Region Office	DILG Ⅸ Region Office	Ramon Magsaysay	8.00511	123.48674	
 work	Department of Interior and Local Government Office		Guagua	14.96524	120.63338	
 work	Department of Interior and Local Government Office		Santa Ana	15.08418	120.76268	
 work	Department of Interior and Local Government Office		Santa Rita	15.00044	120.61792	
@@ -30424,7 +30426,7 @@ work	Department of Justice		Quezon City	14.62706	121.01231
 work	Department of Justice		Tagbilaran	9.65857	123.85939	
 work	Department of Justice		Tuguegarao	17.65715	121.74892	
 work	Department of Justice - Office of the City Prosecutor		Parañaque	14.47038	121.02277	
-work	Department of Justice Regional Office Ⅹ		Cagayan de Oro	8.45505	124.62000	
+work	Department of Justice Regional Office		Cagayan de Oro	8.45505	124.62000	
 work	Department of Justice-City and District Trial Court and Fiscal Office		Calbayog	12.06837	124.58607	
 work	Department of Labor & Employment		near Bayombong	16.49144	121.15951	
 work	Department of Labor & Employment Region VI Office		Iloilo City	10.72253	122.55948	
@@ -30875,7 +30877,7 @@ work	Eaglestar Transit Corporation Ormoc Office and Motorpool		Ormoc	11.04941	12
 work	East Crest Villas Guard House		Antipolo	14.58597	121.17959	
 work	East Point Product		Iloilo City	10.69623	122.57098	
 work	East Riverside Industries		Quezon City	14.63998	121.02106	
-work	East Sibutu Ⅱ District Office		Sibutu	4.71825	119.49648	
+work	East Sibutu District Office		Sibutu	4.71825	119.49648	
 work	East Timawa Barangay Disaster Risk Reduction and Management Committee	East Timawa BDRRMC	Iloilo City	10.69630	122.55061	
 work	East West Fusion		Cebu City	10.33171	123.90406	
 work	East West Placement agency		Cebu City	10.30030	123.90155	
@@ -31181,7 +31183,7 @@ work	FPG Insurance		Antipolo	14.62481	121.12279
 work	FPG Insurance		Dagupan	16.02722	120.32749	
 work	FPOP National Office		Quezon City	14.62808	121.05587	
 work	FRANCIS-BENSON FOOD PRODUCTS		Valenzuela	14.70511	120.96754	
-work	FRPAD ∙ ABCD Law Office		Tacloban	11.21657	124.99584	
+work	FRPAD ABCD Law Office		Tacloban	11.21657	124.99584	
 work	FSA		General Santos	6.12177	125.19086	
 work	FTG Building		Quezon City	14.61595	121.06510	
 work	FTH Business Consultancy Services		Davao City	7.08307	125.61357	
@@ -33606,7 +33608,7 @@ work	Laban ng Demokratikong Pilipino		Manila	14.56767	120.98552
 work	Labangon Barangay Disaster Risk Reduction and Management Committee	Labangon BDRRMC	Cebu City	10.29962	123.87924	
 work	Labason Municipal Health Office		Labason	8.06482	122.52456	
 work	Labo Municipal Health Office		Labo	14.15430	122.83042	
-work	Labo Rural Health Unit Ⅰ	Labo RHU Ⅰ	Labo	14.15436	122.83031	
+work	Labo Rural Health Unit	Labo RHU	Labo	14.15436	122.83031	
 work	Labo Social Welfare & Development Office		Labo	14.15440	122.83019	
 work	Labogon Barangay Disaster Risk Reduction and Management Committee	Labogon BDRRMC	Mandaue	10.35064	123.95788	
 work	Laborary Office		General Santos	6.11344	125.16835	
@@ -33700,7 +33702,7 @@ work	Land Transporation Office	LTO Bacolod	Bacolod	10.67431	122.95148
 work	Land Transport and Franchising Regulatory Board RO8		Palo	11.17871	125.00160	
 work	Land Transportation District Office		Baybay	10.67103	124.81648	
 work	Land Transportation Franchising & Regulatory Board		Lipa	13.96197	121.16704	
-work	Land Transportation Franchising & Regulatory Board - Regional Office Ⅶ	LTFRB - Regional Office Ⅶ	Cebu City	10.30718	123.90299	
+work	Land Transportation Franchising & Regulatory Board - Regional Office	LTFRB - Regional Office	Cebu City	10.30718	123.90299	
 work	Land Transportation Franchising Regulatory Board	LTFRB 6	Iloilo City	10.73876	122.56140	
 work	Land Transportation Franchising and Regulatory Board		Quezon City	14.63503	121.04588	
 work	Land Transportation Franchising and Regulatory Board		San Fernando	15.06475	120.65581	
@@ -33813,8 +33815,8 @@ work	Land Transportation Office - Naic Extension Office		Naic	14.33653	120.78872
 work	Land Transportation Office - Parañaque District Office		Parañaque	14.49481	120.99267	
 work	Land Transportation Office - Pili Extension Office		Pili	13.59459	123.25989	
 work	Land Transportation Office - Regional Office 1		San Fernando	16.60946	120.31857	
+work	Land Transportation Office - Regional Office 10		Cagayan de Oro	8.50576	124.60840	
 work	Land Transportation Office - Regional Office XI		Davao City	7.06048	125.60858	
-work	Land Transportation Office - Regional Office № 10		Cagayan de Oro	8.50576	124.60840	
 work	Land Transportation Office - San Jose City Regional Office		San Jose	15.79108	120.99221	
 work	Land Transportation Office - San Simon District Office		San Simon	14.98418	120.75163	
 work	Land Transportation Office - Tarlac District Office		Tarlac City	15.47518	120.60764	
@@ -33882,8 +33884,8 @@ work	Law Office Notary Public		Bacoor	14.43847	120.94981
 work	Law and Notarial Offices		Palo	11.18000	125.00221	
 work	Law office		San Carlos	10.48425	123.41279	
 work	Lawa-an Municipal Health Office		Lawa-an	11.14154	125.30239	
+work	Lawaan Barangay Disaster Risk Reduction and Management Committee	Lawaan BDRRMC	near Talisay	10.25296	123.83077	
 work	Lawaan Seaside Fisherfolks Association		Lawa-an	11.13834	125.29986	
-work	Lawaan Ⅱ Barangay Disaster Risk Reduction and Management Committee	Lawaan Ⅱ BDRRMC	near Talisay	10.25296	123.83077	
 work	Lawatano Sitio Hall		San Fernando	7.90571	125.34188	
 work	Lawi Barangay Disaster Risk Reduction and Management Committee	Lawi BDRRMC	Jordan	10.55662	122.53582	
 work	Lawi Local Government Unit		Jordan	10.55659	122.53581	
@@ -34168,7 +34170,7 @@ work	Lupong Tagapamayapa ng Cebuano Group		Wao	7.60932	124.73668
 work	Lupong Tagapamayapa ng Centro Poblacion		Culasi	11.42609	122.05488	
 work	Lupong Tagapamayapa ng Dasitam		Baclayon	9.65860	123.91266	
 work	Lupong Tagapamayapa ng Manila Group		near Wao	7.64239	124.72202	
-work	Lupong Tagapamayapa ng Molino Ⅲ		Bacoor	14.39802	120.97825	
+work	Lupong Tagapamayapa ng Molino		Bacoor	14.39802	120.97825	
 work	Lupong Tagapamayapa ng Poblacion 3		San Sebastian	11.71076	125.01776	
 work	Lupong Tagapamayapa ng Poblacion West		Umingan	15.92740	120.83932	
 work	Lupong Tagapamayapa ng Pulo Maestra Vita		Oton	10.72985	122.50446	
@@ -34226,7 +34228,7 @@ work	MAPTAN MOTORPOOL		Batangas City	13.75765	121.08226
 work	MARINA		Cagayan de Oro	8.48534	124.63476	
 work	MARINA BLDG		Manila	14.58659	120.97197	
 work	MARINA Regional Office		Batangas City	13.76474	121.05618	
-work	MARINA Regional Office Ⅶ		Cebu City	10.33025	123.89451	
+work	MARINA Regional Office		Cebu City	10.33025	123.89451	
 work	MARINA SM City Manila Extension		Manila	14.59030	120.98237	
 work	MASELCO		near Baleno	12.47148	123.49771	
 work	MATAGA-AY		near Maddela	16.31723	121.59993	
@@ -34695,7 +34697,7 @@ work	Marilao Water District		Marilao	14.75904	120.94706
 work	Marina		Lucena	13.93495	121.61178	
 work	Marina Cebu Office		Cebu City	10.30749	123.91795	
 work	Marina Region XI		Davao City	7.08385	125.62369	
-work	Marina Regional Office Ⅵ	Marina Region Ⅵ	Iloilo City	10.69543	122.57557	
+work	Marina Regional Office	Marina Region	Iloilo City	10.69543	122.57557	
 work	Marina Sales, Inc.		Pasig	14.57071	121.05596	
 work	Marine Conservation Philippines		Zamboanguita	9.08054	123.15126	
 work	Marine Research Center		near Palapag	12.57116	125.13180	
@@ -34985,11 +34987,11 @@ work	Metrology and Calibration Laboratory		Palo	11.17908	125.00394
 work	Metropolitan Cebu Water District		Cebu City	10.29295	123.90302	
 work	Metropolitan Cebu Water District		Consolacion	10.37702	123.96092	
 work	Metropolitan Manila Development Authority		Makati	14.56115	121.04301	
-work	Metropolitan Trial Court - Branch № 214		Mandaluyong	14.57772	121.03436	
-work	Metropolitan Trial Court Branch № 57	METC Branch № 57	San Juan	14.60441	121.03208	
-work	Metropolitan Trial Court Branch № 58	METC Branch № 58	San Juan	14.60446	121.03220	
+work	Metropolitan Trial Court - Branch 214		Mandaluyong	14.57772	121.03436	
+work	Metropolitan Trial Court Branch 57	METC Branch 57	San Juan	14.60441	121.03208	
+work	Metropolitan Trial Court Branch 58	METC Branch 58	San Juan	14.60446	121.03220	
 work	Metropolitan Tuguegarao Water District		Tuguegarao	17.62208	121.72167	
-work	MetropolitanTrial Court, Branch № 81	RTC/MTC/MTCC Branch № 81	Valenzuela	14.69410	120.96915	
+work	MetropolitanTrial Court, Branch 81	RTC/MTC/MTCC Branch 81	Valenzuela	14.69410	120.96915	
 work	Metrowear Inc.		Lapu-Lapu	10.32401	123.98553	
 work	MevBuilt		Quezon City	14.69548	121.04853	
 work	Mexico Municipal Social Welfare and Development Office		Mexico	15.06474	120.71881	
@@ -35060,16 +35062,16 @@ work	Mindray		Caloocan	14.64764	120.98664
 work	Mines & Geosciences Bureau		Davao City	7.07729	125.62582	
 work	Mines & Geosciences Bureau RO XI		Davao City	7.06850	125.61749	
 work	Mines Printing		Valenzuela	14.70575	120.96208	
+work	Mines and Geoscience Bureau		Zamboanga City	6.91607	122.07986	
 work	Mines and Geoscience Bureau - RO VII	MGB - RO VII	Mandaue	10.34220	123.91412	
 work	Mines and Geoscience Bureau Region 6		Iloilo City	10.70023	122.54798	
-work	Mines and Geoscience Bureau Ⅸ		Zamboanga City	6.91607	122.07986	
 work	Mines and Geosciences Bureau		Baguio	16.41113	120.59843	
 work	Mines and Geosciences Bureau		San Fernando	15.06555	120.65618	
 work	Mines and Geosciences Bureau - RO IX	MGB - RO IX	Zamboanga City	6.91727	122.07908	
 work	Mines and Geosciences Bureau - Region 10		Cagayan de Oro	8.49791	124.66057	
 work	Mines and Geosciences Bureau - Region VI	MGB 6	Iloilo City	10.69340	122.56825	
 work	Mines and Geosciences Bureau - Regional Office 1	MGB - RO1	San Fernando	16.59785	120.32245	
-work	Mines and Geosciences Bureau Regional Office Ⅳ-A		Manila	14.57374	120.98111	
+work	Mines and Geosciences Bureau Regional Office -A		Manila	14.57374	120.98111	
 work	Mines and Geosciences Bureau Soccsksargen	MGB XII; MGB 12	Koronadal	6.45250	124.87530	
 work	Minglanilla Traffic Commission (MITCOM) Office		Minglanilla	10.24621	123.79619	
 work	Ministry of Agriculture, Fisheries, and Agrarian Reform	MAFAR	Lamitan	6.68092	122.06553	
@@ -35222,11 +35224,11 @@ work	Municipal Assessor's Office		San Fernando	7.91678	125.32856
 work	Municipal Assessor's Office		near Hinundayan	10.35216	125.25306	
 work	Municipal Budget Office		San Fernando	7.91674	125.32850	
 work	Municipal Census Office		Balatan	13.31640	123.24027	
-work	Municipal Circuit Trial Court, Branch № 1	MCTC Branch № 1	Ipil	7.78446	122.58834	
-work	Municipal Circuit Trial Court, Branch № 2, Sanchez-Mira Pamplona	MCTC Branch № 2, Sanchez-Mira Pamplona	Sanchez Mira	18.56053	121.23503	
-work	Municipal Circuit Trial Court, Branch № 5, Culasi-Sebaste	MCTC Branch № 5, Culasi-Sebaste	Culasi	11.42607	122.05442	
-work	Municipal Circuit Trial Court, Branch № 7		Guiuan	11.03376	125.72285	
-work	Municipal Circuit Trial Court, Branch № 9	MCTC Branch №9	near Wao	7.63786	124.72281	
+work	Municipal Circuit Trial Court, Branch 1	MCTC Branch 1	Ipil	7.78446	122.58834	
+work	Municipal Circuit Trial Court, Branch 2, Sanchez-Mira Pamplona	MCTC Branch 2, Sanchez-Mira Pamplona	Sanchez Mira	18.56053	121.23503	
+work	Municipal Circuit Trial Court, Branch 5, Culasi-Sebaste	MCTC Branch 5, Culasi-Sebaste	Culasi	11.42607	122.05442	
+work	Municipal Circuit Trial Court, Branch 7		Guiuan	11.03376	125.72285	
+work	Municipal Circuit Trial Court, Branch 9	MCTC Branch 9	near Wao	7.63786	124.72281	
 work	Municipal Civil Registrar's Office		near Hinundayan	10.35217	125.25308	
 work	Municipal DAR Office		Panitan	11.46397	122.76763	
 work	Municipal Disaster Risk Reduction And Management Office		Arayat	15.15381	120.77198	
@@ -35309,34 +35311,34 @@ work	Municipal Treasurer's Office		near Alabel	6.10312	125.29228
 work	Municipal Treasurer's Office		near Hinundayan	10.35205	125.25317	
 work	Municipal Treasurer's Office	MTO	San Fernando	7.91682	125.32853	
 work	Municipal Treasurer's Office (MTO)		San Francisco	10.05608	125.15777	
+work	Municipal Trial Court in Cities Branch 1		Oroquieta	8.47661	123.79738	
 work	Municipal Trial Court in Cities Branch 1, Ozamiz City		Ozamiz	8.15076	123.84988	
-work	Municipal Trial Court in Cities Branch № 1		Oroquieta	8.47661	123.79738	
-work	Municipal Trial Court in Cities Branch № 2		Oroquieta	8.47666	123.79735	
+work	Municipal Trial Court in Cities Branch 2		Oroquieta	8.47666	123.79735	
 work	Municipal Trial Court in Cities, Bangar	MTCC Bangar	Bangar	16.89312	120.42318	
 work	Municipal Trial Court in Cities, Bauang	MTCC Bauang	Bauang	16.52653	120.33114	
 work	Municipal Trial Court in Cities, Baybay City	MTCC Baybay City	Baybay	10.67687	124.79864	
-work	Municipal Trial Court in Cities, Branch № 1	MTCC Branch № 1	Tagbilaran	9.65865	123.85916	
-work	Municipal Trial Court in Cities, Branch № 1, Davao City	MTCC Branch № 1, Davao City	Davao City	7.05533	125.60189	
-work	Municipal Trial Court in Cities, Branch № 2	MTCC Branch № 2	Tagbilaran	9.65863	123.85916	
-work	Municipal Trial Court in Cities, Branch № 3	MTCC Branch № 3	Tagbilaran	9.65861	123.85915	
-work	Municipal Trial Court in Cities, Branch № 4	MTCC Branch № 4	Tagbilaran	9.65859	123.85914	
-work	Municipal Trial Court in Cities, Branch № 7, Davao City	MTCC Branch № 7, Davao City	Davao City	7.05531	125.60189	
-work	Municipal Trial Court in Cities, Branch № 8	MTCC Branch № 8	Iloilo City	10.70466	122.56825	
-work	Municipal Trial Court in Cities, Branch № 9	MTCC Branch № 9	Iloilo City	10.70463	122.56825	
+work	Municipal Trial Court in Cities, Branch 1	MTCC Branch 1	Tagbilaran	9.65865	123.85916	
+work	Municipal Trial Court in Cities, Branch 1, Davao City	MTCC Branch 1, Davao City	Davao City	7.05533	125.60189	
+work	Municipal Trial Court in Cities, Branch 2	MTCC Branch 2	Tagbilaran	9.65863	123.85916	
+work	Municipal Trial Court in Cities, Branch 3	MTCC Branch 3	Tagbilaran	9.65861	123.85915	
+work	Municipal Trial Court in Cities, Branch 4	MTCC Branch 4	Tagbilaran	9.65859	123.85914	
+work	Municipal Trial Court in Cities, Branch 7, Davao City	MTCC Branch 7, Davao City	Davao City	7.05531	125.60189	
+work	Municipal Trial Court in Cities, Branch 8	MTCC Branch 8	Iloilo City	10.70466	122.56825	
+work	Municipal Trial Court in Cities, Branch 9	MTCC Branch 9	Iloilo City	10.70463	122.56825	
 work	Municipal Trial Court in Cities, Gapan		Gapan	15.29260	120.94765	
 work	Municipal Trial Court in Cities, Mamburao		Mamburao	13.22038	120.60666	
 work	Municipal Trial Court in Cities, Naguilian	MTCC Naguilian	near Naguilian	16.53142	120.39440	
 work	Municipal Trial Court in Cities, Roxas	MTCC Roxas	Roxas	12.59072	121.51630	
 work	Municipal Trial Court in Cities, Tacurong	MTCC Tacurong	Tacurong	6.69328	124.67541	
 work	Municipal Trial Court, Bacolor	MTC Bacolor	Bacolor	14.99638	120.65231	
-work	Municipal Trial Court, Branch № 2	MTC Branch № 2	San Vicente	14.10634	122.87323	
+work	Municipal Trial Court, Branch 2	MTC Branch 2	San Vicente	14.10634	122.87323	
 work	Municipal Trial Court, Cabarroguis	MTC Cabarroguis	Cabarroguis	16.51052	121.52830	
 work	Municipal Trial Court, Cuyapo	MTC Cuyapo	Cuyapo	15.77874	120.66458	
 work	Municipal Trial Court, Isulan	MTC Isulan	near Isulan	6.62499	124.59731	
 work	Municipal Trial Court, Mariveles	MTC Mariveles	Mariveles	14.43596	120.49052	
 work	Municipal Trial Court, Palompon	MTC Palompon	Palompon	11.04873	124.38202	
 work	Municipal Trial Court, San Leonardo	MTC San Leonardo	San Leonardo	15.36193	120.94100	
-work	Municipal Trial Court, Santa Ana-Candaba	RTC/MTC/MTCC Branch № X	Santa Ana	15.08469	120.76286	
+work	Municipal Trial Court, Santa Ana-Candaba	RTC/MTC/MTCC Branch X	Santa Ana	15.08469	120.76286	
 work	Municipal Trial Court, Tanauan	MTC Tanauan	Tanauan	11.11061	125.01831	
 work	Municipal Trial Court, Umingan	MTC Umingan	Umingan	15.92734	120.84015	
 work	Municipal Tribal Hall		New Corella	7.58768	125.82656	
@@ -35816,8 +35818,8 @@ work	National Police Commission		Zamboanga City	6.90423	122.08082
 work	National Police Commission		Zamboanga City	6.91667	122.07900	
 work	National Police Commission	NAPOLCOM NCR	Makati	14.56136	121.02875	
 work	National Police Commission Region V		Legazpi	13.16732	123.75340	
+work	National Police Commission Regional Office		Cebu City	10.33027	123.89371	
 work	National Police Commission Regional Office VII		Cebu City	10.29596	123.88371	
-work	National Police Commission Regional Office Ⅶ		Cebu City	10.33027	123.89371	
 work	National Power Corporation		Iligan	8.18478	124.20015	
 work	National Power Corporation		Quezon City	14.64503	121.04106	
 work	National Power Corporation	Napocor	Saguiaran	8.05295	124.26984	
@@ -35847,7 +35849,7 @@ work	National Telecommunications Commission Region IX		Zamboanga City	6.93821	12
 work	National Telecommunications Commission Region V		Legazpi	13.16689	123.75342	
 work	National Telecommunications Commission Region XI		Davao City	7.05178	125.58923	
 work	National Telecommunications Commission XII		Koronadal	6.50509	124.85092	
-work	National Telecommunications Commission, Regional Office Ⅱ		Tuguegarao	17.65541	121.74690	
+work	National Telecommunications Commission, Regional Office		Tuguegarao	17.65541	121.74690	
 work	National Telecomunications Commission Region 7		Mandaue	10.32298	123.92495	
 work	National Tobacco Administration		Bantay	17.57667	120.39076	
 work	National Tobacco Administration		Tuguegarao	17.62372	121.72077	
@@ -36082,7 +36084,7 @@ work	OSP Advance System Inc		Marikina	14.64312	121.09335
 work	OSTE Crewing		Pasay	14.53869	120.98173	
 work	OTS		Pasay	14.52853	121.00444	
 work	OWDEE Coop Business Center	OWDEE Coop	Orani	14.80148	120.52696	
-work	OWWA Regional Welfare Office № 3		San Fernando	15.03649	120.68414	
+work	OWWA Regional Welfare Office 3		San Fernando	15.03649	120.68414	
 work	OWWA-CAR		Baguio	16.41897	120.58961	
 work	Oasis Hub B		Pasig	14.58951	121.09482	
 work	Oasis Property Management		Roxas City	11.56685	122.75179	
@@ -36123,7 +36125,7 @@ work	Office of Civil Defense		Quezon City	14.61011	121.06539
 work	Office of Civil Defense		San Fernando	15.06355	120.65662	
 work	Office of Civil Defense		Tuguegarao	17.65510	121.75310	
 work	Office of Civil Defense - Region 1	OCD - Region 1	San Fernando	16.61060	120.31823	
-work	Office of Civil Defense - Regional Office Ⅶ		Cebu City	10.29884	123.89415	
+work	Office of Civil Defense - Regional Office		Cebu City	10.29884	123.89415	
 work	Office of Civil Defense Region IV-A		Batangas City	13.77221	121.06199	
 work	Office of Civil Defense Regional Office IX	OCD 9; OCD IX; OCD Region 9; OCD Region IX; Office of the Civil Defense Zamboanga Peninsula; Office of the Civil Region 9	Pagadian	7.83858	123.40213	
 work	Office of Municipal Engineer - LGU Esperanza		Esperanza	8.67810	125.64655	
@@ -37008,18 +37010,18 @@ work	Pamahalaang Pambarangay ng Malimpuec		Lingayen	16.01702	120.18982
 work	Pamahalaang Pambarangay ng Manalipa		Zamboanga City	6.89112	122.27422	
 work	Pamahalaang Pambarangay ng Manalongon		Santa Catalina	9.22261	122.88234	
 work	Pamahalaang Pambarangay ng Manila Group		near Wao	7.64242	124.72203	
-work	Pamahalaang Pambarangay ng Molino Ⅲ		Bacoor	14.39826	120.97840	
+work	Pamahalaang Pambarangay ng Molino		Bacoor	14.39826	120.97840	
 work	Pamahalaang Pambarangay ng Mukas		Kolambugan	8.10012	123.84570	
 work	Pamahalaang Pambarangay ng Pag-ayon		Pulupandan	10.52917	122.81237	
 work	Pamahalaang Pambarangay ng Pantaon		Poona Piagapo	8.05864	124.09057	
 work	Pamahalaang Pambarangay ng Pinpin		Tubod	7.98873	123.84883	
 work	Pamahalaang Pambarangay ng Poblacion		Magallanes	14.18705	120.75749	
+work	Pamahalaang Pambarangay ng Poblacion -A		Imus	14.43204	120.93481	
 work	Pamahalaang Pambarangay ng Poblacion 3		San Sebastian	11.71078	125.01776	
 work	Pamahalaang Pambarangay ng Poblacion South		Oton	10.68925	122.47434	
 work	Pamahalaang Pambarangay ng Poblacion Ward 9-A		Guiuan	11.03380	125.72326	
 work	Pamahalaang Pambarangay ng Poblacion West		Oton	10.69506	122.47304	
 work	Pamahalaang Pambarangay ng Poblacion West		Umingan	15.92743	120.83933	
-work	Pamahalaang Pambarangay ng Poblacion Ⅲ-A		Imus	14.43204	120.93481	
 work	Pamahalaang Pambarangay ng Pualas		Tubod	7.99759	123.84190	
 work	Pamahalaang Pambarangay ng Pulo Maestra Vita		Oton	10.72988	122.50442	
 work	Pamahalaang Pambarangay ng Salomague		near Cabugao	17.78120	120.41476	
@@ -37040,7 +37042,7 @@ work	Pamahalaang Pambarangay ng Tabing Dagat		Bacoor	14.45987	120.94008
 work	Pamahalaang Pambarangay ng Tagoranao		near Binidayan	7.77611	124.16648	
 work	Pamahalaang Pambarangay ng Tanday		near Corella	9.65704	123.92380	
 work	Pamahalaang Pambarangay ng Tapong		Pulupandan	10.53508	122.81019	
-work	Pamahalaang Pambarangay ng Toclong Ⅰ-A		Imus	14.43230	120.93407	
+work	Pamahalaang Pambarangay ng Toclong -A		Imus	14.43230	120.93407	
 work	Pamahalaang Pambarangay ng Tolosa		near Cabadbaran	9.11954	125.52479	
 work	Pamahalaang Pambarangay ng Tomas L. Cabili		Iligan	8.21003	124.22095	
 work	Pamahalaang Pambarangay ng Upper Talacogon		Lugait	8.34596	124.28255	
@@ -37126,8 +37128,8 @@ work	Panipiason Local Government Unit		Madalag	11.43537	122.24953
 work	Panit-an MDRRM Operation Center		Panitan	11.46408	122.76936	
 work	Panit-an Senior Citizens Office		Panitan	11.46411	122.76932	
 work	Panitan Municipal Health Office		Panitan	11.46306	122.76838	
-work	Panpanan Ⅰ Barangay Disaster Risk Reduction and Management Committee	Panpanan Ⅰ BDRRMC	San Remigio	10.92586	122.25043	
-work	Panpanan Ⅰ Local Government Unit		San Remigio	10.92594	122.25039	
+work	Panpanan Barangay Disaster Risk Reduction and Management Committee	Panpanan BDRRMC	San Remigio	10.92586	122.25043	
+work	Panpanan Local Government Unit		San Remigio	10.92594	122.25039	
 work	Pantawid Pamilya Office		Malilipot	13.31884	123.73573	
 work	Pantawid Pamilya Pilipino Program	4Ps	Coron	11.99724	120.20264	
 work	Pantawid Pamilya Surigao del Sur Provincial Operations Office		Tandag	9.06993	126.19197	
@@ -37549,7 +37551,7 @@ work	Philippine Crop Insurance Corporation		Cabanatuan	15.47658	120.95877
 work	Philippine Crop Insurance Corporation		Calamba	14.21294	121.16389	
 work	Philippine Crop Insurance Corporation		Dipolog	8.59038	123.34201	
 work	Philippine Crop Insurance Corporation		Tuguegarao	17.65231	121.75360	
-work	Philippine Crop Insurance Corporation, Regional Office Ⅹ		Cagayan de Oro	8.47575	124.64552	
+work	Philippine Crop Insurance Corporation, Regional Office		Cagayan de Oro	8.47575	124.64552	
 work	Philippine Daily Inquirer		Makati	14.56887	121.01380	
 work	Philippine Daily Inquirer Mindanao Bureau		Davao City	7.09953	125.58093	
 work	Philippine Dental Association		Cagayan de Oro	8.46074	124.62535	
@@ -37855,8 +37857,8 @@ work	Piltel EMX Pagadian		near Pagadian	7.84406	123.44775
 work	Pinagbuhatan Barangay Security Force Headquarters		Pasig	14.55497	121.09128	
 work	Pinagdanlayan Multi-Purpose Cooperative		Dolores	14.02037	121.42272	
 work	Pinagkaisahan Barangay Hall		Makati	14.55828	121.04099	
-work	Pinagsabahan Ⅱ Barangay Disaster Risk Reduction and Management Committee	Pinagsabahan Ⅱ BDRRMC	Naujan	13.26777	121.26291	
-work	Pinagsabahan Ⅱ Local Government Unit		Naujan	13.26776	121.26288	
+work	Pinagsabahan Barangay Disaster Risk Reduction and Management Committee	Pinagsabahan BDRRMC	Naujan	13.26777	121.26291	
+work	Pinagsabahan Local Government Unit		Naujan	13.26776	121.26288	
 work	Pinamacalan Barangay Disaster Risk Reduction and Management Committee	Pinamacalan BDRRMC	Tubungan	10.79467	122.30026	
 work	Pinamacalan Local Government Unit		Tubungan	10.79463	122.30026	
 work	Pinamalayan Municipal Health Office		Pinamalayan	13.03408	121.48567	
@@ -37909,6 +37911,7 @@ work	Play'N Go Philippines		Taguig	14.55613	121.05015
 work	Pling Barangay Disaster Risk Reduction and Management Committee	Pling BDRRMC	Buug	7.73624	123.03628	
 work	Plumas Transport Corp		Makati	14.56408	121.00830	
 work	Pob. Norte Barangay Hall		San Clemente	15.71506	120.35882	
+work	Poblacion -A Barangay Disaster Risk Reduction and Management Committee	Poblacion -A BDRRMC	Imus	14.43202	120.93481	
 work	Poblacion 1 Barangay Disaster Risk Reduction and Management Committee	Poblacion 1 BDRRMC	Hamtic	10.70055	121.97616	
 work	Poblacion 1 Local Government Unit		Hamtic	10.70049	121.97617	
 work	Poblacion 2 Barangay Hall		Tanauan	14.08485	121.15307	
@@ -37924,9 +37927,11 @@ work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblaci
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	Jose Dalman	8.44158	123.02261	
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	Kananga	11.18403	124.55930	
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	Magallanes	14.18708	120.75747	
+work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	San Jose	12.35595	121.06661	
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	Sebaste	11.59168	122.09425	
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	Sindangan	8.23395	122.99897	
 work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	near Guipos	7.73364	123.32261	
+work	Poblacion Barangay Disaster Risk Reduction and Management Committee	Poblacion BDRRMC	near Victoria	13.18610	121.27763	
 work	Poblacion Barangay Hall		Leon B. Postigo	8.15878	122.93201	
 work	Poblacion Barangay Hall		Limay	14.56264	120.59674	
 work	Poblacion Barangay Hall		Makati	14.56742	121.03252	
@@ -37936,6 +37941,7 @@ work	Poblacion Local Government Unit		Bayugan	8.71073	125.74811
 work	Poblacion Local Government Unit		Caluya	11.93103	121.54815	
 work	Poblacion Local Government Unit		Sebaste	11.59164	122.09433	
 work	Poblacion Local Government Unit		Sindangan	8.23394	122.99890	
+work	Poblacion Local Government Unit		near Oroquieta	8.48686	123.80728	
 work	Poblacion North Barangay Hall		Lagawe	16.80299	121.11875	
 work	Poblacion South Barangay Disaster Risk Reduction and Management Committee	Poblacion South BDRRMC	Oton	10.68923	122.47434	
 work	Poblacion Sur Barangay Disaster Risk Reduction and Management Committee	Poblacion Sur BDRRMC	Sigma	11.42034	122.66596	
@@ -37945,10 +37951,6 @@ work	Poblacion Vieja Local Government Unit		Batuan	9.79787	124.13486
 work	Poblacion Ward 9-A Barangay Disaster Risk Reduction and Management Committee	Poblacion Ward 9-A BDRRMC	Guiuan	11.03378	125.72325	
 work	Poblacion West Barangay Disaster Risk Reduction and Management Committee	Poblacion West BDRRMC	Oton	10.69504	122.47304	
 work	Poblacion West Barangay Disaster Risk Reduction and Management Committee	Poblacion West BDRRMC	Umingan	15.92741	120.83932	
-work	Poblacion Ⅰ Local Government Unit		near Oroquieta	8.48686	123.80728	
-work	Poblacion Ⅲ Barangay Disaster Risk Reduction and Management Committee	Poblacion Ⅲ BDRRMC	San Jose	12.35595	121.06661	
-work	Poblacion Ⅲ-A Barangay Disaster Risk Reduction and Management Committee	Poblacion Ⅲ-A BDRRMC	Imus	14.43202	120.93481	
-work	Poblacion Ⅳ Barangay Disaster Risk Reduction and Management Committee	Poblacion Ⅳ BDRRMC	near Victoria	13.18610	121.27763	
 work	Pocari Sweat warehouse		Pasig	14.57191	121.05707	
 work	Pointwest Innovations Corporation		Quezon City	14.65798	121.05710	
 work	Pola Water District		near Pola	13.14332	121.44059	
@@ -38396,9 +38398,9 @@ work	Quezon I Electric Cooperative	QUEZELCO I	Agdangan	13.87491	121.91369
 work	Quezon I Electric Cooperative	QUEZELCO I	Pitogo	13.81992	122.09830	
 work	Quezon Local Government Unit		Batuan	9.76887	124.16349	
 work	Quezon Memorial Circle Administration Office		Quezon City	14.65305	121.04758	
-work	Quezon Regional Trial Court Branch № 167		Lucena	13.92902	121.61484	
-work	Quezon Regional Trial Court Branch № 168		Lucena	13.92906	121.61485	
-work	Quezon Regional Trial Court, Branch № 60		Lucena	13.94664	121.58951	
+work	Quezon Regional Trial Court Branch 167		Lucena	13.92902	121.61484	
+work	Quezon Regional Trial Court Branch 168		Lucena	13.92906	121.61485	
+work	Quezon Regional Trial Court, Branch 60		Lucena	13.94664	121.58951	
 work	Quezon Water District Office		Quezon	7.71583	125.11032	
 work	Queztro tech.		Pasay	14.53643	121.00641	
 work	Quiambao		Quezon City	14.67311	121.04371	
@@ -38581,7 +38583,7 @@ work	Reed Elsevier Shared Services Iloilo		Iloilo City	10.71551	122.54566
 work	Regan Industrial Sales Inc		Quezon City	14.65120	121.00290	
 work	Regasco Davao		Santa Cruz	6.95223	125.47044	
 work	Regent Food Products		Opol	8.51023	124.59708	
-work	Reginal Trial Court Branch № 44	RTC Branch 44	Mamburao	13.22041	120.60648	
+work	Reginal Trial Court Branch 44	RTC Branch 44	Mamburao	13.22041	120.60648	
 work	Region 12 Public Safety Batallion		Cotabato City	7.20194	124.24404	
 work	Region XII Disaster Risk Reduction Management Office		Cotabato City	7.19566	124.24574	
 work	Regional Agrarian Reform Adjudicator		Davao City	7.07248	125.52270	
@@ -38596,7 +38598,7 @@ work	Regional Crop Protection Center	RCPC WESVIARC	Iloilo City	10.77113	122.5811
 work	Regional Economic Zone Agency		Cotabato City	7.19618	124.24539	
 work	Regional Evacuation Center		Amlan	9.45445	123.21163	
 work	Regional Evacuation Center		Bayugan	8.68759	125.71475	
-work	Regional Family Trial Court Branch № 14-FC	RTC Family Court Branch № 14	San Juan	14.60450	121.03202	
+work	Regional Family Trial Court Branch 14-FC	RTC Family Court Branch 14	San Juan	14.60450	121.03202	
 work	Regional Fisheries Training Center		Panabo	7.28553	125.69033	
 work	Regional Fisheries Training and Fisherfolk Coordination Division		Tabaco	13.36347	123.73138	
 work	Regional Haven for Women and Girls		Baguio	16.40847	120.60093	
@@ -38609,68 +38611,68 @@ work	Regional Soils Laboratory		Zamboanga City	6.90353	122.07637
 work	Regional Special Training Unit		Zamboanga City	6.94870	122.12708	
 work	Regional State Prosecutor		Davao City	7.05508	125.60189	
 work	Regional Trial Court - Branch 55		Trento	8.04439	126.06402	
+work	Regional Trial Court Branch 10		Marawi	8.00193	124.28456	
+work	Regional Trial Court Branch 13, Basco		Basco	20.44916	121.96901	
+work	Regional Trial Court Branch 28	RTC Branch 28	Iloilo City	10.70469	122.56839	
+work	Regional Trial Court Branch 36	RTC Branch 36	Iloilo City	10.70464	122.56839	
+work	Regional Trial Court Branch 37	RTC Branch 37	Iloilo City	10.70461	122.56839	
 work	Regional Trial Court Branch 43		Roxas	12.59070	121.51633	
-work	Regional Trial Court Branch № 10		Marawi	8.00193	124.28456	
-work	Regional Trial Court Branch № 13, Basco		Basco	20.44916	121.96901	
-work	Regional Trial Court Branch № 28	RTC Branch № 28	Iloilo City	10.70469	122.56839	
-work	Regional Trial Court Branch № 36	RTC Branch № 36	Iloilo City	10.70464	122.56839	
-work	Regional Trial Court Branch № 37	RTC Branch № 37	Iloilo City	10.70461	122.56839	
-work	Regional Trial Court Branch № 8	RTC Branch № 8	Davao City	7.05543	125.60187	
-work	Regional Trial Court Mariveles, Bataan	Office of the Clerk of Court for Branch № 93, 95	Balanga	14.67495	120.52975	
-work	Regional Trial Court, Branch №	RTC Branch № 65	Tarlac City	15.48055	120.58684	
-work	Regional Trial Court, Branch № 1	RTC Branch № 1	Naval	11.57513	124.40853	
-work	Regional Trial Court, Branch № 10		Mamburao	13.22043	120.60649	
-work	Regional Trial Court, Branch № 10	RTC Branch № 10	near Isulan	6.62499	124.59724	
-work	Regional Trial Court, Branch № 10-FC	RTC Branch № 10-FC	San Fernando	16.59645	120.32106	
-work	Regional Trial Court, Branch № 112	RTC Branch № 112	Imus	14.42950	120.94652	
-work	Regional Trial Court, Branch № 12		Sanchez Mira	18.56056	121.23506	
-work	Regional Trial Court, Branch № 12-FC	RTC Branch № 12-FC	near Bontoc	17.09012	120.97608	
-work	Regional Trial Court, Branch № 13	RTC Branch № 13	Culasi	11.42612	122.05508	
-work	Regional Trial Court, Branch № 14	RTC Branch № 14	Baybay	10.67691	124.79861	
-work	Regional Trial Court, Branch № 16	RTC Branch № 16	Naval	11.57514	124.40852	
-work	Regional Trial Court, Branch № 16	RTC Branch № 16	Valenzuela	14.69413	120.96915	
-work	Regional Trial Court, Branch № 17, Palompon	RTC Branch № 17, Palompon	Palompon	11.04875	124.38202	
-work	Regional Trial Court, Branch № 19	RTC Branch № 19	near Isulan	6.62498	124.59724	
-work	Regional Trial Court, Branch № 2	RTC Branch № 2	Tagbilaran	9.65885	123.85921	
-work	Regional Trial Court, Branch № 20, Tacurong	RTC Branch № 20, Tacurong	Tacurong	6.69329	124.67537	
-work	Regional Trial Court, Branch № 24	RTC, Branch № 24	Ipil	7.78449	122.58834	
-work	Regional Trial Court, Branch № 26	RTC Branch № 26	San Fernando	16.59642	120.32106	
-work	Regional Trial Court, Branch № 26	RTC Branch № 26	Wao	7.63789	124.72281	
-work	Regional Trial Court, Branch № 27	RTC Branch № 27	San Fernando	16.59640	120.32106	
-work	Regional Trial Court, Branch № 28	RTC Branch № 28	San Fernando	16.59638	120.32107	
-work	Regional Trial Court, Branch № 29	RTC Branch № 29	San Fernando	16.59636	120.32107	
-work	Regional Trial Court, Branch № 29	RTC Branch № 29	near Isulan	6.62497	124.59724	
-work	Regional Trial Court, Branch № 3		Guiuan	11.03373	125.72284	
-work	Regional Trial Court, Branch № 3	RTC Branch № 3	Tagbilaran	9.65882	123.85920	
-work	Regional Trial Court, Branch № 30	RTC Branch № 30	San Fernando	16.59633	120.32107	
-work	Regional Trial Court, Branch № 30	RTC Branch № 30	Tacurong	6.69333	124.67547	
-work	Regional Trial Court, Branch № 31	RTC Branch № 31	Cabarroguis	16.51060	121.52831	
-work	Regional Trial Court, Branch № 32	RTC Branch № 32	Cabarroguis	16.51057	121.52830	
-work	Regional Trial Court, Branch № 33	RTC Branch № 33	Bauang	16.52660	120.33114	
-work	Regional Trial Court, Branch № 34	RTC Branch № 34	Gapan	15.29257	120.94766	
-work	Regional Trial Court, Branch № 35	RTC Branch № 35	Bontoc	17.09016	120.97609	
-work	Regional Trial Court, Branch № 35	RTC Branch № 35	Gapan	15.29254	120.94767	
-work	Regional Trial Court, Branch № 36	RTC Branch № 36	Gapan	15.29251	120.94768	
-work	Regional Trial Court, Branch № 36	RTC Branch № 36	Ipil	7.78448	122.58834	
-work	Regional Trial Court, Branch № 36	RTC Branch № 36	near Bontoc	17.09014	120.97609	
-work	Regional Trial Court, Branch № 38	RTC Branch № 38	Boac	13.44220	121.82798	
-work	Regional Trial Court, Branch № 4	RTC Branch № 4	Tagbilaran	9.65879	123.85920	
-work	Regional Trial Court, Branch № 47	RTC/MTC/MTCC Branch № 47	Tagbilaran	9.65876	123.85919	
-work	Regional Trial Court, Branch № 48	RTC/MTC/MTCC Branch № 48	Tagbilaran	9.65874	123.85918	
-work	Regional Trial Court, Branch № 49	RTC/MTC/MTCC Branch № 49	Tagbilaran	9.65871	123.85918	
-work	Regional Trial Court, Branch № 6	RTC Branch № 6	Baybay	10.67689	124.79863	
-work	Regional Trial Court, Branch № 63	RTC Branch № 63	Tarlac City	15.48061	120.58685	
-work	Regional Trial Court, Branch № 64	RTC Branch № 64	Tarlac City	15.48058	120.58684	
-work	Regional Trial Court, Branch № 66	RTC Branch № 66	San Fernando	16.59631	120.32107	
-work	Regional Trial Court, Branch № 67	RTC Branch № 67	Bauang	16.52657	120.33114	
-work	Regional Trial Court, Branch № 75	RTC Branch № 75	Valenzuela	14.69416	120.96915	
-work	Regional Trial Court, Branch № 87	RTC Branch № 87	Gapan	15.29248	120.94769	
-work	Regional Trial Court, Branch № 9	RTC Branch № 9	Boac	13.44217	121.82800	
-work	Regional Trial Court, Branch № 9	RTC Branch № 9	Davao City	7.05541	125.60188	
-work	Regional Trial Court, Branch № 9	RTC Branch № 9	Tacurong	6.69331	124.67542	
-work	Regional Trial Court, Branch № 9, Family Court	RTC Branch № 9, Family Court	Cabarroguis	16.51062	121.52831	
-work	Regional Trial Court, Branch № 94	RTC Branch № 94	Boac	13.44215	121.82803	
-work	Regional Trial Court, FC Branch № 6	RTC FC Branch № 6	Dumangas	10.86355	122.71378	
+work	Regional Trial Court Branch 8	RTC Branch 8	Davao City	7.05543	125.60187	
+work	Regional Trial Court Mariveles, Bataan	Office of the Clerk of Court for Branch 93, 95	Balanga	14.67495	120.52975	
+work	Regional Trial Court, Branch	RTC Branch 65	Tarlac City	15.48055	120.58684	
+work	Regional Trial Court, Branch 1	RTC Branch 1	Naval	11.57513	124.40853	
+work	Regional Trial Court, Branch 10		Mamburao	13.22043	120.60649	
+work	Regional Trial Court, Branch 10	RTC Branch 10	near Isulan	6.62499	124.59724	
+work	Regional Trial Court, Branch 10-FC	RTC Branch 10-FC	San Fernando	16.59645	120.32106	
+work	Regional Trial Court, Branch 112	RTC Branch 112	Imus	14.42950	120.94652	
+work	Regional Trial Court, Branch 12		Sanchez Mira	18.56056	121.23506	
+work	Regional Trial Court, Branch 12-FC	RTC Branch 12-FC	near Bontoc	17.09012	120.97608	
+work	Regional Trial Court, Branch 13	RTC Branch 13	Culasi	11.42612	122.05508	
+work	Regional Trial Court, Branch 14	RTC Branch 14	Baybay	10.67691	124.79861	
+work	Regional Trial Court, Branch 16	RTC Branch 16	Naval	11.57514	124.40852	
+work	Regional Trial Court, Branch 16	RTC Branch 16	Valenzuela	14.69413	120.96915	
+work	Regional Trial Court, Branch 17, Palompon	RTC Branch 17, Palompon	Palompon	11.04875	124.38202	
+work	Regional Trial Court, Branch 19	RTC Branch 19	near Isulan	6.62498	124.59724	
+work	Regional Trial Court, Branch 2	RTC Branch 2	Tagbilaran	9.65885	123.85921	
+work	Regional Trial Court, Branch 20, Tacurong	RTC Branch 20, Tacurong	Tacurong	6.69329	124.67537	
+work	Regional Trial Court, Branch 24	RTC, Branch 24	Ipil	7.78449	122.58834	
+work	Regional Trial Court, Branch 26	RTC Branch 26	San Fernando	16.59642	120.32106	
+work	Regional Trial Court, Branch 26	RTC Branch 26	Wao	7.63789	124.72281	
+work	Regional Trial Court, Branch 27	RTC Branch 27	San Fernando	16.59640	120.32106	
+work	Regional Trial Court, Branch 28	RTC Branch 28	San Fernando	16.59638	120.32107	
+work	Regional Trial Court, Branch 29	RTC Branch 29	San Fernando	16.59636	120.32107	
+work	Regional Trial Court, Branch 29	RTC Branch 29	near Isulan	6.62497	124.59724	
+work	Regional Trial Court, Branch 3		Guiuan	11.03373	125.72284	
+work	Regional Trial Court, Branch 3	RTC Branch 3	Tagbilaran	9.65882	123.85920	
+work	Regional Trial Court, Branch 30	RTC Branch 30	San Fernando	16.59633	120.32107	
+work	Regional Trial Court, Branch 30	RTC Branch 30	Tacurong	6.69333	124.67547	
+work	Regional Trial Court, Branch 31	RTC Branch 31	Cabarroguis	16.51060	121.52831	
+work	Regional Trial Court, Branch 32	RTC Branch 32	Cabarroguis	16.51057	121.52830	
+work	Regional Trial Court, Branch 33	RTC Branch 33	Bauang	16.52660	120.33114	
+work	Regional Trial Court, Branch 34	RTC Branch 34	Gapan	15.29257	120.94766	
+work	Regional Trial Court, Branch 35	RTC Branch 35	Bontoc	17.09016	120.97609	
+work	Regional Trial Court, Branch 35	RTC Branch 35	Gapan	15.29254	120.94767	
+work	Regional Trial Court, Branch 36	RTC Branch 36	Gapan	15.29251	120.94768	
+work	Regional Trial Court, Branch 36	RTC Branch 36	Ipil	7.78448	122.58834	
+work	Regional Trial Court, Branch 36	RTC Branch 36	near Bontoc	17.09014	120.97609	
+work	Regional Trial Court, Branch 38	RTC Branch 38	Boac	13.44220	121.82798	
+work	Regional Trial Court, Branch 4	RTC Branch 4	Tagbilaran	9.65879	123.85920	
+work	Regional Trial Court, Branch 47	RTC/MTC/MTCC Branch 47	Tagbilaran	9.65876	123.85919	
+work	Regional Trial Court, Branch 48	RTC/MTC/MTCC Branch 48	Tagbilaran	9.65874	123.85918	
+work	Regional Trial Court, Branch 49	RTC/MTC/MTCC Branch 49	Tagbilaran	9.65871	123.85918	
+work	Regional Trial Court, Branch 6	RTC Branch 6	Baybay	10.67689	124.79863	
+work	Regional Trial Court, Branch 63	RTC Branch 63	Tarlac City	15.48061	120.58685	
+work	Regional Trial Court, Branch 64	RTC Branch 64	Tarlac City	15.48058	120.58684	
+work	Regional Trial Court, Branch 66	RTC Branch 66	San Fernando	16.59631	120.32107	
+work	Regional Trial Court, Branch 67	RTC Branch 67	Bauang	16.52657	120.33114	
+work	Regional Trial Court, Branch 75	RTC Branch 75	Valenzuela	14.69416	120.96915	
+work	Regional Trial Court, Branch 87	RTC Branch 87	Gapan	15.29248	120.94769	
+work	Regional Trial Court, Branch 9	RTC Branch 9	Boac	13.44217	121.82800	
+work	Regional Trial Court, Branch 9	RTC Branch 9	Davao City	7.05541	125.60188	
+work	Regional Trial Court, Branch 9	RTC Branch 9	Tacurong	6.69331	124.67542	
+work	Regional Trial Court, Branch 9, Family Court	RTC Branch 9, Family Court	Cabarroguis	16.51062	121.52831	
+work	Regional Trial Court, Branch 94	RTC Branch 94	Boac	13.44215	121.82803	
+work	Regional Trial Court, FC Branch 6	RTC FC Branch 6	Dumangas	10.86355	122.71378	
 work	Regional Tripartite Wages and Productivity Board		Legazpi	13.14270	123.73466	
 work	Regional Tripartite Wages and Productivity Board Soccsksargen		Koronadal	6.48918	124.84789	
 work	Register Of Deeds Cebu		Cebu City	10.31337	123.88787	
@@ -38747,15 +38749,15 @@ work	Resistry of Deeds		Tagbilaran	9.63776	123.86107
 work	Results Manila		Cainta	14.61947	121.10371	
 work	Retired Activities Office	RAO	Angeles	15.17106	120.58903	
 work	Reuyan-Dabon Law Office		Mandaue	10.34154	123.93388	
+work	Revenue District 100		Ozamiz	8.15142	123.85058	
 work	Revenue District Office 25A-West Bulacan		Guiguinto	14.84884	120.89532	
 work	Revenue District Office 25B-East Bulacan		Guiguinto	14.84896	120.89522	
+work	Revenue District Office 73		San Jose de Buenavista	10.74625	121.94294	
+work	Revenue District Office 85	BIR Building	Catarman	12.50728	124.62736	
 work	Revenue District Office No. 21A North Pampanga		San Fernando	15.08137	120.63678	
 work	Revenue District Office No. 21B South Pampanga		San Fernando	15.08127	120.63692	
 work	Revenue District Office No. 27		Caloocan	14.65757	120.99123	
 work	Revenue District Office No. 51	BIR RDO 51	Pasay	14.55311	120.99309	
-work	Revenue District Office № 73		San Jose de Buenavista	10.74625	121.94294	
-work	Revenue District Office № 85	BIR Building	Catarman	12.50728	124.62736	
-work	Revenue District № 100		Ozamiz	8.15142	123.85058	
 work	Review Center For Allied Professions (RCAP)		Manila	14.60321	120.98841	
 work	Review Innovations		Manila	14.60323	120.98821	
 work	Review School of Accountants (ReSA)		Manila	14.60324	120.98858	
@@ -39336,7 +39338,7 @@ work	San Juan Farmers Cooperative		San Luis	15.05919	120.80463
 work	San Juan Lions Club		San Juan	14.60359	121.02673	
 work	San Juan Local Government Unit		Baras	14.52406	121.26765	
 work	San Juan Nepomuceno Parochial Office		San Juan	13.82829	121.39457	
-work	San Juan Station, Regional Trial Court Branch № 68	RTC Branch 68, San Juan Station	San Juan	14.60455	121.03215	
+work	San Juan Station, Regional Trial Court Branch 68	RTC Branch 68, San Juan Station	San Juan	14.60455	121.03215	
 work	San Juan dela Cruz Parish Savings and Credit Cooperative		Valenzuela	14.69624	121.00805	
 work	San Luis Barangay Hall		near Solano	16.53179	121.18569	
 work	San Luis Development Cooperative Luisiana Branch		Luisiana	14.18491	121.51143	
@@ -39450,6 +39452,8 @@ work	Sanggunian Bayan Building		North Upi	7.01090	124.16077
 work	Sanggunian Bayan ng Glan	Municipal Council	Glan	5.82167	125.20487	
 work	Sanggunian Kabataan Poblacion 4		Sariaya	13.96282	121.52730	
 work	Sangguniang Barangay 24		Cagayan de Oro	8.48442	124.65238	
+work	Sangguniang Barangay ng 168		Caloocan	14.76604	121.07345	
+work	Sangguniang Barangay ng 842		Manila	14.58590	121.00131	
 work	Sangguniang Barangay ng Acli		Mexico	15.12320	120.64490	
 work	Sangguniang Barangay ng Acuña		Tapaz	11.20399	122.46660	
 work	Sangguniang Barangay ng Adlaon		Cebu City	10.43660	123.86783	
@@ -39472,7 +39476,7 @@ work	Sangguniang Barangay ng Banaba East		Batangas City	13.81307	121.06695
 work	Sangguniang Barangay ng Banago		Bacolod	10.69232	122.95231	
 work	Sangguniang Barangay ng Banbanon		near San Francisco	9.76240	125.40616	
 work	Sangguniang Barangay ng Bancal Pugad		Lubao	14.83156	120.60112	
-work	Sangguniang Barangay ng Batangas Ⅱ		Mariveles	14.50048	120.60015	
+work	Sangguniang Barangay ng Batangas		Mariveles	14.50048	120.60015	
 work	Sangguniang Barangay ng Batangbatang		Victoria	15.53543	120.68914	
 work	Sangguniang Barangay ng Bayag Sur		near Tubungan	10.76823	122.35356	
 work	Sangguniang Barangay ng Bayanihan		Gapan	15.29656	120.94862	
@@ -39505,7 +39509,7 @@ work	Sangguniang Barangay ng Concepcion-Montes		Iloilo City	10.69395	122.57948
 work	Sangguniang Barangay ng Concordia		Bolinao	16.38932	119.89057	
 work	Sangguniang Barangay ng Corucuan		Igbaras	10.75441	122.22950	
 work	Sangguniang Barangay ng Culasi		Roxas City	11.60476	122.70971	
-work	Sangguniang Barangay ng Cutcut Ⅰ		Capas	15.32049	120.58855	
+work	Sangguniang Barangay ng Cutcut		Capas	15.32049	120.58855	
 work	Sangguniang Barangay ng Cuyapa		Gabaldon	15.44213	121.34687	
 work	Sangguniang Barangay ng Daang Sarile		Cabanatuan	15.50819	120.97032	
 work	Sangguniang Barangay ng Dabong		near Lambunao	11.00835	122.46208	
@@ -39586,12 +39590,12 @@ work	Sangguniang Barangay ng Payasan		near Lianga	8.62113	126.07867
 work	Sangguniang Barangay ng Pinamasagan		San Fernando	13.47272	123.12376	
 work	Sangguniang Barangay ng Poblacion		Aguilar	15.88829	120.23819	
 work	Sangguniang Barangay ng Poblacion		Amlan	9.46419	123.22445	
+work	Sangguniang Barangay ng Poblacion		Siaton	9.06195	123.03485	
 work	Sangguniang Barangay ng Poblacion		near Cortes	9.27556	126.19188	
 work	Sangguniang Barangay ng Poblacion 4		Siaton	9.07730	123.03412	
 work	Sangguniang Barangay ng Poblacion Norte		Mayantoc	15.62222	120.37661	
 work	Sangguniang Barangay ng Poblacion Norte		Muñoz	15.72106	120.90357	
 work	Sangguniang Barangay ng Poblacion West		near Agno	16.11859	119.79585	
-work	Sangguniang Barangay ng Poblacion Ⅰ		Siaton	9.06195	123.03485	
 work	Sangguniang Barangay ng Pogon-Aniat		Mangatarem	15.78269	120.31464	
 work	Sangguniang Barangay ng Poro		San Fernando	16.60666	120.30481	
 work	Sangguniang Barangay ng Pulong Gubat		Candaba	15.04671	120.91044	
@@ -39620,16 +39624,16 @@ work	Sangguniang Barangay ng San Jose Gumi		Lubao	14.89348	120.58777
 work	Sangguniang Barangay ng San Jose Norte		Anao	15.72466	120.62062	
 work	Sangguniang Barangay ng San Jose Timog		Anao	15.72445	120.62068	
 work	Sangguniang Barangay ng San Juan		Gerona	15.64389	120.61495	
-work	Sangguniang Barangay ng San Martin Ⅱ		San Jose del Monte	14.86250	121.05564	
+work	Sangguniang Barangay ng San Martin		San Jose del Monte	14.86250	121.05564	
 work	Sangguniang Barangay ng San Matias		Santa Rita	15.00476	120.60380	
 work	Sangguniang Barangay ng San Matias		Santo Tomas	15.00839	120.71128	
 work	Sangguniang Barangay ng San Miguel		Magalang	15.22698	120.66184	
 work	Sangguniang Barangay ng San Pablo		Magalang	15.21814	120.67759	
 work	Sangguniang Barangay ng San Pablo		near Castillejos	14.93494	120.20615	
 work	Sangguniang Barangay ng San Pascual		near Talavera	15.61273	120.91586	
+work	Sangguniang Barangay ng San Pedro		Magalang	15.21384	120.65723	
 work	Sangguniang Barangay ng San Pedro		Sasmuan	14.93729	120.62387	
 work	Sangguniang Barangay ng San Pedro		near Vintar	18.22833	120.64655	
-work	Sangguniang Barangay ng San Pedro Ⅰ		Magalang	15.21384	120.65723	
 work	Sangguniang Barangay ng San Rafael		near Burdeos	14.82021	121.99361	
 work	Sangguniang Barangay ng San Roque		Lingig	7.91639	126.36602	
 work	Sangguniang Barangay ng San Roque		Zamboanga City	6.93050	122.04635	
@@ -39670,14 +39674,12 @@ work	Sangguniang Barangay ng Wenceslao		Caba	16.45523	120.33265
 work	Sangguniang Barangay ng West Poblacion		Bacong	9.24677	123.29445	
 work	Sangguniang Barangay ng Western Bicutan		Taguig	14.50958	121.03817	
 work	Sangguniang Barangay ng Yamot		near Candelaria	15.60640	119.93623	
-work	Sangguniang Barangay ng Zone Ⅲ		near Sogod	10.38380	124.98347	
-work	Sangguniang Barangay ng Zone Ⅴ		near Iba	15.32622	119.98026	
-work	Sangguniang Barangay ng № 168		Caloocan	14.76604	121.07345	
-work	Sangguniang Barangay ng № 842		Manila	14.58590	121.00131	
+work	Sangguniang Barangay ng Zone		near Iba	15.32622	119.98026	
+work	Sangguniang Barangay ng Zone		near Sogod	10.38380	124.98347	
+work	Sangguniang Barangay sang 22		Bacolod	10.66679	122.95440	
+work	Sangguniang Barangay sang 36		Bacolod	10.66430	122.93985	
 work	Sangguniang Barangay sang Compania Central		Iloilo City	10.68909	122.53630	
 work	Sangguniang Barangay sang North Fundidor		Iloilo City	10.69141	122.53403	
-work	Sangguniang Barangay sang № 22		Bacolod	10.66679	122.95440	
-work	Sangguniang Barangay sang № 36		Bacolod	10.66430	122.93985	
 work	Sangguniang Bayan		Bolinao	16.38787	119.89291	
 work	Sangguniang Bayan		Macabebe	14.90854	120.71500	
 work	Sangguniang Bayan		Santa Cruz	6.84178	125.41597	
@@ -39729,6 +39731,7 @@ work	Sangguniang Kabataan Brgy. Mandug		Davao City	7.16360	125.57599
 work	Sangguniang Kabataan Hall		San Vicente	10.41013	119.18037	
 work	Sangguniang Kabataan Hall Paradise Embac		Davao City	7.34861	125.52899	
 work	Sangguniang Kabataan Office		Busuanga	12.18545	119.90759	
+work	Sangguniang Kabataan ng	SK ng	Silay	10.80248	122.97611	
 work	Sangguniang Kabataan ng 109-A	SK ng 109-A	Tacloban	11.20481	124.99954	
 work	Sangguniang Kabataan ng 50th District	SK ng 50th District	Ozamiz	8.14783	123.84180	
 work	Sangguniang Kabataan ng A. Rivera	SK ng A. Rivera	Hermosa	14.83087	120.51165	
@@ -39792,7 +39795,7 @@ work	Sangguniang Kabataan ng Bacungan	SK ng Bacungan	Puerto Princesa	9.90972	118
 work	Sangguniang Kabataan ng Badiang	SK ng Badiang	Sikatuna	9.70056	123.99551	
 work	Sangguniang Kabataan ng Badja	SK ng Badja	Tipo-Tipo	6.55833	122.15386	
 work	Sangguniang Kabataan ng Bagasawe	SK ng Bagasawe	near Tuburan	10.76327	123.83879	
-work	Sangguniang Kabataan ng Bagbag Ⅱ	SK ng Bagbag Ⅱ	Rosario	14.42222	120.86552	
+work	Sangguniang Kabataan ng Bagbag	SK ng Bagbag	Rosario	14.42222	120.86552	
 work	Sangguniang Kabataan ng Bagoaingud	SK ng Bagoaingud	Ditsaan-Ramain	7.97792	124.35546	
 work	Sangguniang Kabataan ng Bagong Barrio	SK ng Bagong Barrio	San Ildefonso	15.01313	120.98871	
 work	Sangguniang Kabataan ng Bagong Nayon	SK ng Bagong Nayon	Antipolo	14.62596	121.16843	
@@ -39821,7 +39824,7 @@ work	Sangguniang Kabataan ng Balong-balong	SK ng Balong-balong	Pintuyan	9.92150	
 work	Sangguniang Kabataan ng Balud	SK ng Balud	Tobias Fornier	10.53217	121.94920	
 work	Sangguniang Kabataan ng Balud	SK ng Balud	near Dalaguete	9.75167	123.52388	
 work	Sangguniang Kabataan ng Baluno	SK ng Baluno	Zamboanga City	6.98185	121.99976	
-work	Sangguniang Kabataan ng Balut Ⅱ	SK ng Balut Ⅱ	Pilar	14.68846	120.55987	
+work	Sangguniang Kabataan ng Balut	SK ng Balut	Pilar	14.68846	120.55987	
 work	Sangguniang Kabataan ng Baluyan	SK ng Baluyan	Cabatuan	10.90733	122.49162	
 work	Sangguniang Kabataan ng Banaba	SK ng Banaba	San Mateo	14.67612	121.10971	
 work	Sangguniang Kabataan ng Banaba West	SK ng Banaba West	Batangas City	13.80207	121.05370	
@@ -39834,7 +39837,16 @@ work	Sangguniang Kabataan ng Bantaoay	SK ng Bantaoay	near San Vicente	17.59872	1
 work	Sangguniang Kabataan ng Bantilan	SK ng Bantilan	Infanta	14.75233	121.64954	
 work	Sangguniang Kabataan ng Banugao	SK ng Banugao	Infanta	14.74650	121.62016	
 work	Sangguniang Kabataan ng Baragay 3	SK ng Baragay 3	Mulanay	13.52352	122.40774	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	Hinigaran	10.27047	122.84960	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	Hinoba-an	9.60056	122.47191	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	Ilog	10.02818	122.76657	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	Victorias	10.85360	123.09065	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	Victorias	10.90348	123.06611	
+work	Sangguniang Kabataan ng Barangay	SK ng Barangay	near Balangiga	11.11217	125.38654	
+work	Sangguniang Kabataan ng Barangay -A	SK ng Barangay -A	Manapla	10.95871	123.12184	
 work	Sangguniang Kabataan ng Barangay 18	SK ng Barangay 18	Caloocan	14.64808	120.97151	
+work	Sangguniang Kabataan ng Barangay 20	SK ng Barangay 20	Bacolod	10.66842	122.95657	
+work	Sangguniang Kabataan ng Barangay 22	SK ng Barangay 22	Bacolod	10.66679	122.95438	
 work	Sangguniang Kabataan ng Barangay 3	SK ng Barangay 3	Catanauan	13.59481	122.32067	
 work	Sangguniang Kabataan ng Barangay 4	SK ng Barangay 4	Mulanay	13.51991	122.40411	
 work	Sangguniang Kabataan ng Barangay 4	SK ng Barangay 4	San Carlos	10.48094	123.41456	
@@ -39850,15 +39862,6 @@ work	Sangguniang Kabataan ng Barangay Arkong Bato	SK ng Arkong Btao	Valenzuela	1
 work	Sangguniang Kabataan ng Barangay Malanday	SK ng Malanday	Valenzuela	14.72158	120.95288	
 work	Sangguniang Kabataan ng Barangay Sais	SK ng Barangay Sais	Lucena	13.93540	121.61509	
 work	Sangguniang Kabataan ng Barangay Santo Rosario–Duran	SK ng Santo Rosario – Duran	Iloilo City	10.68955	122.57761	
-work	Sangguniang Kabataan ng Barangay № 20	SK ng Barangay № 20	Bacolod	10.66842	122.95657	
-work	Sangguniang Kabataan ng Barangay № 22	SK ng Barangay № 22	Bacolod	10.66679	122.95438	
-work	Sangguniang Kabataan ng Barangay Ⅰ	SK ng Barangay Ⅰ	Victorias	10.90348	123.06611	
-work	Sangguniang Kabataan ng Barangay Ⅰ	SK ng Barangay Ⅰ	near Balangiga	11.11217	125.38654	
-work	Sangguniang Kabataan ng Barangay Ⅱ	SK ng Barangay Ⅱ	Hinoba-an	9.60056	122.47191	
-work	Sangguniang Kabataan ng Barangay Ⅱ	SK ng Barangay Ⅱ	Ilog	10.02818	122.76657	
-work	Sangguniang Kabataan ng Barangay Ⅱ-A	SK ng Barangay Ⅱ-A	Manapla	10.95871	123.12184	
-work	Sangguniang Kabataan ng Barangay Ⅲ	SK ng Barangay Ⅲ	Hinigaran	10.27047	122.84960	
-work	Sangguniang Kabataan ng Barangay ⅤⅢ	SK ng Barangay ⅤⅢ	Victorias	10.85360	123.09065	
 work	Sangguniang Kabataan ng Barangbang	SK ng Barangbang	Leon	10.81677	122.33087	
 work	Sangguniang Kabataan ng Barasan	SK ng Barasan	Leon	10.78791	122.37292	
 work	Sangguniang Kabataan ng Barrio Luz	SK ng Barrio Luz	Limay	14.55096	120.59685	
@@ -39870,7 +39873,7 @@ work	Sangguniang Kabataan ng Basak San Nicolas	SK ng Basak San Nicolas	Cebu City
 work	Sangguniang Kabataan ng Basdacu	SK ng Basdacu	Loon	9.78254	123.78625	
 work	Sangguniang Kabataan ng Basiao	SK ng Basiao	Ivisan	11.55043	122.63715	
 work	Sangguniang Kabataan ng Batangan	SK ng Batangan	Bindoy	9.73155	123.13079	
-work	Sangguniang Kabataan ng Bato Ⅱ	SK ng Bato Ⅱ	Maasin	10.19121	124.87909	
+work	Sangguniang Kabataan ng Bato	SK ng Bato	Maasin	10.19121	124.87909	
 work	Sangguniang Kabataan ng Batobato	SK ng Batobato	Libacao	11.42342	122.27893	
 work	Sangguniang Kabataan ng Batobato	SK ng Batobato	San Isidro	6.83789	126.09448	
 work	Sangguniang Kabataan ng Batungan	SK ng Batungan	near Tungawan	7.54180	122.34087	
@@ -40127,7 +40130,7 @@ work	Sangguniang Kabataan ng Deborok	SK ng Deborok	Pagadian	7.88539	123.31086
 work	Sangguniang Kabataan ng Delima	SK ng Delima	Belison	10.85380	121.96359	
 work	Sangguniang Kabataan ng Desamparados	SK ng Desamparados	Iloilo City	10.72172	122.55421	
 work	Sangguniang Kabataan ng Diplo	SK ng Diplo	Kumalarang	7.78127	123.11924	
-work	Sangguniang Kabataan ng District Ⅱ	SK ng District Ⅱ	Sibalom	10.79034	122.01872	
+work	Sangguniang Kabataan ng District	SK ng District	Sibalom	10.79034	122.01872	
 work	Sangguniang Kabataan ng Domolog	SK ng Domolog	Bindoy	9.76932	123.14473	
 work	Sangguniang Kabataan ng Don Andres Soriano	SK ng Don Andres Soriano	Toledo	10.30769	123.70553	
 work	Sangguniang Kabataan ng Donacion	SK ng Donacion	Angat	14.94307	120.98166	
@@ -40258,8 +40261,8 @@ work	Sangguniang Kabataan ng Lapnit	SK ng Lapnit	San Ildefonso	15.07819	120.9362
 work	Sangguniang Kabataan ng Lara	SK ng Lara	La Paz	15.45670	120.71580	
 work	Sangguniang Kabataan ng Larayan	SK ng Larayan	Dapitan	8.61761	123.37520	
 work	Sangguniang Kabataan ng Latangan	SK ng Latangan	Mulanay	13.54125	122.41468	
+work	Sangguniang Kabataan ng Lawaan	SK ng Lawaan	near Talisay	10.25298	123.83076	
 work	Sangguniang Kabataan ng Lawaan Uno	SK ng Lawaan Uno	Talisay	10.25853	123.82157	
-work	Sangguniang Kabataan ng Lawaan Ⅱ	SK ng Lawaan Ⅱ	near Talisay	10.25298	123.83076	
 work	Sangguniang Kabataan ng Lawi	SK ng Lawi	Jordan	10.55663	122.53582	
 work	Sangguniang Kabataan ng Layog	SK ng Layog	Maasin	10.94104	122.41508	
 work	Sangguniang Kabataan ng Layunan	SK ng Layunan	Binangonan	14.46849	121.19334	
@@ -40307,7 +40310,7 @@ work	Sangguniang Kabataan ng Lumbog	SK ng Lumbog	near Diplahan	7.66893	122.96266
 work	Sangguniang Kabataan ng Luna	SK ng Luna	near San Antonio	14.94964	120.09378	
 work	Sangguniang Kabataan ng Lunga	SK ng Lunga	Valencia	9.27722	123.22590	
 work	Sangguniang Kabataan ng Lupok	SK ng Lupok	Guiuan	11.03965	125.71504	
-work	Sangguniang Kabataan ng Luray Ⅱ	SK ng Luray Ⅱ	Toledo	10.38219	123.64383	
+work	Sangguniang Kabataan ng Luray	SK ng Luray	Toledo	10.38219	123.64383	
 work	Sangguniang Kabataan ng Luuk Bait	SK ng Luuk Bait	Sumisip	6.41427	122.00436	
 work	Sangguniang Kabataan ng Luyang	SK ng Luyang	Siquijor	9.22965	123.56784	
 work	Sangguniang Kabataan ng Luyo	SK ng Luyo	Dimiao	9.60462	124.15915	
@@ -40402,7 +40405,7 @@ work	Sangguniang Kabataan ng Minsulao	SK ng Minsulao	Siay	7.73098	122.95148
 work	Sangguniang Kabataan ng Miputak	SK ng Miputak	Dipolog	8.58424	123.33826	
 work	Sangguniang Kabataan ng Misom	SK ng Misom	Baliangao	8.63628	123.62177	
 work	Sangguniang Kabataan ng Mobod	SK ng Mobod	Oroquieta	8.49634	123.78870	
-work	Sangguniang Kabataan ng Molino Ⅲ	SK ng Molino Ⅲ	Bacoor	14.39819	120.97841	
+work	Sangguniang Kabataan ng Molino	SK ng Molino	Bacoor	14.39819	120.97841	
 work	Sangguniang Kabataan ng Monching	SK ng Monching	Siay	7.73739	122.83463	
 work	Sangguniang Kabataan ng Mone	SK ng Mone	Bislig	8.17585	126.27460	
 work	Sangguniang Kabataan ng Montaña	SK ng Montaña	Baclayon	9.62232	123.92496	
@@ -40480,7 +40483,7 @@ work	Sangguniang Kabataan ng Panginay	SK ng Panginay	Balagtas	14.81853	120.89598
 work	Sangguniang Kabataan ng Panilao	SK ng Panilao	Pilar	14.67010	120.54977	
 work	Sangguniang Kabataan ng Panipiason	SK ng Panipiason	Madalag	11.43528	122.24947	
 work	Sangguniang Kabataan ng Panoypoy	SK ng Panoypoy	Consolacion	10.41825	123.92903	
-work	Sangguniang Kabataan ng Panpanan Ⅰ	SK ng Panpanan Ⅰ	San Remigio	10.92585	122.25040	
+work	Sangguniang Kabataan ng Panpanan	SK ng Panpanan	San Remigio	10.92585	122.25040	
 work	Sangguniang Kabataan ng Panubigan	SK ng Panubigan	Canlaon	10.37777	123.23348	
 work	Sangguniang Kabataan ng Parara Norte	SK ng Parara Norte	Tigbauan	10.67412	122.36922	
 work	Sangguniang Kabataan ng Paratong	SK ng Paratong	Bangar	16.88941	120.40402	
@@ -40501,7 +40504,7 @@ work	Sangguniang Kabataan ng Pilar	SK ng Pilar	Diplahan	7.74510	122.96609
 work	Sangguniang Kabataan ng Pilar	SK ng Pilar	Hinigaran	10.23988	122.85937	
 work	Sangguniang Kabataan ng Pili	SK ng Pili	Siquijor	9.21683	123.56191	
 work	Sangguniang Kabataan ng Pinaglabanan	SK ng Pinaglabanan	Quezon	9.21226	118.04386	
-work	Sangguniang Kabataan ng Pinagsabahan Ⅱ	SK ng Pinagsabahan Ⅱ	Naujan	13.26779	121.26293	
+work	Sangguniang Kabataan ng Pinagsabahan	SK ng Pinagsabahan	Naujan	13.26779	121.26293	
 work	Sangguniang Kabataan ng Pinamacalan	SK ng Pinamacalan	Tubungan	10.79468	122.30018	
 work	Sangguniang Kabataan ng Pinamucan	SK ng Pinamucan	Batangas City	13.69597	121.05243	
 work	Sangguniang Kabataan ng Pinpin	SK ng Pinpin	Tubod	7.98867	123.84883	
@@ -40523,6 +40526,7 @@ work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Bontoc	10.35399	124.97296
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Burdeos	14.84150	121.96881	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Caluya	11.93107	121.54816	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Candijay	9.81934	124.49423	
+work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Carcar	10.10980	123.64981	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Cordova	10.25102	123.94925	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Dalaguete	9.76257	123.53150	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	General Nakar	14.76489	121.63649	
@@ -40538,6 +40542,8 @@ work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Makato	11.71189	122.29198
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Mariveles	14.43342	120.48659	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Pamplona	9.47202	123.11888	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Sablayan	12.83465	120.76842	
+work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Sagay	10.89391	123.40220	
+work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	San Jose	12.35594	121.06663	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Santander	9.41713	123.33364	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Sebaste	11.59170	122.09426	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	Sindangan	8.23397	122.99898	
@@ -40550,12 +40556,16 @@ work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near Guipos	7.73362	123.3
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near Margosatubig	7.57588	123.16599	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near San Vicente	17.59382	120.37393	
 work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near Tayasan	9.92413	123.17094	
+work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near Tuburan	10.72668	123.82468	
+work	Sangguniang Kabataan ng Poblacion	SK ng Poblacion	near Victoria	13.18611	121.27763	
+work	Sangguniang Kabataan ng Poblacion -A	SK ng Poblacion -A	Imus	14.43199	120.93483	
+work	Sangguniang Kabataan ng Poblacion 1	SK ng Poblacion 1	Dumaguete	9.30324	123.31107	
 work	Sangguniang Kabataan ng Poblacion 1	SK ng Poblacion 1	Hamtic	10.70062	121.97613	
 work	Sangguniang Kabataan ng Poblacion 1	SK ng Poblacion 1	Marilao	14.75670	120.94845	
 work	Sangguniang Kabataan ng Poblacion 1	SK ng Poblacion 1	near Brooke's Point	8.77616	117.83358	
 work	Sangguniang Kabataan ng Poblacion 3	SK ng Poblacion 3	San Sebastian	11.71074	125.01780	
 work	Sangguniang Kabataan ng Poblacion Central	SK ng Poblacion Central	Dumanjug	10.05855	123.43653	
-work	Sangguniang Kabataan ng Poblacion District Ⅲ	SK ng Poblacion District Ⅲ	Dauin	9.19330	123.26651	
+work	Sangguniang Kabataan ng Poblacion District	SK ng Poblacion District	Dauin	9.19330	123.26651	
 work	Sangguniang Kabataan ng Poblacion Ibabao	SK ng Poblacion Ibabao	Loay	9.60006	124.01524	
 work	Sangguniang Kabataan ng Poblacion Ilawod	SK ng Poblacion Ilawod	Dao	11.39717	122.68727	
 work	Sangguniang Kabataan ng Poblacion Ilawod	SK ng Poblacion Ilawod	San Enrique	11.07002	122.65452	
@@ -40572,6 +40582,7 @@ work	Sangguniang Kabataan ng Poblacion Sur	SK ng Poblacion Sur	Batuan	9.77481	12
 work	Sangguniang Kabataan ng Poblacion Sur	SK ng Poblacion Sur	Sigma	11.42036	122.66593	
 work	Sangguniang Kabataan ng Poblacion Uno	SK ng Poblacion Uno	Indang	14.19552	120.87963	
 work	Sangguniang Kabataan ng Poblacion Vieja	SK ng Poblacion Vieja	Batuan	9.79782	124.13492	
+work	Sangguniang Kabataan ng Poblacion Ward	SK ng Poblacion Ward	Minglanilla	10.24661	123.79409	
 work	Sangguniang Kabataan ng Poblacion Ward 1	SK ng Poblacion Ward 1	Guiuan	11.02697	125.72671	
 work	Sangguniang Kabataan ng Poblacion Ward 1	SK ng Poblacion Ward 1	near Minglanilla	10.24453	123.79797	
 work	Sangguniang Kabataan ng Poblacion Ward 10	SK ng Poblacion Ward 10	near Guiuan	11.03448	125.72035	
@@ -40585,18 +40596,10 @@ work	Sangguniang Kabataan ng Poblacion Ward 7	SK ng Poblacion Ward 7	near Guiuan
 work	Sangguniang Kabataan ng Poblacion Ward 8	SK ng Poblacion Ward 8	near Guiuan	11.03320	125.72569	
 work	Sangguniang Kabataan ng Poblacion Ward 9	SK ng Poblacion Ward 9	Guiuan	11.03252	125.72113	
 work	Sangguniang Kabataan ng Poblacion Ward 9-A	SK ng Poblacion Ward 9-A	Guiuan	11.03374	125.72322	
-work	Sangguniang Kabataan ng Poblacion Ward Ⅳ	SK ng Poblacion Ward Ⅳ	Minglanilla	10.24661	123.79409	
 work	Sangguniang Kabataan ng Poblacion West		Umingan	15.92741	120.83943	
 work	Sangguniang Kabataan ng Poblacion West	SK ng Poblacion West	Oton	10.69508	122.47304	
 work	Sangguniang Kabataan ng Poblacion Zone 1	SK ng Poblacion Zone 1	Javier	10.79233	124.93973	
 work	Sangguniang Kabataan ng Poblacion Zone 8	SK ng Poblacion Zone 8	Taal	13.87824	120.92717	
-work	Sangguniang Kabataan ng Poblacion № 1	SK ng Poblacion № 1	Dumaguete	9.30324	123.31107	
-work	Sangguniang Kabataan ng Poblacion Ⅱ	SK ng Poblacion Ⅱ	Sagay	10.89391	123.40220	
-work	Sangguniang Kabataan ng Poblacion Ⅲ	SK ng Poblacion Ⅲ	Carcar	10.10980	123.64981	
-work	Sangguniang Kabataan ng Poblacion Ⅲ	SK ng Poblacion Ⅲ	San Jose	12.35594	121.06663	
-work	Sangguniang Kabataan ng Poblacion Ⅲ-A	SK ng Poblacion Ⅲ-A	Imus	14.43199	120.93483	
-work	Sangguniang Kabataan ng Poblacion Ⅳ	SK ng Poblacion Ⅳ	near Tuburan	10.72668	123.82468	
-work	Sangguniang Kabataan ng Poblacion Ⅳ	SK ng Poblacion Ⅳ	near Victoria	13.18611	121.27763	
 work	Sangguniang Kabataan ng Poctol	SK ng Poctol	Unisan	13.88325	122.00416	
 work	Sangguniang Kabataan ng Pondol	SK ng Pondol	near Balamban	10.48927	123.71179	
 work	Sangguniang Kabataan ng Ponong	SK ng Ponong	Siquijor	9.16135	123.55284	
@@ -40879,7 +40882,7 @@ work	Sangguniang Kabataan ng Tingub	SK ng Tingub	Mandaue	10.35206	123.93438
 work	Sangguniang Kabataan ng Tipanoy	SK ng Tipanoy	Iligan	8.19869	124.24842	
 work	Sangguniang Kabataan ng Tocdog Dacu	SK ng Tocdog Dacu	near Loay	9.59528	124.04967	
 work	Sangguniang Kabataan ng Tocdog Ilaya	SK ng Tocdog Ilaya	near Loay	9.60085	124.04743	
-work	Sangguniang Kabataan ng Toclong Ⅰ-A	SK ng Toclong Ⅰ-A	Imus	14.43229	120.93413	
+work	Sangguniang Kabataan ng Toclong -A	SK ng Toclong -A	Imus	14.43229	120.93413	
 work	Sangguniang Kabataan ng Tolosa	SK ng Tolosa	near Cabadbaran	9.11943	125.52468	
 work	Sangguniang Kabataan ng Tomas L. Cabili	SK ng Tomas L. Cabili	Iligan	8.21012	124.22099	
 work	Sangguniang Kabataan ng Tondog	SK ng Tondog	Tangalan	11.75798	122.25987	
@@ -40932,16 +40935,16 @@ work	Sangguniang Kabataan ng X	SK ng X	near Guiuan	11.02988	125.72219
 work	Sangguniang Kabataan ng Yukos	SK ng Yukos	Nagcarlan	14.13395	121.41235	
 work	Sangguniang Kabataan ng Yumbing	SK ng Yumbing	Mambajao	9.24343	124.66323	
 work	Sangguniang Kabataan ng Zaragosa	SK ng Zaragosa	Aloguinsan	10.16609	123.60012	
+work	Sangguniang Kabataan ng Zone	SK ng Zone	Digos	6.75302	125.34827	
+work	Sangguniang Kabataan ng Zone	SK ng Zone	Murcia	10.60384	123.04183	
+work	Sangguniang Kabataan ng Zone	SK ng Zone	Pinamalayan	13.03466	121.48349	
+work	Sangguniang Kabataan ng Zone	SK ng Zone	Soccoro	13.05578	121.40326	
+work	Sangguniang Kabataan ng Zone	SK ng Zone	Zamboanga City	6.90598	122.07157	
 work	Sangguniang Kabataan ng Zone 1	SK ng Zone 1	Pulupandan	10.51522	122.80339	
 work	Sangguniang Kabataan ng Zone 12	SK ng Zone 12	Talisay	10.73772	122.96912	
 work	Sangguniang Kabataan ng Zone 2	SK ng Zone 2	Tubungan	10.76442	122.31674	
 work	Sangguniang Kabataan ng Zone 3	SK ng Zone 3	Talisay	10.74175	122.96491	
-work	Sangguniang Kabataan ng Zone Ⅰ	SK ng Zone Ⅰ	Zamboanga City	6.90598	122.07157	
-work	Sangguniang Kabataan ng Zone Ⅱ	SK ng Zone Ⅱ	Digos	6.75302	125.34827	
-work	Sangguniang Kabataan ng Zone Ⅲ	SK ng Zone Ⅲ	Pinamalayan	13.03466	121.48349	
-work	Sangguniang Kabataan ng Zone Ⅳ	SK ng Zone Ⅳ	Soccoro	13.05578	121.40326	
-work	Sangguniang Kabataan ng Zone Ⅴ	SK ng Zone Ⅴ	Murcia	10.60384	123.04183	
-work	Sangguniang Kabataan ng Ⅰ	SK ng Ⅰ	Silay	10.80248	122.97611	
+work	Sangguniang Pambarangay ng		Silay	10.80250	122.97612	
 work	Sangguniang Pambarangay ng		near Aborlan	9.44715	118.55750	
 work	Sangguniang Pambarangay ng 109-A		Tacloban	11.20485	124.99953	
 work	Sangguniang Pambarangay ng 168		Caloocan	14.74050	121.02463	
@@ -40985,7 +40988,7 @@ work	Sangguniang Pambarangay ng Amagbagan		near Sison	16.16665	120.49150
 work	Sangguniang Pambarangay ng Ambuetel		Calasiao	15.98702	120.33562	
 work	Sangguniang Pambarangay ng Ambulong		near Tubungan	10.77398	122.34306	
 work	Sangguniang Pambarangay ng Amihan		Quezon City	14.63380	121.06657	
-work	Sangguniang Pambarangay ng Ampid Ⅰ		San Mateo	14.68115	121.11940	
+work	Sangguniang Pambarangay ng Ampid		San Mateo	14.68115	121.11940	
 work	Sangguniang Pambarangay ng Amuyong		Alfonso	14.06680	120.85309	
 work	Sangguniang Pambarangay ng Anahaw		Hinigaran	10.30428	122.87453	
 work	Sangguniang Pambarangay ng Anastacio		Polanco	8.53006	123.35466	
@@ -41030,10 +41033,10 @@ work	Sangguniang Pambarangay ng Badja		Tipo-Tipo	6.55832	122.15385
 work	Sangguniang Pambarangay ng Baesa		Quezon City	14.67462	121.01338	
 work	Sangguniang Pambarangay ng Bagasawe		near Tuburan	10.76328	123.83879	
 work	Sangguniang Pambarangay ng Bagbag		Quezon City	14.69660	121.03078	
-work	Sangguniang Pambarangay ng Bagbag Ⅱ		Rosario	14.42224	120.86551	
+work	Sangguniang Pambarangay ng Bagbag		Rosario	14.42224	120.86551	
 work	Sangguniang Pambarangay ng Bagoaingud		Ditsaan-Ramain	7.97794	124.35547	
 work	Sangguniang Pambarangay ng Bagong Barrio		San Ildefonso	15.01316	120.98871	
-work	Sangguniang Pambarangay ng Bagong Buhay Ⅰ		San Jose del Monte	14.85565	121.05863	
+work	Sangguniang Pambarangay ng Bagong Buhay		San Jose del Monte	14.85565	121.05863	
 work	Sangguniang Pambarangay ng Bagong Ilog		Pasig	14.56462	121.07113	
 work	Sangguniang Pambarangay ng Bagong Nayon		Antipolo	14.62597	121.16842	
 work	Sangguniang Pambarangay ng Bagong Niing		San Antonio	13.89943	121.28791	
@@ -41071,7 +41074,7 @@ work	Sangguniang Pambarangay ng Balud		Tobias Fornier	10.53219	121.94921
 work	Sangguniang Pambarangay ng Balud		near Dalaguete	9.75168	123.52388	
 work	Sangguniang Pambarangay ng Baluno		Zamboanga City	6.98188	121.99975	
 work	Sangguniang Pambarangay ng Balut		Orion	14.62274	120.58043	
-work	Sangguniang Pambarangay ng Balut Ⅱ		Pilar	14.68848	120.55987	
+work	Sangguniang Pambarangay ng Balut		Pilar	14.68848	120.55987	
 work	Sangguniang Pambarangay ng Baluyan		Cabatuan	10.90732	122.49162	
 work	Sangguniang Pambarangay ng Banaag		near Guiuan	10.97724	125.64366	
 work	Sangguniang Pambarangay ng Banaba		San Mateo	14.67613	121.10975	
@@ -41088,6 +41091,15 @@ work	Sangguniang Pambarangay ng Bantaoay		near San Vicente	17.59873	120.37204
 work	Sangguniang Pambarangay ng Bantigue		Ormoc	10.98942	124.62225	
 work	Sangguniang Pambarangay ng Bantilan		Infanta	14.75234	121.64952	
 work	Sangguniang Pambarangay ng Banugao		Infanta	14.74651	121.62017	
+work	Sangguniang Pambarangay ng Barangay		Hinigaran	10.27048	122.84961	
+work	Sangguniang Pambarangay ng Barangay		Hinoba-an	9.60055	122.47189	
+work	Sangguniang Pambarangay ng Barangay		Ilog	10.02819	122.76657	
+work	Sangguniang Pambarangay ng Barangay		Quezon	14.00683	122.18395	
+work	Sangguniang Pambarangay ng Barangay		Silay	10.78788	122.97619	
+work	Sangguniang Pambarangay ng Barangay		Victorias	10.85359	123.09065	
+work	Sangguniang Pambarangay ng Barangay		Victorias	10.90349	123.06610	
+work	Sangguniang Pambarangay ng Barangay		near Balangiga	11.11216	125.38654	
+work	Sangguniang Pambarangay ng Barangay -A		Manapla	10.95869	123.12183	
 work	Sangguniang Pambarangay ng Barangay 12		near Dolores	12.03623	125.48684	
 work	Sangguniang Pambarangay ng Barangay 127		Manila	14.63433	120.96574	
 work	Sangguniang Pambarangay ng Barangay 13		Caloocan	14.65240	120.97313	
@@ -41156,15 +41168,6 @@ work	Sangguniang Pambarangay ng Barangay III		Silay	10.80015	122.97416
 work	Sangguniang Pambarangay ng Barangay Poblacion 2		near Igbaras	10.71510	122.26747	
 work	Sangguniang Pambarangay ng Barangay Sais		Lucena	13.93545	121.61513	
 work	Sangguniang Pambarangay ng Barangay Uno		Santa Maria	14.47058	121.42182	
-work	Sangguniang Pambarangay ng Barangay Ⅰ		Victorias	10.90349	123.06610	
-work	Sangguniang Pambarangay ng Barangay Ⅰ		near Balangiga	11.11216	125.38654	
-work	Sangguniang Pambarangay ng Barangay Ⅱ		Hinoba-an	9.60055	122.47189	
-work	Sangguniang Pambarangay ng Barangay Ⅱ		Ilog	10.02819	122.76657	
-work	Sangguniang Pambarangay ng Barangay Ⅱ-A		Manapla	10.95869	123.12183	
-work	Sangguniang Pambarangay ng Barangay Ⅲ		Hinigaran	10.27048	122.84961	
-work	Sangguniang Pambarangay ng Barangay Ⅳ		Quezon	14.00683	122.18395	
-work	Sangguniang Pambarangay ng Barangay Ⅴ		Silay	10.78788	122.97619	
-work	Sangguniang Pambarangay ng Barangay ⅤⅢ		Victorias	10.85359	123.09065	
 work	Sangguniang Pambarangay ng Barangbang		Leon	10.81679	122.33086	
 work	Sangguniang Pambarangay ng Barangka Ibaba		Mandaluyong	14.56845	121.04008	
 work	Sangguniang Pambarangay ng Barangka Itaas		Mandaluyong	14.57153	121.04097	
@@ -41178,7 +41181,7 @@ work	Sangguniang Pambarangay ng Basdacu		Loon	9.78253	123.78625
 work	Sangguniang Pambarangay ng Basiao		Ivisan	11.55044	122.63714	
 work	Sangguniang Pambarangay ng Batangan		Bindoy	9.73156	123.13079	
 work	Sangguniang Pambarangay ng Batasan Hills		Quezon City	14.69066	121.09606	
-work	Sangguniang Pambarangay ng Bato Ⅱ		Maasin	10.19123	124.87908	
+work	Sangguniang Pambarangay ng Bato		Maasin	10.19123	124.87908	
 work	Sangguniang Pambarangay ng Batobato		Libacao	11.42343	122.27893	
 work	Sangguniang Pambarangay ng Batobato		San Isidro	6.83788	126.09448	
 work	Sangguniang Pambarangay ng Batungan		near Tungawan	7.54178	122.34087	
@@ -41200,7 +41203,7 @@ work	Sangguniang Pambarangay ng Bershiba		Kitaotao	7.67006	124.93917
 work	Sangguniang Pambarangay ng Betag		La Trinidad	16.45248	120.58950	
 work	Sangguniang Pambarangay ng Biasong		near Talisay	10.23740	123.82859	
 work	Sangguniang Pambarangay ng Biga		Tanza	14.36261	120.85575	
-work	Sangguniang Pambarangay ng Bigain Ⅰ		San Jose	13.88487	121.08084	
+work	Sangguniang Pambarangay ng Bigain		San Jose	13.88487	121.08084	
 work	Sangguniang Pambarangay ng Bikil		Tubungan	10.81235	122.28143	
 work	Sangguniang Pambarangay ng Biking		Dauis	9.59256	123.84175	
 work	Sangguniang Pambarangay ng Binaliw		Cebu City	10.42274	123.91589	
@@ -41237,7 +41240,7 @@ work	Sangguniang Pambarangay ng Buaya		Lapu-Lapu	10.31638	123.99249
 work	Sangguniang Pambarangay ng Bubog		San Jose	12.37654	121.03130	
 work	Sangguniang Pambarangay ng Bubulong Malaki		San Ildefonso	15.08746	120.99377	
 work	Sangguniang Pambarangay ng Bucana Bunglas		Ajuy	11.17247	123.05897	
-work	Sangguniang Pambarangay ng Bucandala Ⅰ		Imus	14.40826	120.93049	
+work	Sangguniang Pambarangay ng Bucandala		Imus	14.40826	120.93049	
 work	Sangguniang Pambarangay ng Bucayao		Calapan	13.30653	121.19164	
 work	Sangguniang Pambarangay ng Buenavista		Carcar	10.16924	123.61735	
 work	Sangguniang Pambarangay ng Buenavista		Pagadian	7.82735	123.39716	
@@ -41492,7 +41495,7 @@ work	Sangguniang Pambarangay ng Desamparados		Iloilo City	10.72173	122.55422
 work	Sangguniang Pambarangay ng Diezmo		Cabuyao	14.23059	121.09254	
 work	Sangguniang Pambarangay ng Dila		Bay	14.18044	121.28665	
 work	Sangguniang Pambarangay ng Diplo		Kumalarang	7.78129	123.11916	
-work	Sangguniang Pambarangay ng District Ⅱ		Sibalom	10.79036	122.01871	
+work	Sangguniang Pambarangay ng District		Sibalom	10.79036	122.01871	
 work	Sangguniang Pambarangay ng Dita		Legazpi	13.17871	123.74016	
 work	Sangguniang Pambarangay ng Divisoria		Zamboanga City	6.94602	122.10276	
 work	Sangguniang Pambarangay ng Doljo		Panglao	9.58615	123.73364	
@@ -41528,7 +41531,7 @@ work	Sangguniang Pambarangay ng East Poblacion		Manukan	8.51916	123.10424
 work	Sangguniang Pambarangay ng East Timawa		Iloilo City	10.69631	122.55061	
 work	Sangguniang Pambarangay ng Eden		near San Manuel	17.03583	121.59968	
 work	Sangguniang Pambarangay ng Embargo		Ozamiz	8.18287	123.82008	
-work	Sangguniang Pambarangay ng Escopa Ⅲ		Quezon City	14.62776	121.07234	
+work	Sangguniang Pambarangay ng Escopa		Quezon City	14.62776	121.07234	
 work	Sangguniang Pambarangay ng Esperanza		Culasi	11.45823	122.06603	
 work	Sangguniang Pambarangay ng Esperanza		Matalom	10.23370	124.79701	
 work	Sangguniang Pambarangay ng Espinosa		Jordan	10.60427	122.54353	
@@ -41621,7 +41624,7 @@ work	Sangguniang Pambarangay ng Kabayanan		San Juan	14.59797	121.02994
 work	Sangguniang Pambarangay ng Kablon		Tupi	6.31625	125.01450	
 work	Sangguniang Pambarangay ng Kahirupan		Iloilo City	10.69306	122.56078	
 work	Sangguniang Pambarangay ng Kalawaan		Pasig	14.55155	121.08657	
-work	Sangguniang Pambarangay ng Kalawag Ⅱ		near Isulan	6.63084	124.60248	
+work	Sangguniang Pambarangay ng Kalawag		near Isulan	6.63084	124.60248	
 work	Sangguniang Pambarangay ng Kaligayan		Quezon City	14.73817	121.05088	
 work	Sangguniang Pambarangay ng Kalilayan Ilaya		Unisan	13.85485	121.95952	
 work	Sangguniang Pambarangay ng Kalinawan		Binangonan	14.42684	121.20839	
@@ -41679,8 +41682,8 @@ work	Sangguniang Pambarangay ng Lapnit		San Ildefonso	15.07817	120.93629
 work	Sangguniang Pambarangay ng Lara		La Paz	15.45672	120.71580	
 work	Sangguniang Pambarangay ng Larayan		Dapitan	8.61761	123.37521	
 work	Sangguniang Pambarangay ng Latangan		Mulanay	13.54122	122.41468	
+work	Sangguniang Pambarangay ng Lawaan		near Talisay	10.25295	123.83078	
 work	Sangguniang Pambarangay ng Lawaan Uno		Talisay	10.25852	123.82158	
-work	Sangguniang Pambarangay ng Lawaan Ⅱ		near Talisay	10.25295	123.83078	
 work	Sangguniang Pambarangay ng Lawi		Jordan	10.55665	122.53583	
 work	Sangguniang Pambarangay ng Layog		Maasin	10.94105	122.41509	
 work	Sangguniang Pambarangay ng Layunan		Binangonan	14.46848	121.19334	
@@ -41736,7 +41739,7 @@ work	Sangguniang Pambarangay ng Luna		near San Antonio	14.94966	120.09378
 work	Sangguniang Pambarangay ng Lunang		Hilongos	10.34559	124.78553	
 work	Sangguniang Pambarangay ng Lunga		Valencia	9.27723	123.22590	
 work	Sangguniang Pambarangay ng Lupok		Guiuan	11.03964	125.71504	
-work	Sangguniang Pambarangay ng Luray Ⅱ		Toledo	10.38219	123.64382	
+work	Sangguniang Pambarangay ng Luray		Toledo	10.38219	123.64382	
 work	Sangguniang Pambarangay ng Luuk Bait		Sumisip	6.41428	122.00436	
 work	Sangguniang Pambarangay ng Luyang		Siquijor	9.22968	123.56781	
 work	Sangguniang Pambarangay ng Luyo		Dimiao	9.60461	124.15916	
@@ -41868,7 +41871,7 @@ work	Sangguniang Pambarangay ng Minolos		Barili	10.10325	123.47342
 work	Sangguniang Pambarangay ng Minsulao		Siay	7.73101	122.95148	
 work	Sangguniang Pambarangay ng Miputak		Dipolog	8.58430	123.33827	
 work	Sangguniang Pambarangay ng Misom		Baliangao	8.63630	123.62175	
-work	Sangguniang Pambarangay ng Molino Ⅲ		Bacoor	14.39821	120.97841	
+work	Sangguniang Pambarangay ng Molino		Bacoor	14.39821	120.97841	
 work	Sangguniang Pambarangay ng Monching		Siay	7.73741	122.83463	
 work	Sangguniang Pambarangay ng Mone		Bislig	8.17587	126.27459	
 work	Sangguniang Pambarangay ng Montaña		Baclayon	9.62233	123.92496	
@@ -41972,7 +41975,7 @@ work	Sangguniang Pambarangay ng Panginay		Balagtas	14.81852	120.89598
 work	Sangguniang Pambarangay ng Panilao		Pilar	14.67012	120.54974	
 work	Sangguniang Pambarangay ng Panipiason		Madalag	11.43530	122.24945	
 work	Sangguniang Pambarangay ng Panoypoy		Consolacion	10.41826	123.92902	
-work	Sangguniang Pambarangay ng Panpanan Ⅰ		San Remigio	10.92585	122.25038	
+work	Sangguniang Pambarangay ng Panpanan		San Remigio	10.92585	122.25038	
 work	Sangguniang Pambarangay ng Pantalan Bago		Orani	14.80347	120.54211	
 work	Sangguniang Pambarangay ng Pantok		Binangonan	14.49416	121.18049	
 work	Sangguniang Pambarangay ng Panubigan		Canlaon	10.37781	123.23345	
@@ -42012,7 +42015,7 @@ work	Sangguniang Pambarangay ng Pilar Village		Las Piñas	14.42128	121.00853
 work	Sangguniang Pambarangay ng Pili		Siquijor	9.21684	123.56191	
 work	Sangguniang Pambarangay ng Pinagbuhatan		Pasig	14.55718	121.09089	
 work	Sangguniang Pambarangay ng Pinaglabanan		Quezon	9.21228	118.04387	
-work	Sangguniang Pambarangay ng Pinagsabahan Ⅱ		Naujan	13.26780	121.26293	
+work	Sangguniang Pambarangay ng Pinagsabahan		Naujan	13.26780	121.26293	
 work	Sangguniang Pambarangay ng Pinagsama		Taguig	14.52311	121.05557	
 work	Sangguniang Pambarangay ng Pinagsanjan		Pagsanjan	14.27048	121.45549	
 work	Sangguniang Pambarangay ng Pinagtung-ulan		San Jose	13.92312	121.08705	
@@ -42043,6 +42046,7 @@ work	Sangguniang Pambarangay ng Poblacion		Bontoc	10.35399	124.97295
 work	Sangguniang Pambarangay ng Poblacion		Burdeos	14.84154	121.96873	
 work	Sangguniang Pambarangay ng Poblacion		Caluya	11.93108	121.54816	
 work	Sangguniang Pambarangay ng Poblacion		Candijay	9.81939	124.49423	
+work	Sangguniang Pambarangay ng Poblacion		Carcar	10.10982	123.64982	
 work	Sangguniang Pambarangay ng Poblacion		Cavinti	14.24317	121.50904	
 work	Sangguniang Pambarangay ng Poblacion		Cordova	10.25103	123.94925	
 work	Sangguniang Pambarangay ng Poblacion		Dalaguete	9.76257	123.53152	
@@ -42059,10 +42063,13 @@ work	Sangguniang Pambarangay ng Poblacion		Makato	11.71188	122.29199
 work	Sangguniang Pambarangay ng Poblacion		Mariveles	14.43340	120.48660	
 work	Sangguniang Pambarangay ng Poblacion		Pamplona	9.47200	123.11887	
 work	Sangguniang Pambarangay ng Poblacion		Sablayan	12.83466	120.76843	
+work	Sangguniang Pambarangay ng Poblacion		Sagay	10.89385	123.40222	
+work	Sangguniang Pambarangay ng Poblacion		San Jose	12.35596	121.06660	
 work	Sangguniang Pambarangay ng Poblacion		Santander	9.41711	123.33364	
 work	Sangguniang Pambarangay ng Poblacion		Sebaste	11.59171	122.09426	
 work	Sangguniang Pambarangay ng Poblacion		Sindangan	8.23393	122.99897	
 work	Sangguniang Pambarangay ng Poblacion		Sudipen	16.90366	120.46005	
+work	Sangguniang Pambarangay ng Poblacion		Tagbilaran	9.64161	123.85972	
 work	Sangguniang Pambarangay ng Poblacion		Talibon	10.15010	124.32552	
 work	Sangguniang Pambarangay ng Poblacion		Taytay	10.82462	119.51522	
 work	Sangguniang Pambarangay ng Poblacion		Toledo	10.37199	123.63775	
@@ -42075,6 +42082,10 @@ work	Sangguniang Pambarangay ng Poblacion		near New Lucena	10.87883	122.59776
 work	Sangguniang Pambarangay ng Poblacion		near San Vicente	17.59381	120.37392	
 work	Sangguniang Pambarangay ng Poblacion		near Sierra Bullones	9.80832	124.29161	
 work	Sangguniang Pambarangay ng Poblacion		near Tayasan	9.92415	123.17094	
+work	Sangguniang Pambarangay ng Poblacion		near Tuburan	10.72667	123.82465	
+work	Sangguniang Pambarangay ng Poblacion		near Victoria	13.18611	121.27763	
+work	Sangguniang Pambarangay ng Poblacion -A		Imus	14.43200	120.93482	
+work	Sangguniang Pambarangay ng Poblacion 1		Dumaguete	9.30323	123.31107	
 work	Sangguniang Pambarangay ng Poblacion 1		Hamtic	10.70060	121.97614	
 work	Sangguniang Pambarangay ng Poblacion 1		Marilao	14.75671	120.94844	
 work	Sangguniang Pambarangay ng Poblacion 1		near Brooke's Point	8.77638	117.83360	
@@ -42083,7 +42094,7 @@ work	Sangguniang Pambarangay ng Poblacion 2		near San Sebastian	11.71213	125.016
 work	Sangguniang Pambarangay ng Poblacion 3		San Sebastian	11.71075	125.01780	
 work	Sangguniang Pambarangay ng Poblacion 4		near San Sebastian	11.71151	125.01915	
 work	Sangguniang Pambarangay ng Poblacion Central		Dumanjug	10.05856	123.43652	
-work	Sangguniang Pambarangay ng Poblacion District Ⅲ		Dauin	9.19331	123.26650	
+work	Sangguniang Pambarangay ng Poblacion District		Dauin	9.19331	123.26650	
 work	Sangguniang Pambarangay ng Poblacion Ibabao		Loay	9.60007	124.01521	
 work	Sangguniang Pambarangay ng Poblacion Ilawod		Dao	11.39719	122.68727	
 work	Sangguniang Pambarangay ng Poblacion Ilawod		San Enrique	11.07003	122.65453	
@@ -42099,6 +42110,7 @@ work	Sangguniang Pambarangay ng Poblacion Sur		Sigma	11.42038	122.66590
 work	Sangguniang Pambarangay ng Poblacion Uno		Indang	14.19554	120.87961	
 work	Sangguniang Pambarangay ng Poblacion Uno		Tagbilaran	9.63712	123.86108	
 work	Sangguniang Pambarangay ng Poblacion Vieja		Batuan	9.79781	124.13491	
+work	Sangguniang Pambarangay ng Poblacion Ward		Minglanilla	10.24661	123.79409	
 work	Sangguniang Pambarangay ng Poblacion Ward 1		Guiuan	11.02695	125.72672	
 work	Sangguniang Pambarangay ng Poblacion Ward 1		near Minglanilla	10.24455	123.79797	
 work	Sangguniang Pambarangay ng Poblacion Ward 10		near Guiuan	11.03447	125.72035	
@@ -42112,19 +42124,10 @@ work	Sangguniang Pambarangay ng Poblacion Ward 7		near Guiuan	11.03120	125.72169
 work	Sangguniang Pambarangay ng Poblacion Ward 8		near Guiuan	11.03320	125.72568	
 work	Sangguniang Pambarangay ng Poblacion Ward 9		Guiuan	11.03253	125.72113	
 work	Sangguniang Pambarangay ng Poblacion Ward 9-A		Guiuan	11.03375	125.72323	
-work	Sangguniang Pambarangay ng Poblacion Ward Ⅳ		Minglanilla	10.24661	123.79409	
 work	Sangguniang Pambarangay ng Poblacion West		Oton	10.69507	122.47308	
 work	Sangguniang Pambarangay ng Poblacion West		Umingan	15.92742	120.83943	
 work	Sangguniang Pambarangay ng Poblacion Zone 1		Javier	10.79234	124.93973	
 work	Sangguniang Pambarangay ng Poblacion Zone 8		Taal	13.87823	120.92717	
-work	Sangguniang Pambarangay ng Poblacion № 1		Dumaguete	9.30323	123.31107	
-work	Sangguniang Pambarangay ng Poblacion Ⅱ		Sagay	10.89385	123.40222	
-work	Sangguniang Pambarangay ng Poblacion Ⅲ		Carcar	10.10982	123.64982	
-work	Sangguniang Pambarangay ng Poblacion Ⅲ		San Jose	12.35596	121.06660	
-work	Sangguniang Pambarangay ng Poblacion Ⅲ		Tagbilaran	9.64161	123.85972	
-work	Sangguniang Pambarangay ng Poblacion Ⅲ-A		Imus	14.43200	120.93482	
-work	Sangguniang Pambarangay ng Poblacion Ⅳ		near Tuburan	10.72667	123.82465	
-work	Sangguniang Pambarangay ng Poblacion Ⅳ		near Victoria	13.18611	121.27763	
 work	Sangguniang Pambarangay ng Poblaciong Sawang		Loboc	9.64033	124.02973	
 work	Sangguniang Pambarangay ng Poctol		Unisan	13.88324	122.00416	
 work	Sangguniang Pambarangay ng Pondol		near Balamban	10.48926	123.71179	
@@ -42529,7 +42532,7 @@ work	Sangguniang Pambarangay ng Tipanoy		Iligan	8.19871	124.24844
 work	Sangguniang Pambarangay ng Tizon		Tarangnan	11.87555	124.83048	
 work	Sangguniang Pambarangay ng Tocdog Dacu		near Loay	9.59526	124.04965	
 work	Sangguniang Pambarangay ng Tocdog Ilaya		near Loay	9.60083	124.04742	
-work	Sangguniang Pambarangay ng Toclong Ⅰ-A		Imus	14.43230	120.93413	
+work	Sangguniang Pambarangay ng Toclong -A		Imus	14.43230	120.93413	
 work	Sangguniang Pambarangay ng Tolosa		near Cabadbaran	9.11945	125.52468	
 work	Sangguniang Pambarangay ng Tomas L. Cabili		Iligan	8.21011	124.22096	
 work	Sangguniang Pambarangay ng Tondog		Tangalan	11.75799	122.25987	
@@ -42564,7 +42567,7 @@ work	Sangguniang Pambarangay ng Ugong		Valenzuela	14.69513	121.01110
 work	Sangguniang Pambarangay ng Ulingao		San Rafael	14.97161	120.91308	
 work	Sangguniang Pambarangay ng Umpucan		San Ildefonso	15.07094	121.01114	
 work	Sangguniang Pambarangay ng Unat		Ibajay	11.77926	122.16427	
-work	Sangguniang Pambarangay ng Ungka Ⅱ		Pavia	10.75254	122.53766	
+work	Sangguniang Pambarangay ng Ungka		Pavia	10.75254	122.53766	
 work	Sangguniang Pambarangay ng Union		Dapa	9.75575	126.11045	
 work	Sangguniang Pambarangay ng Upper Bicutan		Taguig	14.49694	121.05031	
 work	Sangguniang Pambarangay ng Upper Dumalinao		Dumalinao	7.79978	123.37000	
@@ -42609,18 +42612,17 @@ work	Sangguniang Pambarangay ng Yukos		Nagcarlan	14.13393	121.41236
 work	Sangguniang Pambarangay ng Yumbing		Mambajao	9.24341	124.66324	
 work	Sangguniang Pambarangay ng Zaragosa		Aloguinsan	10.16608	123.60011	
 work	Sangguniang Pambarangay ng Zaragosa		near Badian	9.88246	123.38300	
+work	Sangguniang Pambarangay ng Zone		Digos	6.75299	125.34829	
+work	Sangguniang Pambarangay ng Zone		Murcia	10.60383	123.04185	
+work	Sangguniang Pambarangay ng Zone		Pinamalayan	13.03464	121.48353	
+work	Sangguniang Pambarangay ng Zone		Soccoro	13.05580	121.40326	
+work	Sangguniang Pambarangay ng Zone		Zamboanga City	6.90599	122.07157	
 work	Sangguniang Pambarangay ng Zone 1		Pulupandan	10.51522	122.80338	
 work	Sangguniang Pambarangay ng Zone 12		Talisay	10.73770	122.96911	
 work	Sangguniang Pambarangay ng Zone 15		Talisay	10.73243	122.96381	
 work	Sangguniang Pambarangay ng Zone 2		Tubungan	10.76443	122.31675	
 work	Sangguniang Pambarangay ng Zone 3		Talisay	10.74176	122.96491	
-work	Sangguniang Pambarangay ng Zone Ⅰ		Zamboanga City	6.90599	122.07157	
-work	Sangguniang Pambarangay ng Zone Ⅱ		Digos	6.75299	125.34829	
-work	Sangguniang Pambarangay ng Zone Ⅲ		Pinamalayan	13.03464	121.48353	
-work	Sangguniang Pambarangay ng Zone Ⅳ		Soccoro	13.05580	121.40326	
-work	Sangguniang Pambarangay ng Zone Ⅴ		Murcia	10.60383	123.04185	
 work	Sangguniang Pambarangay ng poblacion Occidental		Consolacion	10.37342	123.95362	
-work	Sangguniang Pambarangay ng Ⅰ		Silay	10.80250	122.97612	
 work	Sangguniang Pambayan ng Arteche		near Arteche	12.26936	125.37128	
 work	Sangguniang Pambayan ng Babatngon		Babatngon	11.42086	124.84311	
 work	Sangguniang Pambayan ng Cataingan		near Cataingan	11.99960	123.99750	
@@ -42663,7 +42665,7 @@ work	Sangguniang Panlungsod ng Basilan		Isabela	6.70422	121.97119
 work	Sangguniang Panlungsod ng Dabaw	Sangguniang Panlungsod	Davao City	7.06409	125.60888	
 work	Sangguniang Panlungsod ng Maasin		Maasin	10.13157	124.83833	
 work	Sangguniang Panlungsod ng Surigao		Surigao City	9.79137	125.49296	
-work	Sangguniang ng Barangay Ⅵ		San Carlos	10.47952	123.42245	
+work	Sangguniang ng Barangay		San Carlos	10.47952	123.42245	
 work	Sanguine Bookkeeping Services		San Juan	14.60317	121.02400	
 work	Sanguniang Bayan Hall		near Guinobatan	13.19197	123.59898	
 work	Sanguniang Panglungsod		Kalibo	11.69651	122.36860	
@@ -43207,7 +43209,7 @@ work	Social Weather Stations		Quezon City	14.64278	121.06063
 work	Social Welfare & Development Center		Jordan	10.66182	122.59111	
 work	Social Welfare Service Division		Quezon City	14.64870	121.01552	
 work	Social Welfare and Development Office		Ipil	7.78562	122.58064	
-work	Social Welfare and Development Team - Palawan	Palawan SWAD-T; Department of Social Welfare and Development , Field Office Ⅳ	Puerto Princesa	9.73908	118.75681	
+work	Social Welfare and Development Team - Palawan	Palawan SWAD-T; Department of Social Welfare and Development , Field Office	Puerto Princesa	9.73908	118.75681	
 work	Social security system		Tanay	14.49650	121.29486	
 work	Societas Angeli Pacis		Talisay City	10.25017	123.83724	
 work	Socio Pastoral Center		near Vigan	17.57604	120.38824	
@@ -43658,6 +43660,7 @@ work	TEDCO		near Tubungan	10.76513	122.31803
 work	TELOF-DOTC		Santa Cruz	6.83369	125.41485	
 work	TESDA		Batangas City	13.76146	121.06418	
 work	TESDA		Bongao	5.01964	119.76829	
+work	TESDA		Davao City	7.09008	125.50177	
 work	TESDA		Kalibo	11.70872	122.36413	
 work	TESDA		La Trinidad	16.45409	120.57060	
 work	TESDA		Lagawe	16.80642	121.12424	
@@ -43695,7 +43698,6 @@ work	TESDA Women's Center		Taguig	14.52071	121.02887
 work	TESDA Zambales Provincial Office	TESDA	Iba	15.31211	119.99735	
 work	TESDA Zambales Provincial Training Center		Iba	15.31222	119.99739	
 work	TESDA Zamboanga Sibugay		near Ipil	7.78710	122.57560	
-work	TESDA Ⅻ		Davao City	7.09008	125.50177	
 work	TESDA-Carcar City		near Carcar	10.10775	123.64123	
 work	TESDA-LLDA Provincial Training Center		Calauan	14.17866	121.30952	
 work	TESDA-LLDA Provincial Training Center Laguna		Calauan	14.17857	121.30968	
@@ -44099,7 +44101,7 @@ work	Tiu-Gan Association		Iloilo City	10.69687	122.57060
 work	Tnalak Asiapro		Davao City	7.05975	125.59173	
 work	To and Fro Digital Marketing Solutions		Gloria	12.90732	121.46830	
 work	Tobias Law Office		Muñoz	15.71210	120.90565	
-work	Toclong Ⅰ-A Barangay Disaster Risk Reduction and Management Committee	Toclong Ⅰ-A BDRRMC	Imus	14.43228	120.93408	
+work	Toclong -A Barangay Disaster Risk Reduction and Management Committee	Toclong -A BDRRMC	Imus	14.43228	120.93408	
 work	Today Realty Corp		Antipolo	14.58034	121.17495	
 work	Toei Animation Philippines	Toei Phils. Inc.	Quezon City	14.60768	121.08046	
 work	Toledo City Disaster Risk Reduction and Management Office		Toledo	10.37544	123.63503	
@@ -44302,7 +44304,6 @@ work	UEP general Services Unit		Catarman	12.50960	124.66574
 work	UFCC		Bacolod	10.67684	122.96044	
 work	UHH Workspace - Achieve Without Borders	UHH	Makati	14.55234	121.01011	
 work	UHS Essential Health Philippines	Usana Philippines	Davao City	7.09150	125.61068	
-work	UKC Builders Inc.		Pantukan	7.11216	125.90655	
 work	UM Human Resource Management Division		Davao City	7.06453	125.59467	
 work	UN Building		Ormoc	11.00680	124.60436	
 work	UN World Food Programme		Mandaluyong	14.57616	121.05496	
@@ -44863,14 +44864,14 @@ work	Zone 2 Barangay Disaster Risk Reduction and Management Committee	Zone 2 BDR
 work	Zone 2 Local Government Unit		Tubungan	10.76435	122.31681	
 work	Zone 4A Barangay Hall		Talisay	10.73915	122.96647	
 work	Zone 7 Transport Services		Meycauayan	14.73431	120.97512	
+work	Zone Barangay Disaster Risk Reduction and Management Committee	Zone BDRRMC	Digos	6.75300	125.34829	
+work	Zone Barangay Disaster Risk Reduction and Management Committee	Zone BDRRMC	Pinamalayan	13.03465	121.48351	
+work	Zone Barangay Disaster Risk Reduction and Management Committee	Zone BDRRMC	Soccoro	13.05585	121.40318	
+work	Zone Barangay Disaster Risk Reduction and Management Committee	Zone BDRRMC	Zamboanga City	6.90602	122.07158	
 work	Zone II Barangay Hall		near Socorro	13.05576	121.40951	
-work	Zone Ⅰ Barangay Disaster Risk Reduction and Management Committee	Zone Ⅰ BDRRMC	Zamboanga City	6.90602	122.07158	
-work	Zone Ⅰ Local Government Unit		Zamboanga City	6.90601	122.07163	
-work	Zone Ⅰ Local Government Unit		near Pinamalayan	13.03131	121.48992	
-work	Zone Ⅱ Barangay Disaster Risk Reduction and Management Committee	Zone Ⅱ BDRRMC	Digos	6.75300	125.34829	
-work	Zone Ⅲ Barangay Disaster Risk Reduction and Management Committee	Zone Ⅲ BDRRMC	Pinamalayan	13.03465	121.48351	
-work	Zone Ⅳ Barangay Disaster Risk Reduction and Management Committee	Zone Ⅳ BDRRMC	Soccoro	13.05585	121.40318	
-work	Zone Ⅳ Local Government Unit		Soccoro	13.05588	121.40319	
+work	Zone Local Government Unit		Soccoro	13.05588	121.40319	
+work	Zone Local Government Unit		Zamboanga City	6.90601	122.07163	
+work	Zone Local Government Unit		near Pinamalayan	13.03131	121.48992	
 work	Zoological Society of London		Iloilo City	10.71364	122.56689	
 work	Zoom International		Manila	14.60167	121.00123	
 work	Zurich Finance Corporation		Lipa	13.94122	121.14541	
@@ -45027,5 +45028,3 @@ work	weremote		Taguig	14.55954	121.05820
 work	workline printing services		Butuan	8.95378	125.53361	
 work	zhenxing enterprises		Butuan	8.94875	125.54181	
 work	zynergia		Quezon City	14.64842	121.02820	
-work	中國移動 China Mobile	CMI; China Mobile International	Makati	14.55654	121.02230	
-work	最新邮件数据库		Bacolod	10.66218	122.99557	

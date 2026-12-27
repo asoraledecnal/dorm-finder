@@ -12,21 +12,33 @@ const _tiles = String.fromEnvironment(
   defaultValue: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
 );
 
+/// A dorm or company on the map.
+typedef MapPin = ({
+  String name,
+  GeoPoint point,
+  double km,
+  VoidCallback onOpen,
+});
+
 /// A map of the results. It loads pictures from the internet.
 class DormMap extends StatefulWidget {
   const DormMap({
     super.key,
     required this.center,
     required this.radiusKm,
-    required this.dorms,
-    required this.onOpen,
+    required this.pins,
+    required this.noun,
+    required this.icon,
     required this.onSearchHere,
   });
 
   final GeoPoint center;
   final double radiusKm;
-  final List<NearbyDorm> dorms;
-  final void Function(NearbyDorm) onOpen;
+  final List<MapPin> pins;
+
+  /// Such as "dorms".
+  final String noun;
+  final IconData icon;
   final void Function(GeoPoint) onSearchHere;
 
   @override
@@ -71,17 +83,16 @@ class _DormMapState extends State<DormMap> {
   }
 
   /// Pins can cover each other. Then the user chooses from a list.
-  Future<void> _tapped(NearbyDorm item) async {
-    Offset place(NearbyDorm d) => _map.camera.latLngToScreenOffset(
-      LatLng(d.dorm.point.lat, d.dorm.point.lon),
-    );
+  Future<void> _tapped(MapPin item) async {
+    Offset place(MapPin pin) =>
+        _map.camera.latLngToScreenOffset(LatLng(pin.point.lat, pin.point.lon));
     final at = place(item);
     final close = [
-      for (final other in widget.dorms)
+      for (final other in widget.pins)
         if ((place(other) - at).distance < 24) other,
     ];
-    if (close.length < 2) return widget.onOpen(item);
-    final chosen = await showModalBottomSheet<NearbyDorm>(
+    if (close.length < 2) return item.onOpen();
+    final chosen = await showModalBottomSheet<MapPin>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,
@@ -96,14 +107,14 @@ class _DormMapState extends State<DormMap> {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Text(
-                '${close.length} dorms here',
+                '${close.length} ${widget.noun} here',
                 style: Theme.of(sheet).textTheme.titleMedium,
               ),
             ),
             for (final other in close)
               ListTile(
-                leading: const Icon(Icons.cottage_outlined),
-                title: Text(other.dorm.name),
+                leading: Icon(widget.icon),
+                title: Text(other.name),
                 subtitle: Text('${distanceText(other.km)} away'),
                 onTap: () => Navigator.of(sheet).pop(other),
               ),
@@ -111,7 +122,7 @@ class _DormMapState extends State<DormMap> {
         ),
       ),
     );
-    if (chosen != null && mounted) widget.onOpen(chosen);
+    if (chosen != null && mounted) chosen.onOpen();
   }
 
   @override
@@ -178,15 +189,15 @@ class _DormMapState extends State<DormMap> {
                       semanticLabel: 'Search point',
                     ),
                   ),
-                  for (final item in widget.dorms.reversed)
+                  for (final item in widget.pins.reversed)
                     Marker(
-                      point: LatLng(item.dorm.point.lat, item.dorm.point.lon),
+                      point: LatLng(item.point.lat, item.point.lon),
                       width: 48,
                       height: 48,
                       alignment: Alignment.topCenter,
                       child: Semantics(
                         button: true,
-                        label: item.dorm.name,
+                        label: item.name,
                         child: GestureDetector(
                           behavior: HitTestBehavior.opaque,
                           onTap: () => _tapped(item),

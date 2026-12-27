@@ -24,7 +24,7 @@ class DormFinderApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Dorm Finder',
+      title: 'Dorm & Internship Finder',
       debugShowCheckedModeBanner: false,
       theme: homeTheme(Brightness.light),
       darkTheme: homeTheme(Brightness.dark),

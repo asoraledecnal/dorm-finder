@@ -1,4 +1,4 @@
-# Dorm Finder user guide
+# Dorm & Internship Finder user guide
 
 ![The compare list, the form and a dorm page](images/phone.png)
 
@@ -16,7 +16,7 @@ incomplete. Check the Android version, then download the file again.
 **This is a test version.** It is signed with a test key. A later version signed with the final key cannot update it. You
 would have to remove the test version first, and that deletes its data.
 
-To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.10.0.apk`
+To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.11.0.apk`
 
 ## Use the website
 
@@ -41,10 +41,21 @@ If your OJT place is not in the list, search for its barangay or city.
 **The list has no prices, and nobody has checked the dorms.** It comes from OpenStreetMap, which volunteers write. Call or
 visit first. Never send a deposit for a room you have not seen.
 
+## Find a company for an internship or OJT
+
+1. On **Search**, tap **Internships**. Type a city, school or area, or tap **Companies near me**.
+2. Or type it in one line, such as `IT company OJT in Makati` or `engineering internship near UPLB`.
+3. Tap a field, such as **IT and telecom** or **Government**.
+4. Tap a company for its address, directions, and phone number or website if there is one.
+5. Tap **Find dorms near this company**.
+
+You can also type `dorm near Accenture`.
+
+**The list does not say who accepts OJT students.** Ask the company and your OJT coordinator. Never pay to get an OJT place.
+
 ## Add a dorm yourself
 
 Open **Saved** first.
-
 
 1. Tap **Add dorm** and enter a name. Only the name is required.
 2. Enter the monthly costs. For each cost, choose one:

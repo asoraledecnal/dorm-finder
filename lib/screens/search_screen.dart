@@ -6,6 +6,7 @@ import '../photos/photo_service.dart';
 import '../search/directory.dart';
 import '../search/locator.dart';
 import 'about_screen.dart';
+import 'company_screen.dart';
 import 'dorm_map.dart';
 import 'listed_dorm_screen.dart';
 
@@ -13,6 +14,9 @@ const radiusChoices = [2.0, 5.0, 10.0, 25.0];
 
 /// How many results to build at first, for old phones.
 const _pageSize = 20;
+
+/// More pins than this are slow on old phones.
+const _maxPins = 150;
 
 const _startTowns = [
   'Manila',
@@ -59,6 +63,10 @@ class _SearchScreenState extends State<SearchScreen> {
   ({GeoPoint point, String name, double? accuracy})? _around;
   double _radius = 5;
   bool _showMap = false;
+
+  /// Companies for OJT instead of dorms.
+  bool _companies = false;
+  CompanyField? _field;
   int _shown = _pageSize;
   bool _locating = false;
   LocationProblem? _problem;
@@ -104,8 +112,26 @@ class _SearchScreenState extends State<SearchScreen> {
     });
   }
 
-  void _choosePlace(Place place) =>
-      _searchAround(place.point, place.name, text: place.name);
+  void _choosePlace(Place place) {
+    // The words typed, such as "IT company in Makati", decide what to show.
+    if (_around == null) {
+      if (readWish(_text.text) case final wish?) {
+        _companies = wish.companies;
+        _field = wish.field;
+      }
+    }
+    _searchAround(place.point, place.name, text: place.name);
+  }
+
+  void _switchTo({required bool companies}) => setState(() {
+    _companies = companies;
+    _shown = _pageSize;
+  });
+
+  void _dormsNearCompany(Company company) {
+    _switchTo(companies: false);
+    _searchAround(company.point, company.name, text: company.name);
+  }
 
   void _clear() {
     setState(() {
@@ -124,8 +150,10 @@ class _SearchScreenState extends State<SearchScreen> {
     final directory = _directory;
     if (directory == null || _around != null) return;
     // With more than one match, the user chooses from the list.
-    final found = searchPlaces(directory.places, text, limit: 2);
-    if (found.length == 1 && searchDorms(directory.dorms, text).isEmpty) {
+    final wish = readWish(text);
+    final found = searchPlaces(directory.places, wish?.place ?? text, limit: 2);
+    if (found.length == 1 &&
+        (wish != null || searchDorms(directory.dorms, text).isEmpty)) {
       _choosePlace(found.single);
     }
   }
@@ -175,6 +203,26 @@ class _SearchScreenState extends State<SearchScreen> {
     );
   }
 
+  void _openCompany(Company company, double km) {
+    _focus.unfocus();
+    final directory = _directory!;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (page) => CompanyScreen(
+          company: company,
+          distance: '${distanceText(km)} from ${_around!.name}',
+          dormCount: dormsNear(directory.dorms, company.point, _radius).length,
+          radiusKm: _radius,
+          dataDate: directory.date,
+          onFindDorms: () {
+            Navigator.of(page).pop();
+            _dormsNearCompany(company);
+          },
+        ),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final directory = _directory;
@@ -193,7 +241,7 @@ class _SearchScreenState extends State<SearchScreen> {
             if (_showMap &&
                 around != null &&
                 directory != null &&
-                box.maxHeight >= 520 &&
+                box.maxHeight >= (_companies ? 640 : 520) &&
                 MediaQuery.textScalerOf(context).scale(10) <= 13) {
               return Column(
                 children: [
@@ -226,6 +274,8 @@ class _SearchScreenState extends State<SearchScreen> {
                     ..._resultControls(directory, around),
                     if (_showMap)
                       SizedBox(height: 340, child: _map(directory, around))
+                    else if (_companies)
+                      ..._companyResults(directory, around.point)
                     else
                       ..._results(directory, around.point),
                   ] else if (typing)
@@ -278,7 +328,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       const SizedBox(width: 8),
                       Expanded(
                         child: Text(
-                          'Dorm Finder',
+                          'Dorm & Internship Finder',
                           style: theme.textTheme.titleLarge?.copyWith(
                             color: colors.onPrimaryContainer,
                             fontWeight: FontWeight.bold,
@@ -301,7 +351,9 @@ class _SearchScreenState extends State<SearchScreen> {
                   if (!compact) ...[
                     const SizedBox(height: 12),
                     Text(
-                      'Find a dorm near your school or work',
+                      _companies
+                          ? 'Find a company for your internship or OJT'
+                          : 'Find a dorm near your school or work',
                       style: theme.textTheme.headlineSmall?.copyWith(
                         color: colors.onPrimaryContainer,
                         fontWeight: FontWeight.bold,
@@ -316,9 +368,7 @@ class _SearchScreenState extends State<SearchScreen> {
                         const SizedBox(width: 8),
                         IconButton.filledTonal(
                           key: const Key('near_me'),
-                          tooltip: _locating
-                              ? 'Finding you...'
-                              : 'Dorms near me',
+                          tooltip: _locating ? 'Finding you...' : _nearMeText,
                           style: IconButton.styleFrom(
                             backgroundColor: colors.surfaceContainerLow,
                             foregroundColor: colors.primary,
@@ -348,9 +398,7 @@ class _SearchScreenState extends State<SearchScreen> {
                       ),
                       onPressed: _locating ? null : _nearMe,
                       icon: const Icon(Icons.my_location),
-                      label: Text(
-                        _locating ? 'Finding you...' : 'Dorms near me',
-                      ),
+                      label: Text(_locating ? 'Finding you...' : _nearMeText),
                     ),
                   ],
                 ],
@@ -361,6 +409,8 @@ class _SearchScreenState extends State<SearchScreen> {
       ),
     );
   }
+
+  String get _nearMeText => _companies ? 'Companies near me' : 'Dorms near me';
 
   Widget _searchField(ColorScheme colors) => TextField(
     key: const Key('search_field'),
@@ -373,7 +423,9 @@ class _SearchScreenState extends State<SearchScreen> {
     maxLength: 80,
     decoration: InputDecoration(
       counterText: '',
-      hintText: 'School, OJT place or area',
+      hintText: _companies
+          ? 'City, school or area'
+          : 'School, OJT place or area',
       filled: true,
       fillColor: colors.surfaceContainerLow,
       enabledBorder: OutlineInputBorder(
@@ -432,8 +484,22 @@ class _SearchScreenState extends State<SearchScreen> {
     ),
   );
 
-  List<Widget> _start(Directory directory) {
-    final theme = Theme.of(context);
+  /// Dorms or companies.
+  Widget _switch() => Padding(
+    padding: const EdgeInsets.only(bottom: 12),
+    child: SegmentedButton<bool>(
+      key: const Key('dorms_or_companies'),
+      showSelectedIcon: false,
+      segments: const [
+        ButtonSegment(value: false, label: Text('Dorms')),
+        ButtonSegment(value: true, label: Text('Internships')),
+      ],
+      selected: {_companies},
+      onSelectionChanged: (to) => _switchTo(companies: to.single),
+    ),
+  );
+
+  List<Widget> _townChips(Directory directory) {
     final towns = [
       for (final name in _startTowns)
         ?directory.places
@@ -442,7 +508,10 @@ class _SearchScreenState extends State<SearchScreen> {
     ];
     return [
       if (towns.isNotEmpty) ...[
-        Text('Or start with a city', style: theme.textTheme.titleMedium),
+        Text(
+          'Or start with a city',
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
         const SizedBox(height: 8),
         Wrap(
           spacing: 8,
@@ -457,13 +526,25 @@ class _SearchScreenState extends State<SearchScreen> {
         ),
         const SizedBox(height: 16),
       ],
+    ];
+  }
+
+  List<Widget> _start(Directory directory) {
+    return [
+      _switch(),
+      ..._townChips(directory),
       Card(
         child: Padding(
           padding: const EdgeInsets.all(16),
           child: Text(
-            '${directory.dorms.length} dorms and boarding houses in the '
-            'Philippines, from OpenStreetMap. The list has no prices yet and '
-            'many dorms are missing. Ask the dorm before you visit.',
+            _companies
+                ? '${directory.companies.length} companies and agencies in '
+                      'the Philippines, from OpenStreetMap. The list does not '
+                      'say who accepts OJT students, so ask first. Many '
+                      'companies are missing.'
+                : '${directory.dorms.length} dorms and boarding houses in the '
+                      'Philippines, from OpenStreetMap. The list has no prices yet and '
+                      'many dorms are missing. Ask the dorm before you visit.',
           ),
         ),
       ),
@@ -471,7 +552,29 @@ class _SearchScreenState extends State<SearchScreen> {
   }
 
   List<Widget> _suggestions(Directory directory) {
-    final places = searchPlaces(directory.places, _text.text);
+    final wish = readWish(_text.text);
+    final what = wish == null
+        ? null
+        : !wish.companies
+        ? 'dorms'
+        : wish.field == null
+        ? 'companies'
+        : '${wish.field!.label} companies';
+    if (what != null && wish!.place.length < 2) {
+      return [
+        Text(
+          'Where? Add a city, school or area to find $what.',
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+        const SizedBox(height: 12),
+        ..._townChips(directory),
+      ];
+    }
+    var places = searchPlaces(directory.places, wish?.place ?? _text.text);
+    // The words can also be part of a name, such as "Ayala Land Company".
+    if (wish != null && places.isEmpty) {
+      places = searchPlaces(directory.places, _text.text);
+    }
     final dorms = searchDorms(directory.dorms, _text.text);
     if (places.isEmpty && dorms.isEmpty) {
       return const [
@@ -486,6 +589,11 @@ class _SearchScreenState extends State<SearchScreen> {
       ];
     }
     return [
+      if (what != null && places.isNotEmpty)
+        Text(
+          'Find $what near:',
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
       for (final place in places)
         ListTile(
           contentPadding: const EdgeInsets.symmetric(horizontal: 4),
@@ -521,26 +629,55 @@ class _SearchScreenState extends State<SearchScreen> {
   ) => DormMap(
     center: around.point,
     radiusKm: _radius,
-    dorms: dormsNear(directory.dorms, around.point, _radius),
-    onOpen: (item) => _open(item.dorm, km: item.km),
+    noun: _companies ? 'companies' : 'dorms',
+    icon: _companies ? Icons.work_outline : Icons.cottage_outlined,
+    pins: _companies
+        ? [
+            for (final (:company, :km) in _companiesNear(
+              directory,
+              around.point,
+            ).take(_maxPins))
+              (
+                name: company.name,
+                point: company.point,
+                km: km,
+                onOpen: () => _openCompany(company, km),
+              ),
+          ]
+        : [
+            for (final (:dorm, :km) in dormsNear(
+              directory.dorms,
+              around.point,
+              _radius,
+            ))
+              (
+                name: dorm.name,
+                point: dorm.point,
+                km: km,
+                onOpen: () => _open(dorm, km: km),
+              ),
+          ],
     onSearchHere: (at) => _searchAround(at, 'this point on the map'),
   );
+
+  List<NearbyCompany> _companiesNear(Directory directory, GeoPoint point) =>
+      companiesNear(directory.companies, point, _radius, field: _field);
 
   List<Widget> _resultControls(
     Directory directory,
     ({GeoPoint point, String name, double? accuracy}) around,
   ) {
     final theme = Theme.of(context);
-    final count = switch (dormsNear(
-      directory.dorms,
-      around.point,
-      _radius,
-    ).length) {
-      0 => 'No dorms',
-      1 => '1 dorm',
-      final n => '$n dorms',
+    final found = _companies
+        ? _companiesNear(directory, around.point).length
+        : dormsNear(directory.dorms, around.point, _radius).length;
+    final count = switch (found) {
+      0 => _companies ? 'No companies' : 'No dorms',
+      1 => _companies ? '1 company' : '1 dorm',
+      _ => _companies ? '$found companies' : '$found dorms',
     };
     return [
+      _switch(),
       Semantics(
         liveRegion: true,
         child: Text(
@@ -580,9 +717,69 @@ class _SearchScreenState extends State<SearchScreen> {
           ),
         ],
       ),
+      if (_companies)
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: [
+              for (final field in [null, ...CompanyField.values])
+                Padding(
+                  padding: const EdgeInsets.only(right: 8),
+                  child: ChoiceChip(
+                    key: Key('field_${field?.name ?? 'all'}'),
+                    label: Text(field?.label ?? 'All fields'),
+                    showCheckmark: false,
+                    selected: _field == field,
+                    onSelected: (_) => setState(() {
+                      _field = field;
+                      _shown = _pageSize;
+                    }),
+                  ),
+                ),
+            ],
+          ),
+        ),
+      if (_companies && _showMap && found > _maxPins)
+        const Text('The map shows the nearest $_maxPins.'),
       const SizedBox(height: 8),
     ];
   }
+
+  List<Widget> _companyResults(Directory directory, GeoPoint point) {
+    final theme = Theme.of(context);
+    final found = _companiesNear(directory, point);
+    return [
+      Text(
+        found.isEmpty
+            ? 'Try a wider distance or another field. Many companies are not '
+                  'on OpenStreetMap.'
+            : 'The list does not say who accepts OJT students. Ask the '
+                  'company.',
+      ),
+      const SizedBox(height: 4),
+      for (final (:company, :km) in found.take(_shown))
+        _CompanyCard(
+          company: company,
+          km: km,
+          dorms: dormsNear(directory.dorms, company.point, _radius).length,
+          radiusKm: _radius,
+          onOpen: () => _openCompany(company, km),
+        ),
+      if (found.length > _shown) _showMore(found.length - _shown),
+      const SizedBox(height: 12),
+      Text(
+        'Distances are straight lines, so the trip is longer. '
+        'Data © OpenStreetMap contributors.',
+        style: theme.textTheme.bodySmall,
+      ),
+    ];
+  }
+
+  Widget _showMore(int left) => OutlinedButton(
+    key: const Key('show_more'),
+    onPressed: () => setState(() => _shown += _pageSize),
+    child: Text('Show more ($left left)'),
+  );
 
   List<Widget> _results(Directory directory, GeoPoint point) {
     final theme = Theme.of(context);
@@ -617,12 +814,7 @@ class _SearchScreenState extends State<SearchScreen> {
           );
         },
       ),
-      if (dorms.length > _shown)
-        OutlinedButton(
-          key: const Key('show_more'),
-          onPressed: () => setState(() => _shown += _pageSize),
-          child: Text('Show more (${dorms.length - _shown} left)'),
-        ),
+      if (dorms.length > _shown) _showMore(dorms.length - _shown),
       const SizedBox(height: 12),
       Text(
         'Distances are straight lines, so the trip is longer. '
@@ -693,6 +885,70 @@ class _ResultCard extends StatelessWidget {
                   color: theme.colorScheme.primary,
                   semanticLabel: 'Saved',
                 ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _CompanyCard extends StatelessWidget {
+  const _CompanyCard({
+    required this.company,
+    required this.km,
+    required this.dorms,
+    required this.radiusKm,
+    required this.onOpen,
+  });
+
+  final Company company;
+  final double km;
+  final int dorms;
+  final double radiusKm;
+  final VoidCallback onOpen;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onOpen,
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(Icons.work_outline, color: theme.colorScheme.primary),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      company.name,
+                      style: theme.textTheme.titleMedium?.copyWith(
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    Text(company.field.label),
+                    if (company.address.isNotEmpty) Text(company.address),
+                    const SizedBox(height: 4),
+                    Text(
+                      '${distanceText(km)} away',
+                      style: TextStyle(
+                        color: theme.colorScheme.primary,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    Text(
+                      dormCountText(dorms, radiusKm),
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
             ],
           ),
         ),

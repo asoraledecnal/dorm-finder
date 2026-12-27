@@ -1,4 +1,4 @@
-"""Makes the search data from OpenStreetMap: assets/data/dorms.tsv and places.tsv.
+"""Makes the search data from OpenStreetMap: assets/data/dorms.tsv, places.tsv and companies.tsv.
 
 Run from the project folder:  python3 tool/fetch_places.py
 Downloads are kept in build/osm. Delete that folder to get new data.
@@ -25,6 +25,7 @@ DORM_COLUMNS = COLUMNS + (
     ',"addr:housenumber","addr:street",phone,"contact:phone","contact:mobile",website,"contact:website",'
     '"contact:facebook",access,disused,abandoned,highway,office'
 )
+COMPANY_COLUMNS = DORM_COLUMNS.replace(",highway", "")
 # Which cities and towns each place is in, by the real borders. Limiting the
 # area test to a named set (.all) keeps this quick.
 IN_CITY = (
@@ -37,6 +38,67 @@ IN_CITY = (
 NOT_A_DORM = re.compile(
     r"\b(jail|bjmp|prison|penal|barracks?|drive|driveway|road|walkway|office|admin|mess hall|monastery|convent|"
     r"quarters|parking|canteen|chapel|guard ?house|police|pnp\w*|army|navy|hospital|training|dirty kitchen|cr)\b", re.I)
+
+# The field of a company, from its office tag. Other tags are left out, such as churches, notaries and couriers.
+FIELD_OF_TAG = {
+    tag: field
+    for field, tags in {
+        "it": "it telecommunication",
+        "engineering": "engineer architect construction_company surveyor energy_supplier water_utility power_utility "
+        "utility",
+        "finance": "accountant financial insurance consulting tax_advisor employment_agency",
+        "media": "advertising_agency graphic_design newspaper cable_television",
+        "research": "research ngo foundation charity",
+        "other": "logistics coworking property_management estate_agent cooperative security travel_agent",
+    }.items()
+    for tag in tags.split()
+}
+# For offices tagged only "company" or "yes", the name decides. The first match counts.
+FIELD_OF_NAME = [
+    ("engineering", re.compile(
+        r"\b(engineer\w*|construct\w*|builders?|architect\w*|electric\w*|power|energy|water district|"
+        r"(air|building|powertech\w*) systems?)\b", re.I)),
+    ("it", re.compile(
+        r"\b(software|info ?tech|computers?|cyber|digital|data ?\w*|tele(com\w*|services|tech)|call cent(er|re)|"
+        r"technolog(y|ies)|networks|bpo)\b", re.I)),
+    ("it", re.compile(r"\b(IT|I\.T\.|ICT)(?![\w])")),
+    ("finance", re.compile(r"\b(financ\w*|accounting|insurance|lending|credit|bank\w*|capital|audit\w*)\b", re.I)),
+    ("media", re.compile(r"\b(media|broadcast\w*|advertising|printing|publishing|studios?|films?)\b", re.I)),
+]
+# Most government offices in the data are barangay halls. These names are agencies, cities and provinces.
+AGENCY = re.compile(
+    r"\b(department of|bureau of|commission|authority|administration|philippine|national|regional|provincial|"
+    r"city (government|engineer\w*|planning|treasurer\w*|accountant\w*|information|social|health)|"
+    r"DICT|DOST|DTI|DPWH|DENR|DILG|DSWD|DOLE|DOH|DAR|DA|DBM|DFA|DOTr|DOE|DOT|DepEd|TESDA|CHED|BIR|SSS|GSIS|LTO|LTFRB|"
+    r"NBI|NIA|NFA|NEDA|NTC|PSA|PRC|PEZA|PCA|BFAR|COA|CSC|COMELEC|PhilHealth|Pag-?ibig|PhilRice)\b", re.I)
+LOCAL = re.compile(
+    r"\b(barangay|brgy|bgy|sk|sangguniang|kabataan|purok|tanod|day ?care|senior citizens?|bhw|police|fire|jail|"
+    r"army|navy|scouts?|\w*drrm\w*|disaster)\b", re.I)
+# Tagged as an office, but nobody could work there as a trainee.
+NOT_A_COMPANY = re.compile(
+    r"\b(cell ?sites?|towers? site|signal tower|antenna|bts|parking|guard ?house|gate|warehouse|bodega|store ?room|"
+    r"comfort room|dormitor\w*|chapel|terminal|court|condominium|residences?|poultry|piggery|farm)\b|"
+    r"\bcellsite|^\W*\w{0,3}\d+\W*$|^[^A-Za-z]*$", re.I)
+# One person's office. The app does not list private people.
+PERSON = re.compile(r"^(atty|engr|engineer|arch|ar|dra?|mr|mrs|ms)\b\.?|\b(atty|cpa|mba|rmt|law)\b", re.I)
+
+
+def field(row):
+    """The field of a company, or an empty text to leave it out."""
+    tag, name = row["office"], row["name"]
+    if row["disused"] or row["abandoned"] or row["access"] in ("private", "no") or PERSON.search(name):
+        return ""
+    if LOCAL.search(name) or NOT_A_COMPANY.search(name):
+        return ""
+    if tag == "government":
+        return "government" if AGENCY.search(name) else ""
+    if tag in ("company", "yes"):
+        for found, words in FIELD_OF_NAME:
+            if words.search(name):
+                return found
+        return "other" if tag == "company" else ""
+    return FIELD_OF_TAG.get(tag, "")
+
 
 # Names people type that OpenStreetMap does not have: (name, city) to short names.
 # These are also shown first.
@@ -78,7 +140,7 @@ QUERIES = {
     "schools": f'[out:csv({COLUMNS})][timeout:50];{AREA}nwr["amenity"~"^(university|college)$"]["name"](area.p);out center;',
     "towns": f'[out:csv({COLUMNS},place)][timeout:50];{AREA}'
     'node["place"~"^(city|town|municipality|suburb|quarter|borough)$"]["name"](area.p);out;',
-    "offices": f'[out:csv({COLUMNS})][timeout:50];{AREA}nwr["office"]["name"](area.p);out center;',
+    "companies": f'[out:csv({COMPANY_COLUMNS})][timeout:50];{AREA}nwr["office"]["name"](area.p);out center;',
     "public": f'[out:csv({COLUMNS})][timeout:50];{AREA}('
     'nwr["amenity"~"^(hospital|courthouse|townhall)$"]["name"](area.p);'
     'nwr["shop"="mall"]["name"](area.p);nwr["railway"="station"]["name"](area.p);'
@@ -138,9 +200,11 @@ def clean(text):
 
 
 def public_name(text):
-    """Removes phone numbers that some people put in a name."""
+    """Removes phone numbers that some people put in a name, and letters that the app's font does not have."""
     text = re.sub(r"[(\[]?\+?(?:63|0)[\d ()./-]{8,}\d[)\]]?", " ", text)
-    return " ".join(text.split()).strip(" -–|/,;:")
+    text = re.sub(r"[^\u0020-\u024f\u1e00-\u1eff\u2010-\u2027\u20b1]", " ", unicodedata.normalize("NFC", text))
+    text = re.sub(r"\(\s*\)|\[\s*\]", " ", text)
+    return " ".join(text.split()).strip(" -–|/,;:·")
 
 
 def plain(text):
@@ -248,7 +312,7 @@ def main():
     public = once(rows("public"))
     add("landmark", public, town_label)
     known = {(plain(p["name"]), town_label(p)) for p in public}
-    add("work", [o for o in once(rows("offices")) if (plain(o["name"]), town_label(o)) not in known], town_label)
+    add("work", [o for o in once(rows("companies")) if (plain(o["name"]), town_label(o)) not in known], town_label)
     for key in POPULAR.keys() - used:
         print("Not found, so without its short names:", key)
 
@@ -265,7 +329,19 @@ def main():
             *[f"{v:.5f}" for v in row["at"]],
         ))
 
-    for name, lines in (("places", sorted(places)), ("dorms", sorted(dorms, key=lambda d: d[1]))):
+    companies = []
+    for row in once([r for r in rows("companies") if field(r)], near=0.1):
+        street = " ".join(filter(None, [row["addr:housenumber"], row["addr:street"]]))
+        companies.append((
+            row["@type"][0] + row["@id"], row["name"], field(row), street, town_label(row), phone(row), web_link(row),
+            *[f"{v:.5f}" for v in row["at"]],
+        ))
+
+    for name, lines in (
+        ("places", sorted(places)),
+        ("dorms", sorted(dorms, key=lambda d: d[1])),
+        ("companies", sorted(companies, key=lambda c: c[1])),
+    ):
         path = OUT / f"{name}.tsv"
         path.write_text("".join("\t".join(line) + "\n" for line in lines))
         print(f"{name}: {len(lines)} lines, {path.stat().st_size / 1000:.0f} kB")

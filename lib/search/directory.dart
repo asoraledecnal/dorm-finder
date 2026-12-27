@@ -61,15 +61,55 @@ class ListedDorm {
   String get address => [street, town].where((s) => s.isNotEmpty).join(', ');
 }
 
+enum CompanyField {
+  it('IT and telecom'),
+  engineering('Engineering'),
+  finance('Business and finance'),
+  media('Media and design'),
+  government('Government'),
+  research('Research and NGO'),
+  other('Other');
+
+  const CompanyField(this.label);
+  final String label;
+}
+
+/// A company or agency from OpenStreetMap. It may not take OJT students.
+class Company {
+  const Company({
+    required this.id,
+    required this.name,
+    required this.field,
+    this.street = '',
+    this.town = '',
+    this.phone = '',
+    this.link = '',
+    required this.point,
+  });
+
+  final String id;
+  final String name;
+  final CompanyField field;
+  final String street;
+  final String town;
+  final String phone;
+  final String link;
+  final GeoPoint point;
+
+  String get address => [street, town].where((s) => s.isNotEmpty).join(', ');
+}
+
 class Directory {
   const Directory({
     required this.dorms,
     required this.places,
+    this.companies = const [],
     required this.date,
   });
 
   final List<ListedDorm> dorms;
   final List<Place> places;
+  final List<Company> companies;
 
   /// The day the data was downloaded, such as 2026-12-27.
   final String date;
@@ -80,6 +120,7 @@ class Directory {
       from.loadString('assets/data/dorms.tsv', cache: false),
       from.loadString('assets/data/places.tsv', cache: false),
       from.loadString('assets/data/date.txt', cache: false),
+      from.loadString('assets/data/companies.tsv', cache: false),
     ]);
     return compute(_parse, texts);
   }
@@ -88,6 +129,7 @@ class Directory {
     dorms: parseDorms(texts[0]),
     places: parsePlaces(texts[1]),
     date: texts[2].trim(),
+    companies: parseCompanies(texts[3]),
   );
 }
 
@@ -132,6 +174,31 @@ List<Place> parsePlaces(String text) => [
         town: town,
         point: (lat: double.parse(lat), lon: double.parse(lon)),
         isPopular: top == '1',
+      ),
+];
+
+List<Company> parseCompanies(String text) => [
+  for (final line in text.split('\n'))
+    if (line.split('\t') case [
+      final id,
+      final name,
+      final field,
+      final street,
+      final town,
+      final phone,
+      final link,
+      final lat,
+      final lon,
+    ])
+      Company(
+        id: id,
+        name: name,
+        field: CompanyField.values.byName(field),
+        street: street,
+        town: town,
+        phone: phone,
+        link: link,
+        point: (lat: double.parse(lat), lon: double.parse(lon)),
       ),
 ];
 
@@ -280,4 +347,82 @@ List<NearbyDorm> dormsNear(
     for (final dorm in dorms) (dorm: dorm, km: distanceKm(point, dorm.point)),
   ].where((item) => item.km <= radiusKm).toList();
   return near..sort((a, b) => a.km.compareTo(b.km));
+}
+
+typedef NearbyCompany = ({Company company, double km});
+
+/// Companies within [radiusKm], nearest first. A null [field] means all.
+List<NearbyCompany> companiesNear(
+  List<Company> companies,
+  GeoPoint point,
+  double radiusKm, {
+  CompanyField? field,
+}) {
+  final near = [
+    for (final company in companies)
+      if (field == null || company.field == field)
+        (company: company, km: distanceKm(point, company.point)),
+  ].where((item) => item.km <= radiusKm).toList();
+  return near..sort((a, b) => a.km.compareTo(b.km));
+}
+
+/// What a search such as "IT company OJT in Makati" asks for.
+typedef Wish = ({bool companies, CompanyField? field, String place});
+
+const _companyWords = {
+  'company', 'companies', 'kumpanya', 'kompanya', //
+  'ojt', 'internship', 'internships', 'intern', 'interns',
+};
+const _dormWords = {'dorm', 'dorms', 'dormitory', 'boarding', 'bedspace'};
+const _nearWords = {'near', 'malapit', 'around', 'in', 'at', 'sa', 'nearby'};
+const _fillers = {
+  ..._nearWords, 'for', 'na', 'ng', 'the', 'mga', 'place', 'places', //
+  'house', 'hiring', 'find', 'hanap', 'and', 'or',
+};
+const _fieldWords = {
+  CompanyField.it: {
+    'it', 'ict', 'tech', 'software', 'computer', 'programming', //
+    'telecom', 'cybersecurity', 'networking',
+  },
+  CompanyField.engineering: {
+    'engineering', 'construction', 'architecture', 'electrical', 'civil', //
+  },
+  CompanyField.finance: {
+    'finance', 'accounting', 'accountancy', 'business', 'insurance', 'hr', //
+  },
+  CompanyField.media: {
+    'media', 'design', 'multimedia', 'advertising', 'printing', //
+  },
+  CompanyField.government: {'government', 'govt', 'gobyerno', 'agency'},
+  CompanyField.research: {'research', 'ngo'},
+};
+
+/// Null if the text is only the name of a place or dorm.
+Wish? readWish(String text) {
+  final words = plainText(text).split(' ');
+  final companies = words.any(_companyWords.contains);
+  final dorms =
+      words.any(_dormWords.contains) && words.any(_nearWords.contains);
+  if (!companies && !dorms) return null;
+  CompanyField? field;
+  final place = <String>[];
+  for (final word in words) {
+    if (_companyWords.contains(word) ||
+        _dormWords.contains(word) ||
+        _fillers.contains(word)) {
+      continue;
+    }
+    final found = companies && field == null
+        ? _fieldWords.entries
+              .where((e) => e.value.contains(word))
+              .firstOrNull
+              ?.key
+        : null;
+    if (found != null) {
+      field = found;
+    } else {
+      place.add(word);
+    }
+  }
+  return (companies: companies, field: field, place: place.join(' '));
 }

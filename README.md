@@ -1,7 +1,7 @@
-# Dorm Finder
+# Dorm & Internship Finder
 
-Find dorms near your school, OJT place or area in the Philippines, then compare their real monthly cost. For Android and
-the web. No account.
+Find companies to ask about an internship or OJT in the Philippines, find dorms near them or near your school, then compare
+the real monthly cost. For Android and the web. No account.
 
 **Website:** https://asoraledecnal.github.io/dorm-finder/  
 **Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases) for Android 7 or later ([why older phones are supported](older-android/README.md))  
@@ -9,15 +9,20 @@ the web. No account.
 
 ![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
-Status: 0.10.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
+Status: 0.11.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
 
 **Real monthly cost = rent + water + electricity + Wi-Fi + monthly fare.** The deposit is shown separately.
 
 **The dorm list has no prices yet.** It has 760 dorms and boarding houses from OpenStreetMap. Many dorms are missing, and
 entries can be old or wrong.
 
+**The company list does not say who accepts OJT students.** It has 9,031 companies and agencies, also from OpenStreetMap. Ask
+the company first.
+
 ## Features
 
+- Find companies near a place by field, such as IT, engineering or finance. You can type `IT company OJT in Makati`.
+- Open a company and find the dorms near it.
 - Search by school, workplace, city or barangay. Short names such as PUP and UPLB work. The search works offline.
 - Find dorms near you with GPS. The app reads the location only when you tap the button.
 - See the results nearest first, as a list or on a map. The map needs internet.
@@ -55,7 +60,7 @@ Test builds with 20 sample dorms, or where every save fails, are in `lib/dev/mai
        |          |
        +----------+--> repository -> SQLite on the device or in the browser
 
-The search reads two lists inside the app, made from OpenStreetMap by `tool/fetch_places.py`. The only thing loaded from the
+The search reads three lists inside the app, made from OpenStreetMap by `tool/fetch_places.py`. The only thing loaded from the
 internet is the map pictures.
 
 There is no server. Money is stored as whole centavos, so totals are exact. Deleting a dorm also deletes its costs, photos
@@ -64,7 +69,7 @@ and answers.
 | Folder | Contents |
 |---|---|
 | `lib/search/` | Search, distance and GPS |
-| `assets/data/` | The dorm and place lists, with their [licence](assets/data/README.md) |
+| `assets/data/` | The dorm, company and place lists, with their [licence](assets/data/README.md) |
 | `lib/logic/` | Input rules, cost calculation, sorting and checklist items |
 | `lib/data/` | Database tables and the repository |
 | `lib/photos/` | Photo picker and cleaning |
@@ -83,6 +88,7 @@ and answers.
 | [Design](docs/3-design.md) | Claude agents in n8n |
 | [Test plan](docs/4-test-plan.md) | Claude agents in n8n |
 | [Test results](docs/5-test-results.md) | Claude Code |
+| [Test sheet for 0.11.0](docs/6-test-sheet.md) | Claude Code |
 
 The agents ran in [this n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle). They also wrote starter code for
 adding a dorm and its cost. The rest was built with Claude Code. The project owner chose the project, approved the design
@@ -94,6 +100,7 @@ Changes from the design:
 - A fifth small table remembers which dorm an open camera belongs to, so a photo is not lost if Android closes the app.
 - The website's security policy is in `index.html`, so it works on hosts that do not allow custom headers.
 
+- The app now also finds companies for an internship or OJT (0.11.0).
 - The app now searches for dorms (0.10.0). The agents' requirements ruled that out for the first version.
 - The app now uses the internet for the map, and location for "Dorms near me".
 
@@ -105,7 +112,7 @@ Changes from the design:
 
 ## Licences
 
-The dorm and place data is © OpenStreetMap contributors, under the
+The dorm, company and place data is © OpenStreetMap contributors, under the
 [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 
 Noto Sans is under the SIL Open Font License (`assets/fonts/OFL.txt`). The app lists all package licences under **About and

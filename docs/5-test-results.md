@@ -2,6 +2,13 @@
 
 **Release decision: not ready for 1.0.0.** Tests on a real phone and with students are not done.
 
+## Version 0.11.0
+
+Checked December 27, 2026. 124 of 124 automated tests pass, and `flutter analyze` finds no problems. See the
+[test sheet](6-test-sheet.md) for each case, the defects found, and the cases to run on a phone.
+
+---
+
 ## Version 0.10.0
 
 Checked December 27, 2026. 113 of 113 automated tests pass, and `flutter analyze` finds no problems.

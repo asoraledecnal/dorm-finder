@@ -197,7 +197,7 @@ class _ListedDormScreenState extends State<ListedDormScreen> {
                   Text(
                     'From OpenStreetMap, downloaded ${widget.dataDate}. '
                     'Volunteers write it, so it can be wrong or old. '
-                    'Dorm Finder has not checked this dorm.',
+                    'This app has not checked this dorm.',
                     style: theme.textTheme.bodySmall,
                   ),
                 ],
