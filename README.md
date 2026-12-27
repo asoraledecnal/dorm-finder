@@ -9,7 +9,7 @@ the real monthly cost. For Android and the web. No account.
 
 ![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
-Status: 0.11.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
+Status: 0.12.0, a test version. Every version before 1.0.0 is a test. The automated tests pass. Tests on a real phone and with students are not done yet.
 
 **Real monthly cost = rent + water + electricity + Wi-Fi + monthly fare.** The deposit is shown separately.
 
@@ -23,6 +23,7 @@ the company first.
 
 - Find companies near a place by field, such as IT, engineering or finance. You can type `IT company OJT in Makati`.
 - Open a company and find the dorms near it.
+- Save a company, or add your own, and track it as To ask, Applied, Accepted or Rejected, with notes.
 - Search by school, workplace, city or barangay. Short names such as PUP and UPLB work. The search works offline.
 - Find dorms near you with GPS. The app reads the location only when you tap the button.
 - See the results nearest first, as a list or on a map. The map needs internet.
@@ -88,7 +89,7 @@ and answers.
 | [Design](docs/3-design.md) | Claude agents in n8n |
 | [Test plan](docs/4-test-plan.md) | Claude agents in n8n |
 | [Test results](docs/5-test-results.md) | Claude Code |
-| [Test sheet for 0.11.0](docs/6-test-sheet.md) | Claude Code |
+| [Test sheet for 0.12.0](docs/6-test-sheet.md) | Claude Code |
 
 The agents ran in [this n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle). They also wrote starter code for
 adding a dorm and its cost. The rest was built with Claude Code. The project owner chose the project, approved the design

@@ -47,4 +47,35 @@ void main() {
       ('Renamed', 'n1', 'Phone: 1'),
     );
   });
+
+  test('0.11 dorms are kept, and companies can be saved after it', () async {
+    final db = AppDatabase(
+      NativeDatabase.memory(
+        setup: (raw) => raw
+          ..execute(
+            'CREATE TABLE dorms (id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT, '
+            'name TEXT NOT NULL, travel_minutes INTEGER NULL, '
+            "notes TEXT NOT NULL DEFAULT '', "
+            "status TEXT NOT NULL DEFAULT 'newDorm', "
+            'created_at INTEGER NOT NULL DEFAULT 0, listing_id TEXT NULL)',
+          )
+          ..execute(
+            'CREATE TABLE dorm_costs (dorm_id INTEGER NOT NULL REFERENCES dorms '
+            '(id) ON DELETE CASCADE, type TEXT NOT NULL, centavos INTEGER NOT '
+            'NULL, is_included INTEGER NOT NULL DEFAULT 0, is_estimate INTEGER '
+            'NOT NULL DEFAULT 0, PRIMARY KEY (dorm_id, type))',
+          )
+          ..execute(
+            "INSERT INTO dorms (name, notes, listing_id) VALUES ('Old', 'x', 'n7')",
+          )
+          ..execute('PRAGMA user_version = 2'),
+      ),
+    );
+    addTearDown(db.close);
+    final repository = DriftDormRepository(db);
+    final old = (await repository.watchDorms().first).single;
+    expect((old.name, old.notes, old.listingId), ('Old', 'x', 'n7'));
+    await repository.addCompany('My company');
+    expect(await repository.watchCompanies().first, hasLength(1));
+  });
 }

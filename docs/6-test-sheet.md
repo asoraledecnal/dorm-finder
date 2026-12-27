@@ -1,7 +1,8 @@
-# Test sheet: version 0.11.0
+# Test sheet: version 0.12.0
 
 This follows the Testing step of the [n8n workflow](https://github.com/asoraledecnal/n8n-app-lifecycle), but no workflow and no
-paid API ran. Claude Code ran part A on December 27, 2026. A person must run part B on a real phone.
+paid API ran. Claude Code ran part A on December 27, 2026. Cases A-01 to A-13 were
+run on 0.11.0, and their automated tests again on 0.12.0. A person must run part B on a real phone.
 
 **Kind:** P = positive, N = negative, B = boundary. **Result:** Pass, Fail, Blocked, or blank if not run.
 
@@ -15,6 +16,8 @@ paid API ran. Claude Code ran part A on December 27, 2026. A person must run par
 | FR-23 | Find dorms near a company | A-07, A-08, B-04 |
 | FR-24 | Never claim that a company accepts OJT students | A-09 |
 | FR-25 | Company search works offline. The map needs internet | A-10, B-07 |
+| FR-26 | Save a company, or add one by hand | A-15, A-17, B-12, B-14 |
+| FR-27 | Track its status and notes | A-16, A-18, A-19, B-13 |
 
 ## Part A: run by Claude Code
 
@@ -35,7 +38,13 @@ paid API ran. Claude Code ran part A on December 27, 2026. A person must run par
 | A-11 | P | Open the map with 746 companies | Nearest 150 pins, and a note that says so | As expected. The pins are crowded | Browser | Pass |
 | A-12 | N | Check the data for barangay halls, cell sites and offices named after a lawyer | None | None | Automated | Pass |
 | A-13 | B | Company screens at 360 px wide, 200% text, light and dark | No overflow, readable, large enough to tap | As expected | Automated | Pass |
-| A-14 | P | Run all older tests | All pass | 124 of 124 pass, old and new | Automated | Pass |
+| A-14 | P | Run all tests | All pass | 131 of 131 pass, old and new | Automated | Pass |
+| A-15 | P | Save China Mobile from the search, then reload | It is in **Saved**, **Companies** | As expected | Browser | Pass |
+| A-16 | P | Set it to **Applied**, save the note `Sent CV`, reload | The status and note are still there | As expected | Browser | Pass |
+| A-17 | N | Add a company with no name, then with 101 characters | A clear message, and nothing is saved | As expected | Automated | Pass |
+| A-18 | N | Leave with unsaved notes | The app asks first | As expected | Automated | Pass |
+| A-19 | N | Make every save fail | A message, and the typed text stays | As expected | Automated | Pass |
+| A-20 | P | Open a database from 0.11 with a saved dorm | The dorm is still there, and a company can be saved | As expected | Automated | Pass |
 
 ### Defects found and fixed
 
@@ -48,7 +57,6 @@ paid API ran. Claude Code ran part A on December 27, 2026. A person must run par
 
 - The data does not say who accepts OJT students. Some companies may have moved or closed.
 - Many entries are small branches or government offices. The field comes from a map tag or the name, so some are wrong.
-- Companies cannot be saved yet.
 
 ## Part B: for a person, on a real phone
 
@@ -56,7 +64,7 @@ Phone: ____________  Android version: ____________  Tester: ____________  Date: 
 
 | ID | Kind | Steps and data | Expected | Actual | Result |
 |---|---|---|---|---|---|
-| B-01 | P | Install the 0.11.0 APK over the older version | It opens. Saved dorms are still there | | |
+| B-01 | P | Install the 0.12.0 APK over the older version | It opens. Saved dorms are still there | | |
 | B-02 | P | Type your course and city, such as `IT company OJT in Quezon City`. Tap the city | Companies in that field, nearest first | | |
 | B-03 | P | Tap two other fields | The list changes each time | | |
 | B-04 | P | Open a company, then tap **Find dorms near this company** | Dorms near it | | |
@@ -67,5 +75,8 @@ Phone: ____________  Android version: ____________  Tester: ____________  Date: 
 | B-09 | P | Tap **Directions** and, if shown, **Call** | The map or phone app opens | | |
 | B-10 | P | Choose 5 companies that you know | They exist, and the place is right | | |
 | B-11 | P | Scroll the list and the map for one minute | No freeze or crash | | |
+| B-12 | P | Save a company, close the app, open it again | It is in **Saved**, **Companies** | | |
+| B-13 | P | Set it to **Applied** and save a note | Both are still there after a restart of the phone | | |
+| B-14 | P | Tap **Add company** and add one you know | It is in the list | | |
 
-**Release decision:** 0.11.0 is a test version. It is not ready for 1.0.0 until part B passes.
+**Release decision:** 0.12.0 is a test version. It is not ready for 1.0.0 until part B passes.

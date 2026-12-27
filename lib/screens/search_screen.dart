@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../data/dorm_repository.dart';
 import '../logic/dorm.dart';
+import '../logic/saved_company.dart';
 import '../photos/photo_service.dart';
 import '../search/directory.dart';
 import '../search/locator.dart';
@@ -9,6 +10,7 @@ import 'about_screen.dart';
 import 'company_screen.dart';
 import 'dorm_map.dart';
 import 'listed_dorm_screen.dart';
+import 'saved_company_screen.dart';
 
 const radiusChoices = [2.0, 5.0, 10.0, 25.0];
 
@@ -28,6 +30,12 @@ const _startTowns = [
   'Davao City',
 ];
 
+/// A search that another screen asks for. A null place keeps the search as is.
+typedef SearchRequest = ({
+  bool companies,
+  ({GeoPoint point, String name})? around,
+});
+
 class SearchScreen extends StatefulWidget {
   const SearchScreen({
     super.key,
@@ -36,6 +44,8 @@ class SearchScreen extends StatefulWidget {
     required this.locator,
     required this.loadDirectory,
     required this.isShown,
+    required this.request,
+    required this.onFindDorms,
   });
 
   final DormRepository repository;
@@ -45,6 +55,8 @@ class SearchScreen extends StatefulWidget {
 
   /// False while another tab is open. The back button then works as usual.
   final bool isShown;
+  final ValueNotifier<SearchRequest?> request;
+  final FindDorms onFindDorms;
 
   @override
   State<SearchScreen> createState() => _SearchScreenState();
@@ -55,6 +67,9 @@ class _SearchScreenState extends State<SearchScreen> {
   final _focus = FocusNode();
   final _scroll = ScrollController();
   late final Stream<List<Dorm>> _saved = widget.repository.watchDorms();
+
+  late final Stream<List<SavedCompany>> _savedCompanies = widget.repository
+      .watchCompanies();
 
   Directory? _directory;
   bool _loadFailed = false;
@@ -74,11 +89,13 @@ class _SearchScreenState extends State<SearchScreen> {
   @override
   void initState() {
     super.initState();
+    widget.request.addListener(_requested);
     _load();
   }
 
   @override
   void dispose() {
+    widget.request.removeListener(_requested);
     _text.dispose();
     _focus.dispose();
     _scroll.dispose();
@@ -128,9 +145,15 @@ class _SearchScreenState extends State<SearchScreen> {
     _shown = _pageSize;
   });
 
-  void _dormsNearCompany(Company company) {
-    _switchTo(companies: false);
-    _searchAround(company.point, company.name, text: company.name);
+  void _requested() {
+    final request = widget.request.value;
+    if (request == null) return;
+    // So that the same request works again.
+    widget.request.value = null;
+    _switchTo(companies: request.companies);
+    if (request.around case final around?) {
+      _searchAround(around.point, around.name, text: around.name);
+    }
   }
 
   void _clear() {
@@ -208,16 +231,14 @@ class _SearchScreenState extends State<SearchScreen> {
     final directory = _directory!;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (page) => CompanyScreen(
+        builder: (_) => CompanyScreen(
           company: company,
           distance: '${distanceText(km)} from ${_around!.name}',
           dormCount: dormsNear(directory.dorms, company.point, _radius).length,
           radiusKm: _radius,
           dataDate: directory.date,
-          onFindDorms: () {
-            Navigator.of(page).pop();
-            _dormsNearCompany(company);
-          },
+          repository: widget.repository,
+          onFindDorms: widget.onFindDorms,
         ),
       ),
     );
@@ -757,14 +778,32 @@ class _SearchScreenState extends State<SearchScreen> {
                   'company.',
       ),
       const SizedBox(height: 4),
-      for (final (:company, :km) in found.take(_shown))
-        _CompanyCard(
-          company: company,
-          km: km,
-          dorms: dormsNear(directory.dorms, company.point, _radius).length,
-          radiusKm: _radius,
-          onOpen: () => _openCompany(company, km),
-        ),
+      StreamBuilder<List<SavedCompany>>(
+        stream: _savedCompanies,
+        builder: (context, snapshot) {
+          final saved = {
+            for (final c in snapshot.data ?? <SavedCompany>[]) c.listingId,
+          };
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              for (final (:company, :km) in found.take(_shown))
+                _CompanyCard(
+                  company: company,
+                  km: km,
+                  dorms: dormsNear(
+                    directory.dorms,
+                    company.point,
+                    _radius,
+                  ).length,
+                  radiusKm: _radius,
+                  isSaved: saved.contains(company.id),
+                  onOpen: () => _openCompany(company, km),
+                ),
+            ],
+          );
+        },
+      ),
       if (found.length > _shown) _showMore(found.length - _shown),
       const SizedBox(height: 12),
       Text(
@@ -899,6 +938,7 @@ class _CompanyCard extends StatelessWidget {
     required this.km,
     required this.dorms,
     required this.radiusKm,
+    required this.isSaved,
     required this.onOpen,
   });
 
@@ -906,6 +946,7 @@ class _CompanyCard extends StatelessWidget {
   final double km;
   final int dorms;
   final double radiusKm;
+  final bool isSaved;
   final VoidCallback onOpen;
 
   @override
@@ -949,6 +990,12 @@ class _CompanyCard extends StatelessWidget {
                   ],
                 ),
               ),
+              if (isSaved)
+                Icon(
+                  Icons.bookmark,
+                  color: theme.colorScheme.primary,
+                  semanticLabel: 'Saved',
+                ),
             ],
           ),
         ),

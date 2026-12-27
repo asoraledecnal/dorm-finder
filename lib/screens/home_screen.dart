@@ -28,6 +28,23 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int _tab = 0;
+  final _request = ValueNotifier<SearchRequest?>(null);
+
+  @override
+  void dispose() {
+    _request.dispose();
+    super.dispose();
+  }
+
+  /// Closes any open page and shows the Search tab.
+  void _search(SearchRequest request) {
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    setState(() => _tab = 0);
+    _request.value = request;
+  }
+
+  void _findDorms(GeoPoint point, String name) =>
+      _search((companies: false, around: (point: point, name: name)));
 
   @override
   Widget build(BuildContext context) {
@@ -47,11 +64,15 @@ class _HomeScreenState extends State<HomeScreen> {
               locator: widget.locator,
               loadDirectory: widget.loadDirectory,
               isShown: _tab == 0,
+              request: _request,
+              onFindDorms: _findDorms,
             ),
             CompareScreen(
               repository: widget.repository,
               photos: widget.photos,
-              onSearch: () => setState(() => _tab = 0),
+              onSearch: ({required companies}) =>
+                  _search((companies: companies, around: null)),
+              onFindDorms: _findDorms,
             ),
           ],
         ),

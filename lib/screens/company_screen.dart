@@ -1,7 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/dorm_repository.dart';
+import '../logic/saved_company.dart';
+import '../platform/web_storage.dart';
 import '../search/directory.dart';
+import 'dialogs.dart';
 import 'links.dart';
+import 'saved_company_screen.dart';
 
 /// Such as "12 dorms within 5 km".
 String dormCountText(int dorms, double radiusKm) {
@@ -14,7 +19,7 @@ String dormCountText(int dorms, double radiusKm) {
 }
 
 /// A company from the search list.
-class CompanyScreen extends StatelessWidget {
+class CompanyScreen extends StatefulWidget {
   const CompanyScreen({
     super.key,
     required this.company,
@@ -22,6 +27,7 @@ class CompanyScreen extends StatelessWidget {
     required this.dormCount,
     required this.radiusKm,
     required this.dataDate,
+    required this.repository,
     required this.onFindDorms,
   });
 
@@ -32,10 +38,43 @@ class CompanyScreen extends StatelessWidget {
   final int dormCount;
   final double radiusKm;
   final String dataDate;
-  final VoidCallback onFindDorms;
+  final DormRepository repository;
+  final FindDorms onFindDorms;
+
+  @override
+  State<CompanyScreen> createState() => _CompanyScreenState();
+}
+
+class _CompanyScreenState extends State<CompanyScreen> {
+  late final _saved = widget.repository.watchCompanies();
+  bool _saving = false;
+
+  Future<void> _save() async {
+    setState(() => _saving = true);
+    try {
+      await widget.repository.saveCompany(widget.company);
+      askToKeepData();
+      if (mounted) showMessage(context, 'Saved. Set its status in Saved.');
+    } catch (_) {
+      if (mounted) showMessage(context, 'Could not save. Try again.');
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
+  }
+
+  void _openSaved(int id) => Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      builder: (_) => SavedCompanyScreen(
+        repository: widget.repository,
+        companyId: id,
+        onFindDorms: widget.onFindDorms,
+      ),
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
+    final company = widget.company;
     final theme = Theme.of(context);
     final at = '${company.point.lat},${company.point.lon}';
     Widget line(IconData icon, String text) => Padding(
@@ -87,7 +126,7 @@ class CompanyScreen extends StatelessWidget {
                                 ? 'No address listed. Use the map.'
                                 : company.address,
                           ),
-                          line(Icons.straighten, distance),
+                          line(Icons.straighten, widget.distance),
                           line(
                             Icons.school_outlined,
                             'OJT: not known. Ask the company.',
@@ -100,16 +139,42 @@ class CompanyScreen extends StatelessWidget {
                           ),
                           line(
                             Icons.cottage_outlined,
-                            dormCountText(dormCount, radiusKm),
+                            dormCountText(widget.dormCount, widget.radiusKm),
                           ),
                         ],
                       ),
                     ),
                   ),
                   const SizedBox(height: 12),
-                  FilledButton.icon(
+                  StreamBuilder<List<SavedCompany>>(
+                    stream: _saved,
+                    builder: (context, snapshot) {
+                      final saved = snapshot.data
+                          ?.where((c) => c.listingId == company.id)
+                          .firstOrNull;
+                      if (saved != null) {
+                        return FilledButton.tonalIcon(
+                          key: const Key('open_saved_company'),
+                          onPressed: () => _openSaved(saved.id),
+                          icon: const Icon(Icons.bookmark),
+                          label: Text('Saved. Status: ${saved.status.label}'),
+                        );
+                      }
+                      return FilledButton.icon(
+                        key: const Key('save_listed_company'),
+                        onPressed: _saving || !snapshot.hasData ? null : _save,
+                        icon: const Icon(Icons.bookmark_add_outlined),
+                        label: Text(
+                          _saving ? 'Saving...' : 'Save this company',
+                        ),
+                      );
+                    },
+                  ),
+                  const SizedBox(height: 8),
+                  FilledButton.tonalIcon(
                     key: const Key('dorms_near_company'),
-                    onPressed: onFindDorms,
+                    onPressed: () =>
+                        widget.onFindDorms(company.point, company.name),
                     icon: const Icon(Icons.cottage_outlined),
                     label: const Text('Find dorms near this company'),
                   ),
@@ -143,7 +208,7 @@ class CompanyScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 16),
                   Text(
-                    'From OpenStreetMap, downloaded $dataDate. Volunteers '
+                    'From OpenStreetMap, downloaded ${widget.dataDate}. Volunteers '
                     'write it, so the company may have moved or closed. '
                     'This app has not checked it.',
                     style: theme.textTheme.bodySmall,

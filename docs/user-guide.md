@@ -16,7 +16,7 @@ incomplete. Check the Android version, then download the file again.
 **This is a test version.** It is signed with a test key. A later version signed with the final key cannot update it. You
 would have to remove the test version first, and that deletes its data.
 
-To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.11.0.apk`
+To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.12.0.apk`
 
 ## Use the website
 
@@ -50,6 +50,13 @@ visit first. Never send a deposit for a room you have not seen.
 5. Tap **Find dorms near this company**.
 
 You can also type `dorm near Accenture`.
+
+### Track your applications
+
+1. On a company page, tap **Save this company**. It starts as **To ask**.
+2. Open **Saved**, then **Companies**, and tap it. Choose **Applied**, **Accepted** or **Rejected**. It saves when you tap it.
+3. Write notes, such as the requirements and the date you applied, then tap **Save notes**.
+4. If a company is not on the list, tap **Add company** in **Saved**.
 
 **The list does not say who accepts OJT students.** Ask the company and your OJT coordinator. Never pay to get an OJT place.
 

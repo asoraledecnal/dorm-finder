@@ -2,6 +2,8 @@ import 'package:drift/drift.dart';
 
 import '../logic/dorm.dart';
 import '../logic/input_rules.dart';
+import '../logic/saved_company.dart';
+import '../search/directory.dart';
 import 'database.dart';
 
 class DormPhoto {
@@ -51,6 +53,21 @@ abstract class DormRepository {
   Future<int?> pendingPhotoDorm();
 
   Future<void> setPendingPhotoDorm(int? dormId);
+
+  /// Newest first.
+  Stream<List<SavedCompany>> watchCompanies();
+
+  /// Saves a company from the search list once. Returns its ID.
+  Future<int> saveCompany(Company company);
+
+  /// Adds a company that is not on the search list.
+  Future<int> addCompany(String name, {String address = ''});
+
+  Future<void> setCompanyStatus(int id, ApplicationStatus status);
+
+  Future<void> saveCompanyNotes(int id, String notes);
+
+  Future<void> deleteCompany(int id);
 }
 
 class DriftDormRepository implements DormRepository {
@@ -233,6 +250,85 @@ class DriftDormRepository implements DormRepository {
             .insert(PendingPhotosCompanion.insert(dormId: Value(dormId)));
       }
     });
+  }
+
+  @override
+  Stream<List<SavedCompany>> watchCompanies() {
+    final query = _db.select(_db.savedCompanies)
+      ..orderBy([(row) => OrderingTerm.desc(row.id)]);
+    return query.watch().map(
+      (rows) => [
+        for (final row in rows)
+          SavedCompany(
+            id: row.id,
+            name: row.name,
+            status: row.status,
+            listingId: row.listingId,
+            field: row.field,
+            address: row.address,
+            phone: row.phone,
+            link: row.link,
+            point: switch ((row.lat, row.lon)) {
+              (final lat?, final lon?) => (lat: lat, lon: lon),
+              _ => null,
+            },
+            notes: row.notes,
+          ),
+      ],
+    );
+  }
+
+  @override
+  Future<int> saveCompany(Company company) {
+    return _db.transaction(() async {
+      final saved = await (_db.select(
+        _db.savedCompanies,
+      )..where((row) => row.listingId.equals(company.id))).getSingleOrNull();
+      if (saved != null) return saved.id;
+      return _db
+          .into(_db.savedCompanies)
+          .insert(
+            SavedCompaniesCompanion.insert(
+              listingId: Value(company.id),
+              name: company.name,
+              field: Value(company.field),
+              address: Value(company.address),
+              phone: Value(company.phone),
+              link: Value(company.link),
+              lat: Value(company.point.lat),
+              lon: Value(company.point.lon),
+            ),
+          );
+    });
+  }
+
+  @override
+  Future<int> addCompany(String name, {String address = ''}) => _db
+      .into(_db.savedCompanies)
+      .insert(
+        SavedCompaniesCompanion.insert(name: name, address: Value(address)),
+      );
+
+  @override
+  Future<void> setCompanyStatus(int id, ApplicationStatus status) =>
+      _writeCompany(id, SavedCompaniesCompanion(status: Value(status)));
+
+  @override
+  Future<void> saveCompanyNotes(int id, String notes) =>
+      _writeCompany(id, SavedCompaniesCompanion(notes: Value(notes)));
+
+  Future<void> _writeCompany(int id, SavedCompaniesCompanion values) async {
+    final changed = await (_db.update(
+      _db.savedCompanies,
+    )..where((row) => row.id.equals(id))).write(values);
+    if (changed != 1) throw StateError('The company no longer exists.');
+  }
+
+  @override
+  Future<void> deleteCompany(int id) async {
+    await (_db.delete(
+      _db.savedCompanies,
+    )..where((row) => row.id.equals(id))).go();
   }
 
   List<Dorm> _toDorms(List<TypedResult> rows) {

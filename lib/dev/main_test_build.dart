@@ -10,6 +10,8 @@ import '../app.dart';
 import '../data/database.dart';
 import '../data/dorm_repository.dart';
 import '../logic/dorm.dart';
+import '../logic/saved_company.dart';
+import '../search/directory.dart' show Company;
 
 const _mode = String.fromEnvironment('MODE', defaultValue: 'loaded');
 
@@ -78,4 +80,15 @@ class FailingRepository extends DriftDormRepository {
   Future<void> addPhoto(int dormId, Uint8List jpeg) async => _fail();
   @override
   Future<void> deletePhoto(int photoId) async => _fail();
+  @override
+  Future<int> saveCompany(Company company) async => _fail();
+  @override
+  Future<int> addCompany(String name, {String address = ''}) async => _fail();
+  @override
+  Future<void> setCompanyStatus(int id, ApplicationStatus status) async =>
+      _fail();
+  @override
+  Future<void> saveCompanyNotes(int id, String notes) async => _fail();
+  @override
+  Future<void> deleteCompany(int id) async => _fail();
 }

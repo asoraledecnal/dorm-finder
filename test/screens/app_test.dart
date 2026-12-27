@@ -118,7 +118,7 @@ void main() {
       'does not sync',
       'Nobody receives your saved dorms',
       'It is lost if you lose the device',
-      'Delete a dorm in the app',
+      'Delete a dorm or company in the app',
       'Ask before you take photos',
       'not separately encrypted',
       'IP addresses',

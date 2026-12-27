@@ -3,6 +3,8 @@ import 'package:drift_flutter/drift_flutter.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../logic/dorm.dart';
+import '../logic/saved_company.dart';
+import '../search/directory.dart' show CompanyField;
 
 part 'database.g.dart';
 
@@ -82,20 +84,46 @@ class PendingPhotos extends Table {
   Set<Column> get primaryKey => {dormId};
 }
 
+/// Companies for an internship or OJT (version 3).
+@DataClassName('SavedCompanyRow')
+class SavedCompanies extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get listingId => text().nullable().unique()();
+  TextColumn get name => text().withLength(min: 1, max: 120)();
+  TextColumn get field => textEnum<CompanyField>().nullable()();
+  TextColumn get address => text().withDefault(const Constant(''))();
+  TextColumn get phone => text().withDefault(const Constant(''))();
+  TextColumn get link => text().withDefault(const Constant(''))();
+  RealColumn get lat => real().nullable()();
+  RealColumn get lon => real().nullable()();
+  TextColumn get status =>
+      textEnum<ApplicationStatus>().withDefault(const Constant('toAsk'))();
+  TextColumn get notes => text().withDefault(const Constant(''))();
+  DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
+}
+
 @DriftDatabase(
-  tables: [Dorms, DormCosts, ChecklistAnswers, Photos, PendingPhotos],
+  tables: [
+    Dorms,
+    DormCosts,
+    ChecklistAnswers,
+    Photos,
+    PendingPhotos,
+    SavedCompanies,
+  ],
 )
 class AppDatabase extends _$AppDatabase {
   AppDatabase(super.executor);
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onCreate: (migrator) => migrator.createAll(),
     onUpgrade: (migrator, from, to) async {
       if (from < 2) await migrator.addColumn(dorms, dorms.listingId);
+      if (from < 3) await migrator.createTable(savedCompanies);
     },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');

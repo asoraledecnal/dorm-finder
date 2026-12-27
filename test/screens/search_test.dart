@@ -466,4 +466,140 @@ void main() {
       await tester.pumpWidget(const SizedBox());
     }
   });
+
+  Future<void> openTestCompany(WidgetTester tester) async {
+    await type(tester, 'it ojt test state');
+    await tap(tester, find.text('Test State University'));
+    await tap(tester, find.text('Test Software Inc.'));
+  }
+
+  testWidgets('save a company, set its status and notes, find dorms near it', (
+    tester,
+  ) async {
+    await start(tester);
+    await openTestCompany(tester);
+    await tap(tester, key('save_listed_company'));
+    expect(find.text('Saved. Status: To ask'), findsOneWidget);
+    await tap(tester, key('open_saved_company'));
+    await tap(tester, key('company_applied'));
+    await tester.enterText(key('company_notes'), 'Sent my CV');
+    await tester.pumpAndSettle();
+
+    // Unsaved notes are not lost without a question.
+    await tap(tester, key('dorms_near_saved_company'));
+    expect(find.text('Leave without saving?'), findsOneWidget);
+    await tap(tester, find.text('Stay'));
+    await tap(tester, key('save_company_notes'));
+    expect(find.text('Notes saved.'), findsOneWidget);
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.text('Saved. Status: Applied'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(find.byIcon(Icons.bookmark).hitTestable(), findsOneWidget);
+
+    await tester.tap(find.text('Saved'));
+    await tester.pumpAndSettle();
+    await tap(tester, find.text('Companies').hitTestable());
+    expect(find.text('Status: Applied'), findsOneWidget);
+    await tap(tester, key('show_accepted'));
+    expect(find.text('No companies with this status.'), findsOneWidget);
+    await tap(tester, key('show_applied'));
+    await tap(tester, find.text('Test Software Inc.').hitTestable());
+    expect(find.text('Sent my CV'), findsOneWidget);
+    await tap(tester, key('dorms_near_saved_company'));
+    expect(
+      find.text('2 dorms within 5 km of Test Software Inc.').hitTestable(),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('add a company by hand, then delete it', (tester) async {
+    await start(tester);
+    await tester.tap(find.text('Saved'));
+    await tester.pumpAndSettle();
+    await tap(tester, find.text('Companies').hitTestable());
+    expect(find.textContaining('No saved companies yet'), findsOneWidget);
+    await tap(tester, find.text('Add company'));
+    await tap(tester, key('save_company'));
+    expect(find.text('Enter the company name.'), findsOneWidget);
+    await tester.enterText(key('company_name'), 'x' * 101);
+    await tap(tester, key('save_company'));
+    expect(find.textContaining('characters or fewer'), findsOneWidget);
+    await tester.enterText(key('company_name'), '  My Uncle Trading ');
+    await tap(tester, key('save_company'));
+    expect(find.text('My Uncle Trading'), findsOneWidget);
+    // It has no place, so nothing that needs one is offered.
+    expect(key('dorms_near_saved_company'), findsNothing);
+    expect(key('directions'), findsNothing);
+
+    await tap(tester, key('delete_company'));
+    await tap(tester, find.text('Keep'));
+    expect(find.text('My Uncle Trading'), findsOneWidget);
+    await tap(tester, key('delete_company'));
+    await tap(tester, find.text('Delete'));
+    expect(find.textContaining('No saved companies yet'), findsOneWidget);
+    await tap(tester, key('go_to_company_search'));
+    expect(
+      find.text('Find a company for your internship or OJT').hitTestable(),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('failed company saves say so and keep the text', (tester) async {
+    final id = await DriftDormRepository(database).addCompany('Kept Inc.');
+    expect(id, 1);
+    await start(tester, using: FailingRepository(database));
+    await openTestCompany(tester);
+    await tap(tester, key('save_listed_company'));
+    expect(find.text('Could not save. Try again.'), findsOneWidget);
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Saved'));
+    await tester.pumpAndSettle();
+    await tap(tester, find.text('Companies').hitTestable());
+    await tap(tester, find.text('Kept Inc.'));
+    await tap(tester, key('company_accepted'));
+    expect(tester.widget<ChoiceChip>(key('company_toAsk')).selected, isTrue);
+    await tester.enterText(key('company_notes'), 'my text');
+    await tester.pumpAndSettle();
+    await tap(tester, key('save_company_notes'));
+    expect(find.text('my text'), findsOneWidget);
+    await tap(tester, key('delete_company'));
+    await tap(tester, find.text('Delete'));
+    expect(find.text('Kept Inc.'), findsOneWidget);
+  });
+
+  testWidgets('saved companies fit 360 px at 200% text, light and dark', (
+    tester,
+  ) async {
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearAllTestValues);
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(360, 640);
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
+    await DriftDormRepository(database).saveCompany(directory.companies.first);
+    for (final mode in Brightness.values) {
+      tester.platformDispatcher.platformBrightnessTestValue = mode;
+      await start(tester);
+      await tester.tap(find.text('Saved'));
+      await tester.pumpAndSettle();
+      await tap(tester, find.text('Companies').hitTestable());
+      await expectLater(tester, meetsGuideline(textContrastGuideline));
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await tester.drag(
+        find.byType(ListView).hitTestable().first,
+        const Offset(0, -300),
+      );
+      await tester.pumpAndSettle();
+      await tap(tester, find.text('Test Software Inc.').hitTestable());
+      await expectLater(tester, meetsGuideline(textContrastGuideline));
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.pumpWidget(const SizedBox());
+    }
+  });
 }

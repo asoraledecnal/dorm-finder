@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'compare_screen.dart';
 
-const appVersion = '0.11.0';
+const appVersion = '0.12.0';
 
 /// The privacy notice and data loss warnings (FR-19).
 const aboutSections = [
@@ -31,7 +31,8 @@ const aboutSections = [
   ),
   (
     'What is stored',
-    'Dorm details, photos, notes and checklists. Location data is removed '
+    'Dorm details, photos, notes and checklists, and the companies you save '
+        'with their status and notes. Location data is removed '
         'from saved photos. Your original photos do not change. Map pictures '
         'you have seen are kept for a while so they load faster. They can '
         'show which area you looked at. Clear the app cache or browser cache '
@@ -44,7 +45,7 @@ const aboutSections = [
   ),
   (
     'Who receives it',
-    'Nobody receives your saved dorms through this app. There is no account, '
+    'Nobody receives your saved dorms and companies through this app. There is no account, '
         'no ads and no tracking. The search works on this device. The map '
         'loads its pictures from OpenStreetMap, which sees your IP address '
         'and the area shown. Links open other apps with their own rules.',
@@ -56,7 +57,7 @@ const aboutSections = [
   ),
   (
     'How to delete it',
-    'Delete a dorm in the app. To delete everything, remove the app or clear '
+    'Delete a dorm or company in the app. To delete everything, remove the app or clear '
         'the browser data for this site.',
   ),
   (
