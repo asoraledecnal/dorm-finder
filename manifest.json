@@ -1,11 +1,11 @@
 {
-  "name": "Dorm Finder",
-  "short_name": "Dorm Finder",
+  "name": "Dorm & Internship Finder",
+  "short_name": "Dorm & OJT",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#A8482C",
   "theme_color": "#A8482C",
-  "description": "Find dorms near your school or work, and compare their real monthly cost.",
+  "description": "Find dorms, and companies to ask about an internship or OJT, in the Philippines.",
   "prefer_related_applications": false,
   "icons": [
     {
