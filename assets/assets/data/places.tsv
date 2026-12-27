@@ -2415,8 +2415,8 @@ area	Guinhawa		Malolos	14.85501	120.81704
 area	Guinhawa South		Tagaytay	14.10496	120.90261	
 area	Guisad Central		Baguio	16.42236	120.58521	
 area	Guisad Surong	Guisad Sorong	Baguio	16.42101	120.58397	
-area	Guiset Norte		near San Manuel	16.06857	120.67006	
-area	Guiset Sur		near San Manuel	16.06418	120.66959	
+area	Guiset Norte		near Tayug	16.06857	120.67006	
+area	Guiset Sur		near Tayug	16.06418	120.66959	
 area	Guitnang Bayan I	Guitnang Bayan 1	San Mateo	14.69561	121.12139	
 area	Guitnang Bayan II	Guitnang Bayan 2	San Mateo	14.69765	121.12317	
 area	Guiwan		Zamboanga City	6.92901	122.09228	
@@ -3475,7 +3475,7 @@ area	Mina-utok	Minautok	Calatrava	10.68711	123.36121
 area	Minanga		near Aparri	18.35256	121.63789	
 area	Minda		Gandara	12.01225	124.81079	
 area	Mines View Park	Mines View	Baguio	16.41963	120.62746	
-area	Minien West		near Mapandan	15.97884	120.47327	
+area	Minien West		near Urdaneta	15.97884	120.47327	
 area	Mining		Angeles	15.14513	120.60285	
 area	Minuyan		Norzagaray	14.86774	121.08033	
 area	Minuyan I	Minuyan 1	San Jose del Monte	14.85080	121.07983	
@@ -6537,7 +6537,7 @@ area	Tañong		Marikina	14.63455	121.08583
 area	Tañong	Tanong	Malabon	14.65426	120.95370	
 area	Teachers' Village East		Quezon City	14.64423	121.05970	
 area	Teachers' Village West		Quezon City	14.64259	121.05665	
-area	Tebag East		near Mapandan	15.98063	120.46816	
+area	Tebag East		near Urdaneta	15.98063	120.46816	
 area	Tebag West		near Mapandan	15.98236	120.45994	
 area	Tejero		Cebu City	10.30197	123.90742	
 area	Tejero		General Trias	14.39577	120.86312	
@@ -7060,6 +7060,7 @@ landmark	842 Zone 92 Barangay Hall		Manila	14.58586	121.00121
 landmark	849 Barangay Hall		Manila	14.58454	121.00020	
 landmark	88 Square Mall		Parañaque	14.48952	120.98622	
 landmark	888 Chinatown		Bacolod	10.67335	122.94955	
+landmark	888 Industrial Park		near Taytay	14.54400	121.11200	
 landmark	8A Shopping Center		Noveleta	14.42837	120.88019	
 landmark	999 Shopping Mall		Manila	14.60551	120.97331	
 landmark	999 Shopping Mall Caloocan		Caloocan	14.65101	120.97154	
@@ -7083,6 +7084,7 @@ landmark	ACE Medical Center Dipolog		Dipolog	8.54253	123.32883
 landmark	ACE Medical Center Mandaluyong		Mandaluyong	14.59521	121.02670	
 landmark	ADDALAM BARANGAY HALL		near Jones	16.52752	121.67513	
 landmark	AFP-RSBS Industrial Park		near Taguig	14.51254	121.03465	
+landmark	ALERT Center		near Valenzuela	14.69354	120.96862	
 landmark	AMLAN HIGHLAND HOUSING		Amlan	9.45129	123.19858	
 landmark	AMOSUP Seamen's Hospital		Manila	14.58748	120.97764	
 landmark	AMS Commercial Center		near Lipa	13.94099	121.15715	
@@ -7210,6 +7212,7 @@ landmark	Agtugop Barangay Hall		Asturias	10.60034	123.77835
 landmark	Aguada Barangay Hall		Ozamiz	8.15166	123.84533	
 landmark	Aguado Barangay Hall		Trece Martires	14.25513	120.86562	
 landmark	Aguilar Town Hall		Aguilar	15.88956	120.23813	
+landmark	Aguinaldo Commercial Complex		near Dasmariñas	14.32015	120.94366	
 landmark	Aguinaldo Municipal Hall		Aguinaldo	16.97885	121.32643	
 landmark	Aguinaldo People's Hospital		near Aguinaldo	16.99145	121.30674	
 landmark	Aguipo Barangay Hall		Mabini	9.89111	124.52250	
@@ -7248,6 +7251,7 @@ landmark	Alambijud Barangay Hall		Argao	9.95193	123.51819
 landmark	Alambre Barangay Hall		Davao City	7.06084	125.47114	
 landmark	Alaminos (Laguna) Water District		Alaminos	14.06228	121.24106	
 landmark	Alaminos City Hall		Alaminos	16.15578	119.97969	
+landmark	Alaminos City Water District		Alaminos	16.16473	119.96250	
 landmark	Alaminos Doctors Hospital		Alaminos	16.13071	119.97067	
 landmark	Alaminos Town Hall		Alaminos	14.06543	121.24672	
 landmark	Alang-Alang Barangay Hall		Surigao City	9.88044	125.51729	
@@ -7353,6 +7357,7 @@ landmark	Alta Citta		Tagbilaran	9.64115	123.85517
 landmark	Alta Vista Barangay Hall		Ormoc	11.01267	124.62107	
 landmark	Altavas Municipal Hall		Altavas	11.53843	122.48769	
 landmark	Alterado General Hospital		Davao City	7.08699	125.63211	
+landmark	Altrove Business Center		near Bacoor	14.43225	120.96568	
 landmark	Alturas Talibon		Talibon	10.15291	124.32764	
 landmark	Aludaid Barangay Hall		San Juan	16.69705	120.38098	
 landmark	Aluibijid Municipal Hall		Alubijid	8.57075	124.47306	
@@ -7402,6 +7407,7 @@ landmark	Amucao Multipurpose Hall		Tarlac City	15.46575	120.68469
 landmark	Amulung Municipal Hall		near Amulung	17.83635	121.72282	
 landmark	Amunitan Barangay Hall		Gonzaga	18.32162	122.05583	
 landmark	Amuyong Baragay Hall		Alfonso	14.06678	120.85312	
+landmark	Anabu Hills Industrial Estate		Imus	14.39494	120.94377	
 landmark	Anabu I-A Barangay Hall	Anabu 1-A Barangay Hall	Imus	14.40290	120.94139	
 landmark	Anabu I-B Barangay Hall	Anabu 1-B Barangay Hall	Imus	14.39614	120.93972	
 landmark	Anabu I-C Barangay Hall	Anabu 1-C Barangay Hall	Imus	14.39672	120.94213	
@@ -7441,10 +7447,11 @@ landmark	Angas Barangay Hall		Santa Josefa	7.95643	126.02772
 landmark	Angat Municipal Hall		Angat	14.92792	121.02853	
 landmark	Angayan Norte Multipurpose Hall		Balungao	15.90189	120.69971	
 landmark	Angel Salazar Memorial General Hospital		San Jose de Buenavista	10.75365	121.94252	
+landmark	Angeles City Government Complex		near Angeles	15.16542	120.60844	
 landmark	Angeles City Hall		Angeles	15.16554	120.60802	
 landmark	Angeles Data Center		near Angeles	15.16797	120.60560	
 landmark	Angeles Health Center,Atimonan Quezon		Atimonan	13.99241	121.93915	
-landmark	Angeles Industrial Park	Holy Angel Industrial Park	near Angeles	15.11243	120.60070	
+landmark	Angeles Industrial Park	Holy Angel Industrial Park	near San Fernando	15.11243	120.60070	
 landmark	Angeles University Foundation Medical Center		Angeles	15.14506	120.59496	
 landmark	Angilan Barangay Hall		Aloguinsan	10.22118	123.57249	
 landmark	Angin Barangay Hall		near Naguilian	16.51406	120.40388	
@@ -7524,8 +7531,8 @@ landmark	Apoc-apoc Barangay Hall		near Aborlan	9.39710	118.46863
 landmark	Apokon Barangay Hall		Tagum	7.42366	125.82610	
 landmark	Apolong Barangay Hall		Valencia	9.29094	123.22954	
 landmark	Apopong Barangay Hall		General Santos	6.13117	125.13031	
-landmark	Aqua Sparkletts		near Angeles	15.11717	120.60160	
-landmark	Aquamarine Recreational Center		near Mataasnakahoy	13.92700	121.10968	
+landmark	Aqua Sparkletts		near San Fernando	15.11717	120.60160	
+landmark	Aquamarine Recreational Center		near Lipa	13.92700	121.10968	
 landmark	Ara-al Barangay Hall		La Carlota	10.41994	123.04239	
 landmark	Arab Barangay Hall		Pidigan	17.51778	120.59700	
 landmark	Araceli Municipal Hall		Araceli	10.55307	119.99046	
@@ -7580,6 +7587,7 @@ landmark	Asdum Barangay Hall		near San Vicente	14.11943	122.87036
 landmark	Aseana Powerstation		Parañaque	14.52990	120.98907	
 landmark	Asenso Misamis Occidental Medical Center	New Misamis Occidental Provincial Hospital	near Oroquieta	8.46430	123.80349	
 landmark	Asenso Misamis Occidental Recreation & Adventure Park	AMORAP	Sinacaban	8.26849	123.84771	
+landmark	Asgaic Seed Center		near Tarlac City	15.46477	120.68692	
 landmark	Asia Medic Family Hospital and Medical Center		Dasmariñas	14.29900	120.95663	
 landmark	Asia Pacific Medical Center - Iloilo	APMC Iloilo	Iloilo City	10.74392	122.54032	
 landmark	Asian Hospital and Medical Center		Muntinlupa	14.41321	121.04361	
@@ -7613,6 +7621,7 @@ landmark	Atok District Hospital		near Atok	16.62716	120.76693
 landmark	Atok Trail Barangay Hall		Baguio	16.37897	120.63035	
 landmark	Atop-atop Barangay Hall		near Madridejos	11.24169	123.75564	
 landmark	Atotes Barangay Hall		Bindoy	9.75642	123.08323	
+landmark	Atria Park District	Atria	near Iloilo City	10.70567	122.54758	
 landmark	Atulayan Norte Barangay Hall		Tuguegarao	17.63886	121.71771	
 landmark	Atuyan Barangay Hall		near Saint Bernard	10.34054	125.11690	
 landmark	Auguis Clinic & Hospital		General Santos	6.11298	125.16777	
@@ -7624,7 +7633,7 @@ landmark	Aurora Municipal Hall		Aurora	7.94889	123.58611
 landmark	Aurora Municipal Hall		near Aurora	16.99066	121.63565	
 landmark	Aurora Pacific Economic Zone and Freeport	APECO	Casiguran	16.19764	122.06660	
 landmark	Avenue Plaza		Naga	13.63230	123.19623	
-landmark	Avida Shophouse Technopark		near Carmona	14.26253	121.05318	
+landmark	Avida Shophouse Technopark		near Biñan	14.26253	121.05318	
 landmark	Avon		Lemery	13.88242	120.91669	
 landmark	Awa Barangay Hall		Prosperidad	8.64112	125.90645	
 landmark	Awa-an Barangay Hall		Ayungon	9.87390	123.14644	
@@ -7670,6 +7679,7 @@ landmark	BARANGAY HALL 70		Tacloban	11.25943	124.98868
 landmark	BARANGAY LACAB COMMUNITY CENTER		near Jones	16.54872	121.67230	
 landmark	BARANGAY PARIAN OESTE		Bauang	16.50748	120.31874	
 landmark	BDO Corporate Center		Mandaluyong	14.58591	121.05915	
+landmark	BDO Leasing Center		Quezon City	14.59141	121.06124	
 landmark	BF Homes Barangay Hall		Parañaque	14.44577	121.02714	
 landmark	BF Maternity Clinic		Las Piñas	14.44230	120.99159	
 landmark	BFAR Regional Fisheries Training Center		near Puerto Princesa	9.78518	118.73280	
@@ -7822,8 +7832,11 @@ landmark	Baguindan Barangay Hall		Tipo-Tipo	6.47279	122.13158
 landmark	Baguinge Barangay Hall		near Kiangan	16.77838	121.10690	
 landmark	Baguingin-Lanot Barangay Hall		near Leon	10.77782	122.42420	
 landmark	Baguio Center Mall	Center Mall	Baguio	16.41639	120.59636	
+landmark	Baguio City Economic Zone		near Baguio	16.37969	120.61810	
 landmark	Baguio City Hall		Baguio	16.41381	120.59135	
+landmark	Baguio Distribution Center	Coca-cola CAR Regional Sales Office	Baguio	16.42935	120.54777	
 landmark	Baguio District Hall		Davao City	7.17215	125.40380	
+landmark	Baguio Economic Philippine Zone		near Baguio	16.37914	120.61761	
 landmark	Baguio General Hospital & Medical Center		Baguio	16.40111	120.59626	
 landmark	Baguio Hall of Justice		Baguio	16.41434	120.59116	
 landmark	Baguio Medical Center		Baguio	16.40198	120.59754	
@@ -8561,7 +8574,7 @@ landmark	Bahay Pamahalaan ng Barangay Milidan		Baliguian	7.91050	122.23107
 landmark	Bahay Pamahalaan ng Barangay Miligan		Molave	8.07788	123.45863	
 landmark	Bahay Pamahalaan ng Barangay Minalulan		Maria	9.12356	123.67583	
 landmark	Bahay Pamahalaan ng Barangay Minane		Concepcion	15.31876	120.64879	
-landmark	Bahay Pamahalaan ng Barangay Minien West		near Mapandan	15.97906	120.47226	
+landmark	Bahay Pamahalaan ng Barangay Minien West		near Urdaneta	15.97906	120.47226	
 landmark	Bahay Pamahalaan ng Barangay Minsulao		Siay	7.73093	122.95143	
 landmark	Bahay Pamahalaan ng Barangay Miputak		Dipolog	8.58431	123.33819	
 landmark	Bahay Pamahalaan ng Barangay Misom		Baliangao	8.63631	123.62180	
@@ -9081,7 +9094,7 @@ landmark	Bahay Pamahalaan ng Barangay Taytay		Getafe	10.14007	124.16646
 landmark	Bahay Pamahalaan ng Barangay Taytay		Loboc	9.62779	124.03506	
 landmark	Bahay Pamahalaan ng Barangay Tayud		Consolacion	10.36240	123.98250	
 landmark	Bahay Pamahalaan ng Barangay Tañong		Malabon	14.65427	120.95361	
-landmark	Bahay Pamahalaan ng Barangay Tebag East		near Mapandan	15.98026	120.46805	
+landmark	Bahay Pamahalaan ng Barangay Tebag East		near Urdaneta	15.98026	120.46805	
 landmark	Bahay Pamahalaan ng Barangay Tejero		Jagna	9.65603	124.37156	
 landmark	Bahay Pamahalaan ng Barangay Telaje		Tandag	9.07257	126.19218	
 landmark	Bahay Pamahalaan ng Barangay Teniente Benito		Tubungan	10.76672	122.31932	
@@ -9306,6 +9319,7 @@ landmark	Balet Barangay Hall		Samal	7.16535	125.75446
 landmark	Balete Barangay Hall		Batangas City	13.82885	121.06533	
 landmark	Balete Barangay Hall		Bayabas	8.96901	126.28326	
 landmark	Balete Municipal Hall		Balete	14.01887	121.09426	
+landmark	Balete New Town Hall Complex		near Balete	11.55588	122.38006	
 landmark	Baleyadaan Barangay Hall		Alaminos	16.19278	119.98430	
 landmark	Balibadon Barangay Hall		near Tandag	9.14435	126.17191	
 landmark	Balibago Barangay Hall		Angeles	15.16618	120.59082	
@@ -9340,6 +9354,7 @@ landmark	Baliwag Barangay Hall		Magallanes	14.14561	120.79049
 landmark	Baliwag City Hall Annex Building A		Baliwag	14.95956	120.89962	
 landmark	Baliwag City Hall Annex Building B		Baliwag	14.95939	120.89988	
 landmark	Baliwag City Trial Court		Baliwag	14.95836	120.89064	
+landmark	Baliwag Government Complex		near Baliwag	14.95786	120.88991	
 landmark	Baliwag Malasakit Center		Baliwag	14.95755	120.89055	
 landmark	Baliwag Pasalubong Center		near Baliwag	14.95856	120.89000	
 landmark	Baliwagan Barangay Hall		Balingasag	8.71915	124.78446	
@@ -9442,6 +9457,7 @@ landmark	Bangcusay Barangay Hall		San Fernando	16.64443	120.33039
 landmark	Bangkal Barangay Hall		Makati	14.54690	121.01199	
 landmark	Bangkal FERDS		Makati	14.54064	121.01193	
 landmark	Bangkilingan Barangay Hall		Tabaco	13.35801	123.71885	
+landmark	Bangko Sentral ng Pilipinas Security Plant Complex		Quezon City	14.64288	121.04599	
 landmark	Bangkusay Barangay Hall		Paete	14.36460	121.48245	
 landmark	Bangon Bangon Barangay Hall		Sigma	11.41232	122.68422	
 landmark	Bangon Barangay Hall		near Palapag	12.51242	125.14023	
@@ -10204,7 +10220,7 @@ landmark	Bataraza Municipal Hall		near Bataraza	8.67207	117.62936
 landmark	Batasan		Quezon City	14.68512	121.08631	
 landmark	Batasan Barangay Hall		Arayat	15.14845	120.79119	
 landmark	Batasan Barangay Hall		Makilala	6.94261	125.15580	
-landmark	Batasang Pambansa Complex		near San Mateo	14.69339	121.09453	
+landmark	Batasang Pambansa Complex		near Quezon City	14.69339	121.09453	
 landmark	Bateria Barangay Hall		Daanbantayan	11.14086	124.02667	
 landmark	Batia Barangay Hall		Bocaue	14.83044	120.94452	
 landmark	Batingan Barangay Hall		Binangonan	14.47211	121.19659	
@@ -10430,7 +10446,7 @@ landmark	Bitoon Barangay Hall		Hinatuan	8.38087	126.31272
 landmark	Bitu Barangay Hall		near Hingyon	16.85033	121.10139	
 landmark	Biwas Barangay Hall		Tanza	14.39890	120.85545	
 landmark	Biñan Barangay Hall		Biñan	14.26247	121.05266	
-landmark	Biñan City Government Complex		near Carmona	14.31447	121.07915	
+landmark	Biñan City Government Complex		near Biñan	14.31447	121.07915	
 landmark	Biñan City Hall		Biñan	14.31497	121.07961	
 landmark	Biñang 1st Barangay Hall		Bocaue	14.79420	120.93067	
 landmark	Biñang 2nd Barangay Hall		Bocaue	14.79595	120.92978	
@@ -10520,7 +10536,7 @@ landmark	Bongtud Barangay Hall		Tandag City	9.08244	126.19625
 landmark	Boni		Mandaluyong	14.57377	121.04819	
 landmark	Bonifacio Barangay Hall		San Fernando	13.56249	123.14024	
 landmark	Bonifacio Brgy Hall		Cabanatuan	15.48731	120.95783	
-landmark	Bonifacio District — Faustina Center		near Mandaue	10.32680	123.91788	
+landmark	Bonifacio District — Faustina Center		near Cebu City	10.32680	123.91788	
 landmark	Bonifacio Global City		Taguig	14.54945	121.05460	
 landmark	Bonifacio High Street Central	BHS Central; East Super Block	Taguig	14.55123	121.04870	
 landmark	Bonifacio Municipal Hall		Bonifacio	8.05269	123.61395	
@@ -10533,6 +10549,7 @@ landmark	Bontoc Municipal Hall		near Bontoc	10.35430	124.97028
 landmark	Bontuyan Medical Clinic & Hospital		Polomolok	6.22067	125.06417	
 landmark	Bonuan Binloc Barangay Hall		Dagupan	16.10066	120.37984	
 landmark	Bool Barangay Hall		Tagbilaran	9.62860	123.87937	
+landmark	Boomtown Industrial Park		near Bocaue	14.81838	120.94183	
 landmark	Booy Barangay Hall		Tagbilaran	9.66107	123.84762	
 landmark	Borabod Barangay Hall		near Daet	14.12885	122.96573	
 landmark	Borac Barangay Hall		Coron	12.05458	120.29272	
@@ -10584,6 +10601,7 @@ landmark	Brgy. San Vicente Multi-Purpose Building		Santa Rita	14.99830	120.61566
 landmark	Brgy.Hall of B		New Bataan	7.57122	126.06046	
 landmark	Brgy.Poblacion.7 Town Hall		near Lawa-an	11.13971	125.30148	
 landmark	Brick Barn		Biñan	14.29596	121.08211	
+landmark	Bridgetowne Business Park		near Quezon City	14.59252	121.08126	
 landmark	Britania Barangay Hall		near San Agustin	8.70110	126.20699	
 landmark	Brokenshire Hospital		Davao City	7.07446	125.59718	
 landmark	Brooke's Point Municipal Hall		near Brooke's Point	8.77426	117.83893	
@@ -11240,7 +11258,7 @@ landmark	Buyon Barangay Hall		near Bacarra	18.23694	120.61417
 landmark	C&B Circle Mall		Marikina	14.64997	121.11625	
 landmark	C&H Medical & Surgical Cliinic		Alaminos	16.15880	119.97628	
 landmark	C-3 Road		Caloocan	14.64459	120.97629	
-landmark	C-nergy International Leisure and Convetion Center		near Amadeo	14.16591	120.97457	
+landmark	C-nergy International Leisure and Convetion Center		near Silang	14.16591	120.97457	
 landmark	C. F. Kilgore Complex		Quezon City	14.61620	121.04028	
 landmark	C. Verzosa Barangay Hall		Baggao	17.99435	121.93506	
 landmark	C.P. Reyes Hospital		Tanauan	14.08448	121.14948	
@@ -11249,9 +11267,10 @@ landmark	C3 City Commercial Center		Pagadian City	7.82327	123.43851
 landmark	CAA - BF International Barangay Hall		Las Piñas	14.45752	120.99479	
 landmark	CANIOGAN BARANGAY HALL		Pasig	14.57209	121.08053	
 landmark	CARAGA Regional Hospital		Surigao City	9.78438	125.48993	
-landmark	CATRASCO Complex		near Trece Martires	14.29209	120.90640	
+landmark	CATRASCO Complex		near General Trias	14.29209	120.90640	
 landmark	CB Dialysis Center		Malabon	14.66027	120.95133	
 landmark	CB Mall		Urdaneta	15.97100	120.57097	
+landmark	CCP Complex		near Pasay	14.55482	120.98350	
 landmark	CEM Medical Specialist Hospital		M'lang	6.94552	124.88775	
 landmark	CGEA Station Hospital		Quezon City	14.61239	121.06412	
 landmark	CK Square		Cainta	14.58392	121.12419	
@@ -11400,7 +11419,7 @@ landmark	Cagayan Provincial Capitol	Cagayan Provincial Capitol Building	Tuguegar
 landmark	Cagayan Town Center		near Cagayan de Oro	8.48309	124.65116	
 landmark	Cagayan United Doctors Medical Center	CUDMC	Tuguegarao	17.62429	121.72144	
 landmark	Cagayan Valley Medical Center		Tuguegarao	17.65658	121.74712	
-landmark	Cagayan Valley Regional Government Center		near Peñablanca	17.65451	121.75054	
+landmark	Cagayan Valley Regional Government Center		near Tuguegarao	17.65451	121.75054	
 landmark	Cagayan Valley Sanitarium Hospital	Adventist Hospital	Santiago	16.69652	121.56665	
 landmark	Cagayan de Oro City Hall	CdO City Hall	Cagayan de Oro	8.47694	124.64133	
 landmark	Cagayan de Oro City Hospital		Cagayan de Oro	8.48285	124.72769	
@@ -11434,7 +11453,7 @@ landmark	Cainta Municipal Hospital Annex	Metro Rizal Doctors Hospital	Cainta	14.
 landmark	Cairojan Barangay Hall		near Passi	11.14444	122.60244	
 landmark	Cajel Barangay Hall		Borbon	10.82532	123.97464	
 landmark	Cajidiocan Municipal Hall		Cajidiocan	12.36846	122.68617	
-landmark	Cal-Litang Multipurpose Hall		near Balungao	15.94339	120.65906	
+landmark	Cal-Litang Multipurpose Hall		near Rosales	15.94339	120.65906	
 landmark	Calaanan Barangay Hall		Bongabon	15.65977	121.22734	
 landmark	Calabanga Municipal Hall		Calabanga	13.70849	123.21469	
 landmark	Calabarzon Regional Government Center		Calamba	14.22318	121.12692	
@@ -11499,7 +11518,7 @@ landmark	Calbayog District Hospital		Calbayog	12.06846	124.59904
 landmark	Calbayog Sanitarium & Hospital	Seventh Day Adventist Sanitarium Hospital	Calbayog	12.06824	124.56620	
 landmark	Calbiga Municipal Hall		near Calbiga	11.62506	125.01922	
 landmark	Caleb Apparel Corporation		Taytay	14.58136	121.14814	
-landmark	Calepaan Barangay Hall		near Binalonan	16.01481	120.61681	
+landmark	Calepaan Barangay Hall		near Urdaneta	16.01481	120.61681	
 landmark	Caleriohan Barangay Hall		Dalaguete	9.76746	123.43295	
 landmark	Calero Barangay Hall		Liloan	10.36332	123.99890	
 landmark	Calibutbut Barangay Hall		Bacolor	15.11623	120.60234	
@@ -11903,6 +11922,7 @@ landmark	Catmon Multi-Purpose Hall		Malabon	14.67103	120.96059
 landmark	Catmondaan Barangay Hall		Catmon	10.68650	124.01516	
 landmark	Cattubo Barangay Hall		Atok	16.65336	120.76793	
 landmark	Catubig District Hospital		near Catubig	12.40814	125.05267	
+landmark	Catubig Municipal Government Complex		near Catubig	12.40839	125.05291	
 landmark	Catubig Municipal Hall		near Catubig	12.40841	125.05323	
 landmark	Catulinan Barangay Hall		Baliwag	14.96417	120.87661	
 landmark	Catumbalon Barangay Hall		Valencia	7.84842	125.10229	
@@ -11921,14 +11941,17 @@ landmark	Cavite Biofuels Ecozone		near Magallanes	14.14559	120.76976
 landmark	Cavite Center for Mental Health		Trece Martires	14.27715	120.86908	
 landmark	Cavite City Hall		Cavite City	14.48330	120.90884	
 landmark	Cavite City Hall of Justice		Cavite City	14.48308	120.90934	
+landmark	Cavite Civic Center		near Imus	14.42875	120.94668	
 landmark	Cavite Command Center		near Trece Martires	14.28335	120.86305	
 landmark	Cavite Doctor's Medical Center		General Trias	14.29281	120.92863	
 landmark	Cavite East Asia Medical Center	CEAMC; SAMC	Bacoor	14.40584	120.97698	
-landmark	Cavite Light Industrial Park		near General Mariano Alvarez	14.25823	121.01305	
+landmark	Cavite Economic Zone	Cavite Export Processing Zone; Cavite Export Processing Zone Area; Export Processing Zone Authority; CEPZ; CEPZA; CEZ	near Rosario	14.41129	120.87028	
+landmark	Cavite Light Industrial Park		near Silang	14.25823	121.01305	
 landmark	Cavite Medical Center		Cavite City	14.46337	120.88188	
 landmark	Cavite Municipal Hospital		Maragondon	14.27722	120.73370	
 landmark	Cavite Naval Hospital		Cavite City	14.48313	120.91447	
 landmark	Cavite Provincial Capitol		Trece Martires	14.28600	120.85439	
+landmark	Cavite Technopark		near Naic	14.32434	120.79574	
 landmark	Cavite West Barangay Hall		Palo	11.15995	124.98661	
 landmark	Caw-oy Barangay Hall		Lapu-Lapu	10.27678	124.07208	
 landmark	Cawa-Cawa Barangay Hall		Dapitan	8.66221	123.42476	
@@ -11953,6 +11976,8 @@ landmark	Cebu City Hall		Cebu City	10.29294	123.90157
 landmark	Cebu City Hall of Justice		Cebu City	10.30697	123.91794	
 landmark	Cebu City Medical Center		Cebu City	10.29742	123.89151	
 landmark	Cebu Doctors' University Hospital		Cebu City	10.31405	123.89222	
+landmark	Cebu I.T. Park	Cebu IT Park	near Cebu City	10.33097	123.90730	
+landmark	Cebu Light Industrial Park		near Lapu-Lapu	10.28873	123.95985	
 landmark	Cebu Maternity Hospital	Cebu Puericulture Center and Maternity Hospital	Cebu City	10.30875	123.89233	
 landmark	Cebu Provincial Capitol Building		Cebu City	10.31688	123.89064	
 landmark	Cebu Provincial Hospital - Bogo City		near Bogo	11.04679	123.99398	
@@ -11966,14 +11991,16 @@ landmark	Centeno Medical Specialist Hospital		Bansalan	6.78053	125.21650
 landmark	Center Line Engineering		Parañaque	14.48005	120.99622	
 landmark	Center Point Plaza		Davao City	7.05884	125.56933	
 landmark	Center for Development for Culture, Heritage and the Arts		near Loon	9.79737	123.79641	
+landmark	Center for Health & Development		near Mandaluyong	14.58537	121.03569	
 landmark	Center for Health Development Western Visayas		Iloilo City	10.71991	122.54193	
 landmark	Center for International Trade Expositions and Missions		near Pasay	14.54909	120.98971	
 landmark	Centerpoint Mall		Morong	14.51497	121.23968	
-landmark	Centerra Inc		near San Simon	15.01005	120.74807	
+landmark	Centerra Inc		near Minalin	15.01005	120.74807	
 landmark	Central Barangay Hall		Ajuy	11.19882	123.02351	
 landmark	Central Barangay Hall		near San Francisco	10.05940	125.15916	
 landmark	Central Bicutan Barangay Hall		Taguig	14.49204	121.05403	
 landmark	Central Bloc		Cebu City	10.33057	123.90682	
+landmark	Central Business Park		near Pasig	14.59881	121.09302	
 landmark	Central Diliman Barangay Hall		Quezon City	14.64257	121.05004	
 landmark	Central East No. 1 Multipurpose Hall		Bangar	16.89191	120.42443	
 landmark	Central East No. 2 Barangay Hall		Bangar	16.89448	120.42594	
@@ -12002,6 +12029,7 @@ landmark	Centro Mall		Oroquieta	8.48543	123.80821
 landmark	Centro Medico De Santisimo Rosario Inc.		Balanga	14.67282	120.52484	
 landmark	Centro Plex		Bacolod	10.66830	122.94814	
 landmark	Century City Mall		Makati	14.56568	121.02776	
+landmark	Century Commercial Complex		Dasmariñas	14.33460	120.98654	
 landmark	Century Park Hotel		Manila	14.56133	120.99096	
 landmark	Cervantes Municipal Hall		Cervantes	16.99003	120.73530	
 landmark	Chardy's Grill		Valencia	7.90543	125.09495	
@@ -12013,6 +12041,7 @@ landmark	Children's Developmental and Intervention Center of Lipa, inc.		Lipa	13
 landmark	Chimes		Davao City	7.07651	125.61914	
 landmark	China Town Center		Puerto Princesa	9.74187	118.73638	
 landmark	Chinese General Hospital and Medical Center	CGHMC; CGH	Manila	14.62606	120.98790	
+landmark	Chocolate Hills Complex		Carmen	9.79880	124.16744	
 landmark	Choice Market Ortigas		Pasig	14.59032	121.09581	
 landmark	Chong Hua Hospital		Cebu City	10.31005	123.89120	
 landmark	Chong Hua Hospital Mandaue		Mandaue	10.32277	123.93163	
@@ -12111,6 +12140,7 @@ landmark	Citymedic Hospital		Santa Rosa	14.31631	121.10786
 landmark	Cityplace Square		Manila	14.60417	120.97273	
 landmark	Ciudad Medical de Zamboanga		Zamboanga City	6.91506	122.07688	
 landmark	Clarin Municipal Hall		Clarin	9.96277	124.02397	
+landmark	Clark Center		near Mabalacat	15.17770	120.52658	
 landmark	Clark Cityfront Mall		Angeles	15.16593	120.57827	
 landmark	Clark Square Mall		Mabalacat	15.18506	120.54344	
 landmark	Clark Water District		near Mabalacat	15.17898	120.51344	
@@ -12127,16 +12157,18 @@ landmark	Clinica Henson		Angeles	15.15109	120.59235
 landmark	Clinica Isaguirre		Davao City	7.19222	125.45534	
 landmark	Clinica Ozaraga Doctors Hospital		Bonifacio	8.04904	123.61987	
 landmark	Coast Guard District Southern Tagalog		near Batangas City	13.75683	121.04283	
+landmark	Coastal Resources and Ecoutourism Research, Development and Extension Center		Minglanilla	10.32216	123.77572	
 landmark	Cobo Multipurpose Hall		Tabaco	13.35093	123.72772	
 landmark	Coca Cola Beverages Philippines Butuan Distribution Center		near Butuan	8.98148	125.60760	
-landmark	Coca-Cola Antipolo Distrbution Center		near Marikina	14.63450	121.11255	
+landmark	Coca-Cola Antipolo Distrbution Center		near Cainta	14.63450	121.11255	
+landmark	Coca-Cola Bagumbayan Distribution Center		near Quezon City	14.60615	121.08502	
 landmark	Coca-Cola Beverages Philippines Inc. - Urdaneta Distribution Center		near Villasis	15.93727	120.58169	
 landmark	Coca-Cola Beverages Philippines Inc. Batangas Distribution Center		near Batangas City	13.77616	121.06699	
 landmark	Coca-Cola Cebu City Distribution Center		near Cebu City	10.30612	123.88000	
 landmark	Coca-Cola Philippines Lucena Distribution Center	Coca-Cola Philippines Lucena Warehouse	near Lucena	13.90503	121.57775	
 landmark	Coca-Cola Roosevelt Distribution Center		near Quezon City	14.64947	121.01855	
 landmark	Coco Mall		Cebu City	10.31286	123.89247	
-landmark	Cocochem Agro Industrial Park		near San Pascual	13.77885	121.01529	
+landmark	Cocochem Agro Industrial Park		near Bauan	13.77885	121.01529	
 landmark	Cogon Barangay Hall		Bogo	11.04550	124.00198	
 landmark	Cogon Barangay Hall		Carigara	11.25794	124.73654	
 landmark	Cogon Barangay Hall		Compostela	10.45654	124.00922	
@@ -12200,6 +12232,7 @@ landmark	Concepcion Municipal Hall		Concepcion	12.91346	121.72050
 landmark	Concepcion Palasan Barangay Hall		Sariaya	13.92167	121.46236	
 landmark	Concepcion Pequeña Barangay Hall		Naga	13.62002	123.20387	
 landmark	Concepcion Uno Barangay Hall		Marikina	14.65317	121.10451	
+landmark	Concepcion Water District Pumping Station #17		near Concepcion	15.28196	120.64338	
 landmark	Concordia Barangay Hall		Bolinao	16.38937	119.89062	
 landmark	Conde Itaas Barangay Hall		Batangas City	13.72428	121.12513	
 landmark	Conde Labac Barangay Hall		Batangas City	13.73394	121.11028	
@@ -12209,6 +12242,7 @@ landmark	Congressman Natalio Castillo Memorial Hospital		Loon	9.81636	123.80046
 landmark	Congressman Simeon G. Toribio Memorial Hospital	Carmen Hospital	near Carmen	9.82019	124.19410	
 landmark	Conner District Hospital		Conner	17.80073	121.32245	
 landmark	Conner Municipal Hall		Conner	17.79570	121.32248	
+landmark	Conrado Commercial Complex		near Bacoor	14.45515	120.95732	
 landmark	Conrado Estrella Regional Medical Center and Trauma Center		Rosales	15.91050	120.64273	
 landmark	Consolacion Barangay Hall		Panabo	7.31758	125.55411	
 landmark	Consolacion Community Doctors Inc. CCDI		Consolacion	10.37785	123.96325	
@@ -12270,6 +12304,7 @@ landmark	Crossing Magallon Barangay Hall		Moises Padilla	10.26272	123.01169
 landmark	Crossing Palkan Barangay Hall		Polomolok	6.26906	125.01072	
 landmark	Crossing Pulupandan Barangay Hall		Pulupandan	10.50599	122.82694	
 landmark	Crossing Rubber Barangay Hall		Tupi	6.36425	124.92019	
+landmark	Crossroad Park		near Quezon City	14.67923	121.01962	
 landmark	Crossroads		Taguig	14.55372	121.05102	
 landmark	Crossroads Treatment and Rehabilitation Center		Taytay	14.54807	121.13270	
 landmark	Crosstown Mall		Santa Rosa	14.27662	121.08239	
@@ -12322,15 +12357,19 @@ landmark	Cuyapo Infirmary		Cuyapo	15.77912	120.66304
 landmark	Cuyapo Town Hall		Cuyapo	15.77877	120.66399	
 landmark	Cuyo District Hospital		Cuyo	10.85544	121.01085	
 landmark	Cyber and Fashion Mall	Cybermall; Cyber & Fashion Mall	Quezon City	14.60776	121.08035	
+landmark	Cyperpark	Araneta City Cyberpark	near Quezon City	14.61865	121.05423	
 landmark	D' Leonor Inland Resort and Adventure Park		Davao City	7.15012	125.62374	
 landmark	D'Mall		Malay	11.96304	121.92618	
 landmark	D'Spot Rail Park		near Cauayan	16.94970	121.75596	
-landmark	D. O. Plaza Government Complex		near San Francisco	8.55207	125.94423	
+landmark	D. O. Plaza Government Complex		near Prosperidad	8.55207	125.94423	
+landmark	DASCA Automotive Inspection Center		Dasmariñas	14.34072	120.93807	
 landmark	DCLA		Davao City	7.07379	125.62368	
 landmark	DCLA Mall		Davao City	7.01306	125.49695	
 landmark	DD Meridian Park	DoubleDragon Meridian Park	Pasay	14.53573	120.99071	
+landmark	DENR-NCR National Ecology Center		Quezon City	14.64479	121.04669	
 landmark	DIPANGIT BARANGAY HALL		near Jones	16.56735	121.68324	
 landmark	DISIMPIT COMMUNITY CENTER		near Jones	16.55357	121.71984	
+landmark	DITO Data Center		near Mabalacat	15.17512	120.57740	
 landmark	DITO Data Center		near San Fernando	16.60098	120.31266	
 landmark	DOH Treatment and Rehabilitation Center		Tagaytay	14.10189	120.93999	
 landmark	DPS Compound Barangay Hall		Baguio	16.40517	120.60412	
@@ -12342,9 +12381,11 @@ landmark	DPWH Abra District Engineering Office		Bangued	17.60069	120.62378
 landmark	DPWH Apayao 1st District Engineering Office		Conner	17.79473	121.32531	
 landmark	DPWH Batangas 1st District Engineering Office		Batangas City	13.77199	121.06078	
 landmark	DPWH Batangas 2nd District Engineering Office		Batangas City	13.77159	121.06140	
+landmark	DPWH Batangas 3rd District Engineering Office		Tanauan	14.09015	121.14501	
 landmark	DPWH Benguet 2nd District Engineering Office		near Atok	16.69220	120.77608	
 landmark	DPWH Bohol 1st District Engineering Office		Tagbilaran	9.66269	123.87084	
 landmark	DPWH Butuan City District Engineering Office		near Butuan	8.95066	125.53042	
+landmark	DPWH Camarines Norte, District Engineering Office	DPWH Camarines Norte DEO	near Daet	14.10464	122.95574	
 landmark	DPWH Cavite 3rd District Engineering Office	DPWH 3rd DEO	Carmona	14.29572	121.04874	
 landmark	DPWH Cavite I District Engineering Office		Trece Martires	14.30104	120.86479	
 landmark	DPWH District Engineer		Mamburao	13.21450	120.60210	
@@ -12354,12 +12395,15 @@ landmark	DPWH Ilocos Norte 2nd District Engineering Office	DPWH Ilocos Norte 2nd
 landmark	DPWH Ilocos Sur 1st District Engineering Office	DPWH Ilocos Sur 1st DEO	Bantay	17.57913	120.38582	
 landmark	DPWH Laguna 3rd District Engineering Office	DPWH San Pablo	near San Pablo	14.08183	121.31428	
 landmark	DPWH Leyte 1st District Engineering Office		Palo	11.18735	125.00404	
+landmark	DPWH Metro Manila 1st Engineering District Office		Pasig	14.59162	121.09101	
+landmark	DPWH Mountain Province 2nd District		near Natonin	17.15038	121.31899	
 landmark	DPWH Negros Occidental 4th District Engineering Office		Bago	10.51651	122.83598	
 landmark	DPWH Northern Samar 1st District Engineering Office		Catarman	12.48672	124.63756	
 landmark	DPWH Nueva Ecija 2nd District Engineering Office		Cabanatuan	15.49242	120.99294	
 landmark	DPWH Quezon City 2nd District Engineering Office		Quezon City	14.63505	121.04426	
 landmark	DPWH Romblon District Engineering Office		Odiongan	12.40051	121.98247	
 landmark	DPWH Samar 1st District Engineering Office	DPWH Samar 1st District	Calbayog	12.07092	124.55579	
+landmark	DPWH Samar 2nd District Engineering Office	DPWH Samar 2nd District	Catbalogan	11.77229	124.88736	
 landmark	DPWH Second Isabela Engineering District Office		near Roxas	17.08794	121.61558	
 landmark	DPWH Tarlac 1st District Engineering Office		Gerona	15.56071	120.60342	
 landmark	DREAM Broadcast Center		Clark Freeport	15.19138	120.57632	
@@ -12399,9 +12443,10 @@ landmark	Dahican Barangay Hall		Carrascal	9.44523	125.94011
 landmark	Dahican Barangay Hall		Catanauan	13.61465	122.28176	
 landmark	Dahican Barangay Hall		Mati	6.94610	126.26112	
 landmark	Dahile Barangay Hall		Mabinay	9.80446	122.92588	
-landmark	Daiichi Industrial Park		near General Mariano Alvarez	14.26675	121.00023	
+landmark	Daiichi Industrial Park		near Silang	14.26675	121.00023	
 landmark	Daine I Barangay Hall	Daine 1 Barangay Hall	Indang	14.18790	120.84484	
 landmark	Dajay Barangay Hall		Surallah	6.39171	124.71266	
+landmark	Dakak Park and Beach Resort		Dapitan City	8.69405	123.39406	
 landmark	Dakila Barangay Hall		Malolos	14.85065	120.83609	
 landmark	Dakit Barangay Hall		Barili	10.11425	123.55419	
 landmark	Dakit Barangay Hall		Bogo	11.02758	124.00350	
@@ -12488,7 +12533,9 @@ landmark	Darong Barangay Hall		Santa Cruz	6.93899	125.47228
 landmark	Dasmariñas City Hall		Dasmariñas	14.32660	120.93639	
 landmark	Dasmariñas City Hall of Justice		Dasmariñas	14.32347	120.96176	
 landmark	Dasmariñas City Medical Center		Dasmariñas	14.35297	120.98180	
+landmark	Dasmariñas Commercial Complex		near Dasmariñas	14.30191	120.95265	
 landmark	Dasmariñas Mega Isolation Facility		Dasmariñas	14.25169	120.94746	
+landmark	Dasmariñas Techno Park		near General Mariano Alvarez	14.29121	120.99527	
 landmark	Dasmariñas Village Pavilion		Makati	14.53729	121.03038	
 landmark	Dasol Community Hospital	Col. Domingo A. Valdez Memorial Hospital	Dasol	16.00652	119.87435	
 landmark	Datagan Barangay Hall		Pagadian City	7.89263	123.41269	
@@ -12515,9 +12562,11 @@ landmark	Dau Barangay Hall		Mabalacat	15.17457	120.58598
 landmark	Dauin Town Hall		Dauin	9.18938	123.26627	
 landmark	Dauis Municipal Hall		Dauis	9.62356	123.85628	
 landmark	Davao Airport View Complex		Davao City	7.12994	125.63871	
+landmark	Davao City Fish Port Complex		Davao City	7.00444	125.50643	
 landmark	Davao City Public Safety Command Center		Davao City	7.05708	125.59921	
 landmark	Davao City Water District		Davao City	7.06033	125.59091	
 landmark	Davao City Water District		Davao City	7.07407	125.54399	
+landmark	Davao City Water District	DCWD	Davao City	7.09970	125.62452	
 landmark	Davao Del Sur Provincial Capitol		Digos	6.76619	125.30668	
 landmark	Davao Doctors Hospital	DDH	Davao City	7.07046	125.60384	
 landmark	Davao Komon Commercial Center		Davao City	7.19269	125.64794	
@@ -12772,7 +12821,7 @@ landmark	Don Jose Barangay Hall		Santa Rosa	14.25637	121.06592
 landmark	Don Jose S. Monfort Medical Center		Barotac Nuevo	10.89717	122.69622	
 landmark	Don Juan II Business Center		near Lipa	13.94698	121.16617	
 landmark	Don Manuel Lopez Memorial District Hospital		Balayan	13.94818	120.74735	
-landmark	Don Mariano Lim Industrial Complex		near Muntinlupa	14.43055	121.02059	
+landmark	Don Mariano Lim Industrial Complex		near Las Piñas	14.43055	121.02059	
 landmark	Don Mariano Perez Barangay Hall		near Quezon	16.47925	121.37495	
 landmark	Don Modesto Formilleza Sr. Hospital		Looc	12.24871	122.00867	
 landmark	Don Pedro Rodriguez Barangay Hall		Bogo	11.06409	123.97260	
@@ -12982,7 +13031,7 @@ landmark	Eden Barangay Hall		Davao City	7.03237	125.39750
 landmark	Eden Barangay Hall		Mexico	15.12618	120.65802	
 landmark	Eden Nature Park and Resort		Davao City	7.02825	125.40127	
 landmark	Eduardo Joson Hospital		Cabanatuan	15.50444	120.97441	
-landmark	Eduardo N. Perez Sr. District Site		near Panabo	7.23563	125.64281	
+landmark	Eduardo N. Perez Sr. District Site		near Davao City	7.23563	125.64281	
 landmark	Edwards Barangay Hall		T'Boli	6.23760	124.81542	
 landmark	Edwin Andrews Air Base Hospital		Zamboanga City	6.92346	122.06886	
 landmark	Efigenio Lizares Barangay Hall		Talisay	10.74227	122.99849	
@@ -13008,7 +13057,7 @@ landmark	Emmanuel Hospital		San Miguel	15.13541	120.96480
 landmark	Emperor Mall		Rosario	14.40727	120.85881	
 landmark	Enclaro Barangay Hall		Binalbagan	10.17697	122.85829	
 landmark	Engbino Business Center		near Pantukan	7.13113	125.89477	
-landmark	Englewood Hospital		near Dauis	9.62690	123.88477	
+landmark	Englewood Hospital		near Tagbilaran	9.62690	123.88477	
 landmark	Enrique "Henry" M. Cojuangco Memorial District Hospital		Moncada	15.72340	120.58052	
 landmark	Enrique B. Magalona Municipal Hall		Enrique B. Magalona	10.87906	122.97822	
 landmark	Enrique Villanueva Multi Purpose Building		Enrique Villanueva	9.27652	123.64682	
@@ -13127,17 +13176,20 @@ landmark	Filanda I.T. Center		near Davao City	7.07614	125.61132
 landmark	Filinvest Corporate City Marketing Office & Exhibit Center		Muntinlupa	14.41504	121.03907	
 landmark	Filinvest Mall Dumaguete		Dumaguete	9.32265	123.31192	
 landmark	Filinvest Techno Park		near Calamba	14.18363	121.11963	
-landmark	Filipiniana Daycare Center		near Angeles	15.17841	120.59333	
+landmark	Filipiniana Daycare Center		near Mabalacat	15.17841	120.59333	
 landmark	Fiorello Calimag Barangay Hall		General Mariano Alvarez	14.31758	121.02499	
 landmark	First Aid Station		Biñan	14.32515	121.05750	
 landmark	First Cabuyao Hospital and Medical Center		Cabuyao	14.26652	121.12605	
+landmark	First Cavite Industrial Estate	FCIE	near Dasmariñas	14.27844	120.93830	
 landmark	First Filipino Saint Hospital		Naic	14.31665	120.77227	
 landmark	First Global Technopark		Carmona	14.30094	121.02037	
 landmark	First Mindanao Industrial Park		near Davao City	7.15205	125.58547	
+landmark	First Philippine Industrial Park	FPIP	near Tanauan	14.13391	121.12311	1
 landmark	First Tondo Complex		Manila	14.62296	120.96594	
 landmark	Fisher Mall Malabon		Malabon	14.65671	120.96071	
 landmark	Fisher Mall Quezon Avenue		Quezon City	14.63367	121.01927	
 landmark	Fit Mart Mall of GenSan		General Santos	6.11238	125.16923	
+landmark	Floor Center		near Angeles	15.16474	120.60505	
 landmark	Flora General Hospital		near Flora	18.22286	121.41844	
 landmark	Flora Municipal Complex		near Flora	18.21489	121.41810	
 landmark	Flora Municipal Hall		near Flora	18.21492	121.41821	
@@ -13145,6 +13197,7 @@ landmark	Flores Barangay Hall		Catmon	10.71936	124.01481
 landmark	Flores Medical Hospital		Nabunturan	7.60276	125.96424	
 landmark	Flores Memorial Medical Center		near Santiago	16.69029	121.55096	
 landmark	Florida Barangay Hall		Kapalong	7.67924	125.67130	
+landmark	Florida Sun Estates Commercial Zone		near General Trias	14.29108	120.90932	
 landmark	Floridablanca Municipal Hall		Floridablanca	14.97463	120.52821	
 landmark	Flourishing Barangay Hall		Gonzaga	18.25402	121.99765	
 landmark	Fly Ace Corporate Center		Pasay	14.53130	120.98780	
@@ -13294,6 +13347,7 @@ landmark	Gaisano Grand Tibungco		Davao City	7.19596	125.64691
 landmark	Gaisano Grand Toril		Davao City	7.01280	125.49070	
 landmark	Gaisano Iligan		Iligan	8.23075	124.24139	
 landmark	Gaisano Iligan Main		Iligan	8.22933	124.23420	
+landmark	Gaisano Iloilo City Center		near Iloilo City	10.70790	122.55408	
 landmark	Gaisano Island Mall Mactan		Lapu-Lapu	10.31680	123.96314	
 landmark	Gaisano Main Annex		Bacolod	10.66591	122.94688	
 landmark	Gaisano Malaybalay		Malaybalay	8.15473	125.12738	
@@ -13345,13 +13399,14 @@ landmark	Garcia General Hospital		Guinobatan	13.18870	123.60199
 landmark	Garcia General Hospital		Marikina	14.65122	121.11094	
 landmark	Garcia Memorial Provincial Hospital		Talibon	10.13070	124.31833	
 landmark	Garcia-Hernandez Municipal Hall		Garcia Hernandez	9.61446	124.29550	
-landmark	Gardenia Center		near Carmona	14.28981	121.08002	
+landmark	Gardenia Center		near Biñan	14.28981	121.08002	
 landmark	Gargato Barangay Hall		Hinigaran	10.28150	122.85092	
 landmark	Garing Barangay Hall		Consolacion	10.41940	123.94461	
 landmark	Garrita Barangay Hall		Garrita	16.18666	119.91217	
 landmark	Gasan Municipal Building		Gasan	13.32416	121.84653	
 landmark	Gat Andres Bonifacio Medical Center	GABMC	Manila	14.60110	120.96488	
 landmark	Gata Barangay Hall		near San Agustin	8.70751	126.18387	
+landmark	Gateway Business Park		General Trias	14.26254	120.92040	
 landmark	Gateway Mall 1		Quezon City	14.62174	121.05312	
 landmark	Gatiawin Barangay Hall		Arayat	15.15190	120.74188	
 landmark	Gattaran Emergency Hospital		near Gattaran	18.03603	121.73326	
@@ -13430,7 +13485,7 @@ landmark	Glan Medicare Community Hospital		Glan	5.82076	125.21000
 landmark	Glan Municipal Hall		Glan	5.82160	125.20451	
 landmark	Glass World		San Fernando	16.61677	120.31605	
 landmark	Global Airport Business Park		near Parañaque	14.49143	120.99896	
-landmark	Global Aseana Business Park 1		near Santo Tomas	15.01796	120.74043	
+landmark	Global Aseana Business Park 1		near Minalin	15.01796	120.74043	
 landmark	Global Care Medical Center of Bay		Bay	14.17713	121.27276	
 landmark	Global Care Medical Center of Canlubang, Inc.		Calamba	14.21175	121.11423	
 landmark	Global Medical Center of Laguna		Cabuyao	14.23339	121.13460	
@@ -13448,8 +13503,9 @@ landmark	Godofredo P. Ramos Hospital	Altavas District Hospital	Altavas	11.53439	
 landmark	Gogognan Barangay Hall		near Aborlan	9.42963	118.53146	
 landmark	Golden Acres Doctors' Hospital		Las Piñas	14.41906	120.99797	
 landmark	Golden City Business Park		near Bocaue	14.80686	120.92198	
+landmark	Golden Gate Business Park		near General Trias	14.31395	120.89026	
 landmark	Golden Gate General Hospital		Batangas City	13.75753	121.06175	
-landmark	Golden Mile Business Park		near Carmona	14.32708	121.06843	
+landmark	Golden Mile Business Park		near Biñan	14.32708	121.06843	
 landmark	Golden Season Grains Center, Inc.		near Luna	16.94552	121.72803	
 landmark	Golingay General Hospital		Malalag	6.58742	125.40326	
 landmark	Gonzaga Municipal Hall		Gonzaga	18.26115	121.99700	
@@ -13486,8 +13542,8 @@ landmark	Graman Medical and Maternity Hospital		Malolos	14.84637	120.83465
 landmark	Granada Barangay Hall		Bacolod	10.66661	123.03394	
 landmark	Granada Barangay Hall		Boljoon	9.60192	123.47387	
 landmark	Grand Lobby		Cebu City	10.31484	123.89186	
-landmark	Grand Parklane		near General Trias	14.40639	120.89075	
-landmark	Grand Parklane Commercial		near Noveleta	14.40960	120.88706	
+landmark	Grand Parklane		near Imus	14.40639	120.89075	
+landmark	Grand Parklane Commercial		near General Trias	14.40960	120.88706	
 landmark	Grandshoppe Center		Cabuyao	14.24293	121.13254	
 landmark	Granville Industrial Complex		near General Mariano Alvarez	14.28311	121.00450	
 landmark	Gredu Barangay Hall		Panabo	7.29685	125.67863	
@@ -13504,6 +13560,7 @@ landmark	Greenhills Mall		San Juan	14.60225	121.04862
 landmark	Greenhills Theatre Mall		San Juan	14.60258	121.05063	
 landmark	Greenpark Village Barangay		Cainta	14.61359	121.10600	
 landmark	Greenwater Village Barangay Hall		Baguio	16.40104	120.60746	
+landmark	Greenway Bulihan Industrial Park		near Silang	14.27938	120.99967	
 landmark	Gregorian Mall		Legazpi	13.13902	123.73360	
 landmark	Gregorio Del Pilar Municipal Hall		near Gregorio del Pilar	17.14597	120.61136	
 landmark	Gregorio Matas District Hospital		Kiblawan	6.61761	125.24080	
@@ -13688,12 +13745,12 @@ landmark	Healthway QualiMed Hospital - Sta. Rosa		Santa Rosa	14.23219	121.05290
 landmark	Heart of Jesus Hospital		San Jose	15.79592	120.99131	
 landmark	Heartland Medical and Diagnostic Center		near Pasay	14.53234	120.99002	
 landmark	Helen Barangay Hall		Larena	9.24978	123.59468	
-landmark	Helping Complex		near Caloocan	14.62233	120.95900	
+landmark	Helping Complex		near Manila	14.62233	120.95900	
 landmark	Hemady Square		Quezon City	14.62415	121.03165	
 landmark	Hemotek Renal Center		San Fernando	15.09924	120.62223	
 landmark	Heramil Hospital		Polomolok	6.21760	125.06780	
 landmark	Hermogenes C. Concepcion Barangay Hall		Cabanatuan	15.46603	120.95071	
-landmark	Hermosa Ecozone Industrial Park (HEIP)		near Dinalupihan	14.83745	120.46446	
+landmark	Hermosa Ecozone Industrial Park (HEIP)		near Hermosa	14.83745	120.46446	
 landmark	Hermosa Municipal Hall		Hermosa	14.83060	120.50850	
 landmark	Hernani Municipal Government Center		near Hernani	11.34567	125.61690	
 landmark	Hibod-hibod Barangay Hall		Sogod	10.42149	125.00115	
@@ -13856,16 +13913,18 @@ landmark	Ilocos Sur Provincial Capitol Complex		Vigan	17.57606	120.38657
 landmark	Ilocos Sur RTC Br. 20,21,74		near Vigan	17.57547	120.38672	
 landmark	Ilocos Training and Regional Medical Center	ITRMC	San Fernando	16.59137	120.31828	
 landmark	Ilog Municipal Hall		Ilog	10.02411	122.76936	
+landmark	Iloilo Business Park	IBP; Megaworld Iloilo	near Iloilo City	10.71343	122.54514	
 landmark	Iloilo Business Park Boutique Hotels and Commercial District		near Iloilo City	10.71090	122.54295	
 landmark	Iloilo City Action and Response Center	iCARE	near Iloilo City	10.70527	122.55495	
 landmark	Iloilo City Civic Center		near Iloilo City	10.69329	122.57295	
+landmark	Iloilo City Government Complex		near Iloilo City	10.70042	122.54850	
 landmark	Iloilo City Hall		Iloilo City	10.69335	122.57322	
 landmark	Iloilo City Hospital		Iloilo City	10.70093	122.54828	
 landmark	Iloilo Doctors' Hospital		Iloilo City	10.69716	122.55425	
 landmark	Iloilo Drug Rehabilitation Center		near Pototan	10.92904	122.62977	
 landmark	Iloilo Fish Port Complex	IFPC	near Iloilo City	10.68999	122.55768	
 landmark	Iloilo Mission Hospital		Iloilo City	10.71441	122.56045	
-landmark	Iloilo PAGASA Complex		near Leganes	10.77284	122.57933	
+landmark	Iloilo PAGASA Complex		near Iloilo City	10.77284	122.57933	
 landmark	Iloilo Provincial Capitol	Iloilo Provincial Capitol Building	Iloilo City	10.70262	122.56903	
 landmark	Iloilo Provincial Capitol Complex		near Iloilo City	10.70291	122.56883	
 landmark	Iloilo Provincial Hospital		near Pototan	10.92702	122.62976	
@@ -13873,7 +13932,7 @@ landmark	Ilwas Barangay Hall		Subic	14.88204	120.23640
 landmark	Imadejas Barangay Hall		Butuan	8.94087	125.53032	
 landmark	Imbatug Barrangay Hall		Baungon	8.31466	124.68702	
 landmark	Imelda Barangay Hall		Naguilian	16.53016	120.39858	
-landmark	Imelda Barangay Hall		near Mapandan	16.04996	120.45075	
+landmark	Imelda Barangay Hall		near Manaoag	16.04996	120.45075	
 landmark	Imelda District Barangay Hall		Cabanatuan	15.47586	120.96130	
 landmark	Imelda District Hospital		near Imelda	7.66491	122.95882	
 landmark	Imelda Marcos Barangay Hall		Baguio	16.40166	120.59020	
@@ -13904,6 +13963,7 @@ landmark	Inang Barangay Hall		Pilar	12.97742	123.73907
 landmark	Inapoy Barangay Hall		Mabinay	9.76199	122.86770	
 landmark	Inapoy Community Primary Hospital		Mabinay	9.76269	122.86749	
 landmark	Inapugan Barangay Hall		Pilar	12.87250	123.69620	
+landmark	Inawayan Barangay Government Center		near Toril	6.95344	125.47218	
 landmark	Inawayan Barangay Hall		Santa Cruz	6.95342	125.47209	
 landmark	Inayagan Barangay Hall		Naga	10.23663	123.77439	
 landmark	Inayangan Barangay Hall		Davao City	7.26894	125.44265	
@@ -13928,6 +13988,7 @@ landmark	Inopacan Town Hall		Inopacan	10.50110	124.73941
 landmark	Insular Square Mall		Mandaue	10.35019	123.94840	
 landmark	Integrated Brgy. Health & Wellness Center		Dagupan	16.06587	120.32213	
 landmark	Integrated Renewable Power Facility Hub		near Mexico	15.05044	120.71592	
+landmark	InterCity Industrial Estate		near Bocaue	14.80689	120.91310	
 landmark	Ipag Barangay Hall		Mariveles	14.43065	120.48175	
 landmark	Ipil Barangay Hall		Balasan	11.46719	123.10480	
 landmark	Ipil Barangay Hall		Belison	10.84853	121.95975	
@@ -14068,6 +14129,7 @@ landmark	Jipapad Municipal Hall		Jipapad	12.28687	125.23517
 landmark	Joel Amando A. Diestro Building		Real	14.66705	121.60264	
 landmark	John B. Lacson Foundation Training Center		near Nueva Valencia	10.53076	122.51714	
 landmark	Johnson Barangay Hall		Veruela	8.09130	125.84359	
+landmark	Jolly Industrial Park		near Plaridel	14.88614	120.88763	
 landmark	Jolly Industrial Park		near Pulilan	14.92517	120.81539	
 landmark	Jolly Waves Water Park		near Calapan	13.36210	121.19311	
 landmark	Jolo Town Hall		Jolo	6.05426	121.00224	
@@ -14119,7 +14181,7 @@ landmark	Justice Hall Branch 50		Villasis	15.90181	120.59039
 landmark	Justice Jose Abad Santos General Hospital		Manila	14.59744	120.97201	
 landmark	Jy Square Centre		Cebu City	10.33028	123.89860	
 landmark	K Pointe Commercial Complex		Lipa	13.95419	121.16521	
-landmark	K-Center		near Marikina	14.60495	121.10474	
+landmark	K-Center		near Pasig	14.60495	121.10474	
 landmark	K1 Center		Parañaque	14.52850	120.98741	
 landmark	KASINTAS STREET		Lapu-Lapu	10.30428	124.01200	
 landmark	KCC Mall de Zamboanga		Zamboanga City	6.91973	122.07385	
@@ -14342,7 +14404,7 @@ landmark	Kuta Major Cesar L. Sang-an Station Hospital		Labangan	7.91015	123.4957
 landmark	Kuya balay		Bocaue	14.79031	120.94662	
 landmark	L'Plaza Mexico		Mexico	15.05089	120.70512	
 landmark	LB Realty Complex		Zamboanga City	6.92822	122.07770	
-landmark	LBRDC Special Economic Zone		near San Jose del Monte	14.77037	121.06788	
+landmark	LBRDC Special Economic Zone		near Caloocan	14.77037	121.06788	
 landmark	LCC		near Labo	14.15404	122.82908	
 landmark	LCC Center Ligao		near Ligao	13.24105	123.53890	
 landmark	LCC Department Store		near Masbate City	12.36850	123.61747	
@@ -14357,6 +14419,7 @@ landmark	LCE Department Store		Antipas	7.24373	125.05283
 landmark	LG Garden Walk		Lapu-Lapu	10.30730	124.00947	
 landmark	LGU Liloan- Main Building		Liloan	10.15619	125.11769	
 landmark	LGU-Lioan Engineering Department		Liloan	10.15614	125.11806	
+landmark	LIMA Estate	LIMA; Lima Technology Center	near Lipa	14.02099	121.17428	1
 landmark	LINOMOT BARANGAY HALL		near San Agustin	16.54423	121.80921	
 landmark	LMX Convention Center		near Butuan	8.94286	125.49142	
 landmark	LOCAL GOVERMENT UNIT JONES		near Jones	16.56140	121.70200	
@@ -14373,6 +14436,7 @@ landmark	La Consolacion University General Hospital		Plaridel	14.88654	120.86484
 landmark	La Filipina Barangay Hall		Tagum	7.47718	125.80358	
 landmark	La Flora Barangay Hall		Talacogon	8.39458	125.81691	
 landmark	La Granja Barangay Hall		La Carlota	10.40612	122.99697	
+landmark	La Granja National Crop Research, Development and Production Support Center		near La Carlota	10.40653	122.99030	
 landmark	La Huerta Barangay Hall		Parañaque	14.50071	120.99125	
 landmark	La Libertad Government Center		La Libertad	8.46849	123.52550	
 landmark	La Libertad Municipal Hall		La Libertad	10.02586	123.23501	
@@ -14402,6 +14466,7 @@ landmark	Laaw Barangay Hall		Borbon	10.84035	123.98085
 landmark	Labac Barangay Hall		Cuenca	13.89636	121.05971	
 landmark	Labac Barangay Hall		Naic	14.31257	120.73708	
 landmark	Labangal Barangay Hall		General Santos	6.09440	125.15209	
+landmark	Labangon Barangay Government Complex		near Cebu City	10.29919	123.88116	
 landmark	Labangon Barangay Hall		Cebu City	10.29963	123.87924	
 landmark	Labangon Barangay Hall		Tabogon	10.91670	123.99746	
 landmark	Labangon Town Center		near Cebu City	10.30025	123.87707	
@@ -14441,14 +14506,14 @@ landmark	Lagui-Sail Barangay Hall		near Vintar	18.20031	120.63357
 landmark	Laguinbanua East Barangay Hall		Numancia	11.71000	122.35068	
 landmark	Laguindingan Municipal Hall		Laguindingan	8.57355	124.44243	
 landmark	Laguna Agricultural Trading Center		near Calauan	14.15570	121.32713	
-landmark	Laguna Business Park		near Cabuyao	14.24803	121.06801	
+landmark	Laguna Business Park		near Santa Rosa	14.24803	121.06801	
 landmark	Laguna Central		Santa Rosa	14.25024	121.06495	
 landmark	Laguna Diagnostic Center		Santa Cruz	14.27981	121.41348	
 landmark	Laguna Doctors Hospital		Santa Cruz	14.27266	121.41909	
 landmark	Laguna Holy Family Hospital		Santa Cruz	14.27494	121.41955	
-landmark	Laguna International Industrial Park	LIIP	near Carmona	14.28797	121.07919	
+landmark	Laguna International Industrial Park	LIIP	near Biñan	14.28797	121.07919	
 landmark	Laguna Medical Center		Santa Cruz	14.27555	121.41913	
-landmark	Laguna Technopark Annex		near General Mariano Alvarez	14.25722	121.04925	
+landmark	Laguna Technopark Annex		near Biñan	14.25722	121.04925	
 landmark	Laguna Technopark Inc.		Biñan	14.26434	121.05913	
 landmark	Lagunde Barangay Hall		Oslob	9.53270	123.44085	
 landmark	Lagundi Barangay Hall		Catbalogan	11.75980	124.90513	
@@ -14462,8 +14527,8 @@ landmark	Lake Maragang Rainforest Park		Tigbao	7.79907	123.26614
 landmark	Lake Sebu Community Health Care Complex		Lake Sebu	6.22855	124.71879	
 landmark	Lake Sebu Municipal Hall		Lake Sebu	6.22614	124.71185	
 landmark	Lake Seloton Barangay Hall		Lake Sebu	6.23611	124.73270	
-landmark	Lakeside Evozone East		near Cabuyao	14.23625	121.06313	
-landmark	Lakeside Evozone South		near Cabuyao	14.23246	121.05925	
+landmark	Lakeside Evozone East		near Santa Rosa	14.23625	121.06313	
+landmark	Lakeside Evozone South		near Santa Rosa	14.23246	121.05925	
 landmark	Lakewood Municipial Hall		Lakewood	7.85483	123.15113	
 landmark	Lakitan Shopping Mall		Davao City	7.06686	125.60661	
 landmark	Lal-lo Municipal Hall		near Lal-lo	18.20015	121.66282	
@@ -14553,7 +14618,7 @@ landmark	Lapu Lapu City Hall		Lapu-Lapu	10.31646	123.96523
 landmark	Lapu-Lapu Barangay Hall		Davao City	7.09766	125.64195	
 landmark	Lapu-Lapu Barangay Hall		Maco	7.44853	125.86041	
 landmark	Lapu-Lapu City Hall of Justice		Lapu-Lapu	10.31753	123.96431	
-landmark	Lapu-Lapu City–Olango Government Center		near Cordova	10.27060	124.05978	
+landmark	Lapu-Lapu City–Olango Government Center		near Lapu-Lapu	10.27060	124.05978	
 landmark	Lapu-Lapu District Hospital		Lapu-Lapu	10.30152	123.95077	
 landmark	Lapu-lapu Barangay Hall		Catarman	12.50019	124.64068	
 landmark	Lapu-lapu Barangay Hall		Ibaan	13.83986	121.12203	
@@ -14570,6 +14635,7 @@ landmark	Larena Municipal Hall		Larena	9.24829	123.59131
 landmark	Las Navas Muncipal Hall		near Las Navas	12.33814	125.03152	
 landmark	Las Nieves Municipal Hospital		Las Nieves	8.73251	125.60514	
 landmark	Las Piñas Business Center		Las Piñas	14.44400	120.99417	
+landmark	Las Piñas Cargo Complex		near Las Piñas	14.44782	120.99584	
 landmark	Las Piñas City Hall		Las Piñas	14.44970	120.98260	
 landmark	Las Piñas City Health Office		Las Piñas	14.45019	120.98289	
 landmark	Las Piñas City Medical Center		Las Piñas	14.42969	121.00350	
@@ -14577,6 +14643,7 @@ landmark	Las Piñas Commercial Complex		Las Piñas	14.44431	120.99507
 landmark	Las Piñas Doctors Hospital		Las Piñas	14.45562	120.99389	
 landmark	Las Piñas General Hospital		Las Piñas	14.47205	120.97463	
 landmark	Las Piñas General Hospital & Satellite Trauma Center	LPGHSTC; LPGH&STC; LPGH & STC; LPGH; LPDH; LPEH	Las Piñas	14.47164	120.97381	
+landmark	Las Piñas Manpower Training Center		Las Piñas	14.43672	120.97833	
 landmark	Las Piñas Plaza Commercial Center		Las Piñas	14.46393	120.96710	
 landmark	Las-ud Barangay Hall		Caba	16.42967	120.33993	
 landmark	Lasam District Hospital		Lasam	18.06343	121.60962	
@@ -14598,6 +14665,7 @@ landmark	Lawa Barangay Hall		Obando	14.72583	120.92577
 landmark	Lawa-an Barangay Hall		Talisay	10.26530	123.83134	
 landmark	Lawa-an Municipal Hall		Lawa-an	11.14184	125.30203	
 landmark	Lawaan II Barangay Hall		Talisay	10.25298	123.83073	
+landmark	Lawang Bato 3S Center		near Valenzuela	14.72982	120.99391	
 landmark	Lawang Bato Barangay Hall		Valenzuela	14.73000	120.99321	
 landmark	Lawigan Barangay Hall		Bislig	8.23586	126.43398	
 landmark	Lawigan Barangay Hall		Mati	6.80107	126.33137	
@@ -14657,6 +14725,8 @@ landmark	Lepanto Hospital		near Mankayan	16.86435	120.78030
 landmark	Lepanto Industrial Complex		Calamba	14.16361	121.13439	
 landmark	Letty's Store		Bayawan	9.36414	122.80425	
 landmark	Leyte Baptist Hospital	Hilongos Baptist Hospital	Hilongos	10.37089	124.75527	
+landmark	Leyte Industrial Development Estate	LIDE	near Isabel	10.90274	124.44030	
+landmark	Leyte Provincial Goverment Complex		near Palo	11.17558	124.99112	
 landmark	Leyte Provincial Hospital		Palo	11.18107	125.00598	
 landmark	Leyte Town Hall		Leyte	11.37095	124.48682	
 landmark	Lezo Municipal Hall		Lezo	11.66638	122.32814	
@@ -14756,6 +14826,7 @@ landmark	Limay Municipal Hall		Limay	14.56184	120.59486
 landmark	Limay Municipal Trial Court		Limay	14.56232	120.59461	
 landmark	Limba-an Barangay Hall		New Corella	7.62122	125.83740	
 landmark	Limbahan Barangay Hall		Lupon	6.90376	126.05952	
+landmark	Limketkai Center	Ketkai	near Cagayan de Oro	8.48145	124.65619	
 landmark	Limketkai Mall		Cagayan de Oro	8.48197	124.65657	
 landmark	Limketkai Manufacturing Grain Center		near Malaybalay	8.04101	125.13879	
 landmark	Limmansangan Palugsi Brgy. Hall and Basketball court, Bauang La Union		Bauang	16.49713	120.34889	
@@ -14792,8 +14863,8 @@ landmark	Lipason Barangay Hall		Pilar	12.95680	123.64112
 landmark	Lipata Barangay Hall		Marabut	11.10598	125.21194	
 landmark	Lipayo Barangay Hall		Dauin	9.20476	123.27227	
 landmark	Lipayran Barangay Hall		Bantayan	11.05914	123.63438	
-landmark	Lipit Norte Barangay Hall		near Laoac	16.07058	120.51962	
-landmark	Lipit Sur Barangay Hall		near Laoac	16.06776	120.51932	
+landmark	Lipit Norte Barangay Hall		near Manaoag	16.07058	120.51962	
+landmark	Lipit Sur Barangay Hall		near Manaoag	16.06776	120.51932	
 landmark	Liptong Barangay Hall		Valencia	9.26589	123.24493	
 landmark	Lipunan Hospital Incorporated		Gingoog	8.82362	125.09721	
 landmark	Lisqueb Barangay Hall		near Bacnotan	16.70631	120.36446	
@@ -14821,6 +14892,7 @@ landmark	Lobo Barangay Hall		near Madrid	9.26631	125.79019
 landmark	Lobo Health Center		Lobo	13.64632	121.20902	
 landmark	Lobo Municipal Hall		Lobo	13.64737	121.20988	
 landmark	Lobo Municipal Hospital		Lobo	13.64304	121.20240	
+landmark	Loboc Tourism Complex		near Loboc	9.63546	124.02986	
 landmark	Lobogon Multi Purpose Hall		Duero	9.74201	124.42408	
 landmark	Local Government Unit of Carigara		Carigara	11.30190	124.68513	
 landmark	Locuban Barangay Hall		Dumalinao	7.82864	123.38077	
@@ -14925,7 +14997,7 @@ landmark	Lubong Barangay Hall		near Umingan	15.92360	120.81229
 landmark	Lubuagan Municipal Hall		near Lubuagan	17.35126	121.17492	
 landmark	Luca Barangay Hall		Ajuy	11.06727	122.94608	
 landmark	Luca Barangay Hall		Tanjay	9.53937	123.14457	
-landmark	Lucanin Industrial Estate		near Limay	14.47298	120.58994	
+landmark	Lucanin Industrial Estate		near Mariveles	14.47298	120.58994	
 landmark	Lucao Barangay Hall		Dagupan	16.02117	120.32380	
 landmark	Lucap Barangay Hall		Alaminos	16.18376	119.99675	
 landmark	Lucban MMG Hospital		Lucban	14.10632	121.56873	
@@ -14933,6 +15005,7 @@ landmark	Lucban Municipal Hall		Lucban	14.11406	121.55480
 landmark	Lucena		Lucena	13.92684	121.61345	
 landmark	Lucena City		Lucena	13.92699	121.61304	
 landmark	Lucena City Government Complex		near Lucena	13.96306	121.63426	
+landmark	Lucena Fish Port Complex		near Lucena	13.90401	121.62160	
 landmark	Lucena MMG General Hospital		Lucena	13.94494	121.63093	
 landmark	Lucena United Doctors Ambulatory Clinic		Lucena	13.93748	121.61335	
 landmark	Lucena United Doctors Hospital and Medical Center		Lucena	13.94702	121.58509	
@@ -14956,6 +15029,7 @@ landmark	Luis Hora Memorial Hospital		Bauko	16.98117	120.85360
 landmark	Luis Villa Memorial Hospital		near Clarin	8.20549	123.85384	
 landmark	Luisiana District Hospital		Luisiana	14.18548	121.50901	
 landmark	Luisiana Municipal Hall		Luisiana	14.18542	121.50942	
+landmark	Luisita Industrial Park		near Tarlac City	15.44492	120.60529	
 landmark	Luklukan Norte Barangay Hall		near Jose Panganiban	14.29320	122.69388	
 landmark	Luksuhin Ibaba Barangay Hall		Alfonso	14.09350	120.88062	
 landmark	Lumalantang Barangay Hall		Zumarraga	11.65741	124.87785	
@@ -15037,8 +15111,9 @@ landmark	MALANNIT BARANGAY HALL		near Jones	16.57168	121.65559
 landmark	MANDASIG BRGY.HALL		Candaba	15.07212	120.81377	
 landmark	MBP-Blessed Trinity General Hospital		Mangatarem	15.79576	120.28764	
 landmark	MCC Shopping Mall		Palo	11.15916	124.99025	
+landmark	MCF Lifestyle Hub		near Malolos	14.83908	120.85860	
 landmark	MCTC Katipunan		Katipunan	8.51277	123.28421	
-landmark	MD Distripark Manila, Inc. - Laguna		near Carmona	14.27356	121.06438	
+landmark	MD Distripark Manila, Inc. - Laguna		near Biñan	14.27356	121.06438	
 landmark	MD Square Garden		Bansalan	6.78546	125.21363	
 landmark	MERALCO San Rafael Service Center		San Rafael	15.01810	120.93823	
 landmark	MGB - RO II		Tuguegarao	17.65149	121.75295	
@@ -15064,6 +15139,7 @@ landmark	MVL Centre		near Lipa	13.94113	121.14759
 landmark	MWSS-LWUA Complex		near Quezon City	14.65617	121.07604	
 landmark	Ma-a Barangay Hall		Davao City	7.09005	125.57985	
 landmark	Ma-ao Barangay Hall		Bago	10.48917	122.99012	
+landmark	Ma-ayon Civic Center		near Ma-ayon	11.38699	122.78193	
 landmark	Maahas Barangay Hall		Los Baños	14.17646	121.25663	
 landmark	Maalat Barangay Hall		Madridejos	11.26832	123.72427	
 landmark	Maapaz Barangay Hall		Batangas City	13.76692	121.15092	
@@ -15144,6 +15220,7 @@ landmark	Macapsing Brgy Hall		Rizal	15.67735	121.13231
 landmark	Macapso Barangay Hall		Vallehermoso	10.37818	123.33251	
 landmark	Macarang Multipurpose Hall		Mangatarem	15.71389	120.35559	
 landmark	Macarascas Barangay Hall		Puerto Princesa	10.01892	118.79556	
+landmark	Macaria Business Center		near Carmona	14.31304	121.05049	
 landmark	Macasandal Barangay Hall		Gabaldon	15.45809	121.34016	
 landmark	Macasandig Barangay Hall		Cagayan de Oro	8.46551	124.64465	
 landmark	Macatad Barangay Hall		Siniloan	14.45349	121.46355	
@@ -15154,6 +15231,7 @@ landmark	Maco Municipal Hall		Maco	7.37053	125.86181
 landmark	Maconacon Municipal Hall		near Maconacon	17.38695	122.23785	
 landmark	Macrohon Municipal Hall		Macrohon	10.07701	124.94193	
 landmark	Mactan Barangay Hall		Lapu-Lapu	10.30882	124.01108	
+landmark	Mactan Business Center		near Lapu-Lapu	10.30990	124.00992	
 landmark	Mactan Economic Zone 1		near Lapu-Lapu	10.33009	123.98332	
 landmark	Mactan Economic Zone 2		near Lapu-Lapu	10.30368	123.96564	
 landmark	Mactan Med Hospital		Lapu-Lapu	10.28229	123.98981	
@@ -15247,6 +15325,7 @@ landmark	Magsaysay Municipal Hall		Magsaysay	10.86579	121.05106
 landmark	Magsaysay Municipal Hall		Magsaysay	12.31166	121.14478	
 landmark	Magsaysay Municipal Hall		Magsaysay	6.75343	125.15432	
 landmark	Magsaysay Municipal Hall		Magsaysay	9.01979	125.18247	
+landmark	Magsaysay Park		near Kalibo	11.70854	122.36722	
 landmark	Magsaysay Private Road Barangay Hall		Baguio	16.42420	120.59253	
 landmark	Magsingal District Hospital		near Magsingal	17.68949	120.42752	
 landmark	Magsingal Municipal Hall		near Magsingal	17.68502	120.42455	
@@ -15545,6 +15624,7 @@ landmark	Manggahan Barangay Hall		General Trias	14.29071	120.91071
 landmark	Manggahan Barangay Hall		Pasig	14.59812	121.09160	
 landmark	Manggahan Barangay Hall		Puerto Princesa	9.73928	118.74013	
 landmark	Manggahan Center		General Trias	14.29098	120.90689	
+landmark	Manggahan Light Industrial Park		near Pasig	14.60671	121.08961	
 landmark	Manggaod Barangay Hall		Cabanglasan	8.04811	125.34583	
 landmark	Manghinao Proper Barangay Hall		Bauan	13.79422	120.99746	
 landmark	Manghinao Uno Barangay Hall		Bauan	13.80123	120.99697	
@@ -15564,14 +15644,16 @@ landmark	Maniboc Barangay Hall		near Lingayen	16.02953	120.22457
 landmark	Manicahan Barangay Hall		Zamboanga City	7.02333	122.18821	
 landmark	Manicahan Lying-in Hospital		Zamboanga City	7.02303	122.18825	
 landmark	Manikling Barangay Hall		San Isidro	6.87045	126.08700	
+landmark	Manila Airport Radar Complex		near Parañaque	14.50790	121.02402	
 landmark	Manila Central University Hospital	MCU Hospital	Caloocan	14.65774	120.98710	
 landmark	Manila City Court		Manila	14.59257	120.98201	
 landmark	Manila City Hall		Manila	14.58929	120.98161	
 landmark	Manila City Plaza		Manila	14.59844	120.98323	
 landmark	Manila Doctors Hospital		Manila	14.58200	120.98280	
 landmark	Manila Fire District Headquarters		Manila	14.61292	120.98229	
-landmark	Manila International Aiport Authority Complex		near Parañaque	14.50916	121.00948	
-landmark	Manila Water Taguig-Pateros Business Center		near Pateros	14.55707	121.05944	
+landmark	Manila Harbour Center		near Manila	14.63189	120.95033	
+landmark	Manila International Aiport Authority Complex		near Pasay	14.50916	121.00948	
+landmark	Manila Water Taguig-Pateros Business Center		near Taguig	14.55707	121.05944	
 landmark	Manila de Bugabus Barangay Hall		Butuan	8.80450	125.52514	
 landmark	Maningcao Barangay Hall		Sibulan	9.36795	123.22389	
 landmark	Maningcol Barangay Hall		Ozamiz	8.16349	123.85546	
@@ -15658,6 +15740,7 @@ landmark	Mararag Barangay Hall		near Marihatag	8.83148	126.29457
 landmark	Maravilla Barangay Hall		Mangatarem	15.78950	120.29097	
 landmark	Marawi City General Hospital		Marawi	8.00574	124.30101	
 landmark	Marawi City Hall		Marawi	8.00128	124.28445	
+landmark	Marawi City Hall Complex	Marawi City Hall Compound	near Marawi	8.00128	124.28485	
 landmark	Marawoy Barangay Hall		Lipa	13.96416	121.16530	
 landmark	Marayag Barangay hall		near San Francisco	10.02261	125.19748	
 landmark	Marc Square		Taytay	14.55944	121.13562	
@@ -15677,6 +15760,7 @@ landmark	Maria Estrella General Hospital		Calapan	13.39611	121.16922
 landmark	Maria Municipal Hall		Maria	9.19596	123.65481	
 landmark	Maria Reyna Hospital		Cagayan de Oro	8.47582	124.65502	
 landmark	Marian Hospital		Santa Rosa	14.32017	121.10026	
+landmark	Marian Park		near Parañaque	14.49624	121.04285	
 landmark	Mariana Barangay Hall		Quezon City	14.61713	121.03717	
 landmark	Mariano Marcos Memorial Hospital and Medical Center		Batac	18.06062	120.55955	
 landmark	Maribago Barangay Hall		Lapu-Lapu	10.28513	123.99262	
@@ -15704,6 +15788,7 @@ landmark	Marintoc Barangay Hall		near Mobo	12.28574	123.72309
 landmark	Maripipi Municipal Hall		Maripipi	11.77681	124.34868	
 landmark	Mariroc Barangay Hall		Tabaco	13.34243	123.70858	
 landmark	Mariveles District Hospital	Freeport Area of Bataan General Hospital	Mariveles	14.43774	120.49823	
+landmark	Mariveles Economic Zone		near Mariveles	14.45953	120.43442	
 landmark	Mariveles Mental Hospital	Mariveles Mental Wellness and General Hospital	Mariveles	14.43040	120.48427	
 landmark	Mariveles Mental Wellness and General Hospital		Mariveles	14.43158	120.48466	
 landmark	Mariveles Municipal Hall		Mariveles	14.43584	120.49024	
@@ -15714,6 +15799,7 @@ landmark	Market City		Tarlac City	15.49074	120.58919
 landmark	Market City	Agora	Cagayan de Oro	8.48850	124.65887	
 landmark	Market View Barangay Hall		Lucena	13.93525	121.61745	
 landmark	Market! Market!		Taguig	14.54932	121.05631	
+landmark	Market! Market! Bus Depot Parking		near Taguig	14.54748	121.05585	
 landmark	Marpe Hospital		Santa Cruz	6.83939	125.41721	
 landmark	Marquee Doctors Medical Center		Angeles	15.15939	120.60849	
 landmark	Marquee Mall		Angeles	15.16378	120.61008	
@@ -15827,6 +15913,7 @@ landmark	Maugat MultiPurpose Building		Nasugbu	14.08656	120.68100
 landmark	Maulong Barangay Hall		Catbalogan	11.79283	124.86612	
 landmark	Maunlad Shopping Plaza		Surallah	6.37177	124.74654	
 landmark	Maunong Barangay Hall		Calamba	14.17254	121.15255	
+landmark	Mavin Center		near San Leonardo	15.34948	120.93968	
 landmark	Mawab Municipal Hall		Mawab	7.51397	125.92079	
 landmark	Max & Myr Commercial Center		near Silang	14.21150	121.02755	
 landmark	May-it Barangay Hall		Lucban	14.07623	121.57580	
@@ -15857,6 +15944,7 @@ landmark	Mayoyao Proper Barangay Hall		near Mayoyao	16.96374	121.23396
 landmark	Maysan Barangay Hall		Valenzuela	14.69774	120.97924	
 landmark	Maytoong Barangay Hall		Paete	14.36359	121.48230	
 landmark	Maytunas Barangay Hall		San Juan	14.59412	121.03145	
+landmark	Mañalac Industrial Estate	Mañalac Estate; Santa Maria Industrial Estate	near Taguig	14.47634	121.05282	
 landmark	Maño Barangay Hall		San Remigio	11.05308	123.93679	
 landmark	McArthur Barangay Hall		Tudela	10.65668	124.50954	
 landmark	Me & City Shoppers Mall		Balayan	13.93599	120.72946	
@@ -15897,8 +15985,10 @@ landmark	Medina General Hospital		Ozamiz	8.14585	123.84889
 landmark	Medina General Hospital		near Bacolod	8.19082	124.02403	
 landmark	Medina Municipal Hall		Medina	8.91168	125.02489	
 landmark	Medol Barangay Hall		Palimbang	6.28408	124.14924	
+landmark	Mega Global Distribution Center		near Valenzuela	14.71146	120.96412	
 landmark	Megamart		Baliwag	14.97390	120.89435	
 landmark	Megkawayan Barangay Hall		Davao City	7.30598	125.43713	
+landmark	Melloville International Commercial Complex	M-8888 Commercial Warehouse	Imus	14.38663	120.94025	
 landmark	Melojavilla Barangay Hall		Cabanatuan	15.48624	120.96095	
 landmark	Memorial Park Office		near San Fernando	15.04969	120.65916	
 landmark	Mendero General Hospital		near Pagadian	7.82487	123.43923	
@@ -15932,6 +16022,7 @@ landmark	Metro		Baybay	10.67260	124.79968
 landmark	Metro Antipolo Hospital and Medical Center		Antipolo	14.62452	121.11816	
 landmark	Metro Bacolod Hospital and Medical Center		Bacolod	10.66154	122.98466	
 landmark	Metro Balayan Medical Center		Balayan	13.94933	120.72792	
+landmark	Metro Carigara Water District Plant		near Carigara	11.20959	124.72939	
 landmark	Metro Central Mall		Santa Cruz	14.25280	121.38983	
 landmark	Metro Danao		Danao	10.52220	124.02998	
 landmark	Metro Davao Medical and Research Center		Davao City	7.09514	125.61326	
@@ -15942,7 +16033,7 @@ landmark	Metro Iloilo Hospital and Medical Center		Iloilo City	10.76252	122.5806
 landmark	Metro Lemery Medical Center		Lemery	13.88774	120.91185	
 landmark	Metro Lipa Medical Center		Lipa	13.96839	121.16645	
 landmark	Metro Lipa Water District Office		Lipa	13.95288	121.15985	
-landmark	Metro Manila Center for Health Development - Warehouse Annex		near San Jose del Monte	14.76546	121.06512	
+landmark	Metro Manila Center for Health Development - Warehouse Annex		near Caloocan	14.76546	121.06512	
 landmark	Metro North Medical Center and Hospital		Quezon City	14.66890	121.03365	
 landmark	Metro Ozamiz Water District	MOWD	Ozamiz	8.16228	123.85596	
 landmark	Metro Pagadian Hospital Inc		near Pagadian	7.82812	123.44345	
@@ -15962,6 +16053,7 @@ landmark	Metropolitan Hall of Justice		Cauayan	16.97349	121.76594
 landmark	Metropolitan Medical Center		Manila	14.60960	120.97848	
 landmark	Metropolitan Medical Center - Nasugbu		Nasugbu	14.06309	120.84170	
 landmark	Metropolitan Naga Water District	MNWD	Naga	13.62788	123.19853	
+landmark	Metropolitan Tuguegarao Water District		Tuguegarao	17.62208	121.72167	
 landmark	Metrostar Mall		Parañaque	14.44584	121.02121	
 landmark	Mexico Community Hospital		Mexico	15.07372	120.71926	
 landmark	Mexico Industrial Complex		City of San Fernando	15.10118	120.65500	
@@ -15975,6 +16067,7 @@ landmark	Miarayon Barangay Hall		Talakag	8.02097	124.79194
 landmark	Miasong Barangay Hall		Tupi	6.41380	125.09359	
 landmark	Micah Clinic		Manila	14.57281	120.99267	
 landmark	Micara Plaza		Tanza	14.37445	120.82930	
+landmark	Michael Commercial Complex		near Dasmariñas	14.29007	120.98930	
 landmark	Middle Quezon Hill Barangay Hall		Baguio	16.41597	120.57569	
 landmark	Middle Quirino Hill Barangay Hall	Middle Quirino Hill Multi - Purpose Hall	Baguio	16.42892	120.59132	
 landmark	Middle Rock Quarry Barangay Hall		Baguio	16.40865	120.58608	
@@ -16009,6 +16102,7 @@ landmark	Minaog Barangay Hall		Dipolog	8.59718	123.34880
 landmark	Mindanao Avenue		Quezon City	14.73307	121.06122	
 landmark	Mindanao Civic Center		Tubod	8.03900	123.79148	
 landmark	Mindanao Doctors Hospital and Cancer Center		Kabacan	7.10461	124.83869	
+landmark	Mindanao Media Hub		Davao City	7.06430	125.55697	
 landmark	Mindanao Medical Center		General Santos	6.12808	125.15986	
 landmark	Mindanao Medical Mission Hospital Emergency Bay		Davao City	7.07645	125.62528	
 landmark	Mindanao Sanitorium and Hospital College		Iligan	8.24169	124.24818	
@@ -16018,7 +16112,7 @@ landmark	Mindoro West Coastal Road Hospital		Sablayan	12.87961	120.91779
 landmark	Mines View Park Barangay Hall		Baguio	16.41985	120.62701	
 landmark	Minglanilla District Hospital		Minglanilla	10.24902	123.80412	
 landmark	Minglanilla Municipal Hall		Minglanilla	10.24603	123.79552	
-landmark	Minien East Barangay Hall		near Mapandan	15.97682	120.48407	
+landmark	Minien East Barangay Hall		near Urdaneta	15.97682	120.48407	
 landmark	Minolos Barangay Hall		Barili	10.10319	123.47350	
 landmark	Minoyan Barangay Hall		Murcia	10.52001	123.10018	
 landmark	Mintal Barangay Hall	New Mintal Barangay Hall	Davao City	7.09277	125.50247	
@@ -16064,6 +16158,7 @@ landmark	Molino 4 Barangay Hall		Bacoor	14.37966	120.97668
 landmark	Molino 5 Barangay Hall		Bacoor	14.39648	120.96887	
 landmark	Molino Doctors Hospital		Bacoor	14.41073	120.97633	
 landmark	Molino IV Barangay Hall		Bacoor	14.37138	120.98084	
+landmark	Molino Town Center		near Bacoor	14.37215	120.97950	
 landmark	Molino VI Barangay Hall	Molino 6 Barangay Hall	Bacoor	14.41393	120.98246	
 landmark	Molvina Commercial Complex		Antipolo	14.62296	121.11491	
 landmark	Mompolia Barangay Hall		near Hingyon	16.85420	121.11186	
@@ -16099,6 +16194,7 @@ landmark	Mount Carmel Medical Center		Bocaue	14.78394	120.93291
 landmark	Mount Samat Medical Center		Pilar	14.64377	120.53955	
 landmark	Mount of Blessings Hospital		Libungan	7.24420	124.51500	
 landmark	Mountain View Barangay Hall		Mariveles	14.45335	120.57399	
+landmark	Mountview Industrial Complex		Carmona	14.29139	121.01842	
 landmark	Mountview Industrial Complex 2		Carmona	14.28240	121.01428	
 landmark	Mr. DIY		Calbayog	12.06816	124.59339	
 landmark	Mt. Zion Emission Testing Center		near La Trinidad	16.44475	120.58022	
@@ -16113,7 +16209,7 @@ landmark	Mulapula Barangay Hall		near Bingawan	11.19250	122.59678
 landmark	Mulawin Barangay Hall		San Jose del Monte	14.80652	121.06690	
 landmark	Mulig Barangay Hall		Davao City	7.08262	125.45921	
 landmark	Mulondo Municipal Hall		Mulondo	7.91670	124.36164	
-landmark	Multi Link Tire Exchange and Service Center		near Norzagaray	14.91310	121.02935	
+landmark	Multi Link Tire Exchange and Service Center		near Angat	14.91310	121.02935	
 landmark	Multi Purpose Hall		Busuanga	11.99328	119.86848	
 landmark	Multi Purpose Hall		Pasig	14.55113	121.09145	
 landmark	Multi-Purpose Hall		Pasig	14.54764	121.08091	
@@ -16244,6 +16340,7 @@ landmark	Naga		Naga	13.61962	123.18588
 landmark	Naga City General Hospital	NCGH	Naga	13.62719	123.20829	
 landmark	Naga City Hall		Naga	13.62609	123.19865	
 landmark	Naga City Hall of Justice		Naga	13.62587	123.19803	
+landmark	Naga Power Complex		near Naga	10.21834	123.75889	
 landmark	Nagasi Barangay Hall		La Carlota	10.40047	122.97334	
 landmark	Nagbo-alao Barangay Hall		Basay	9.39156	122.66542	
 landmark	Nagcarlan District Hospital		Nagcarlan	14.13462	121.41624	
@@ -16372,8 +16469,9 @@ landmark	Negros Oriental 1st District Engineering Office		Bindoy	9.77664	123.145
 landmark	Negros Oriental Provincial Hospital		Dumaguete	9.32244	123.30030	
 landmark	Negros Oriental Regional Trial Court		Bayawan	9.38250	122.78925	
 landmark	Negros Polymedic Hospital		Sibulan	9.34675	123.28621	
-landmark	Neopolitan Business Park		near San Mateo	14.72937	121.05832	
+landmark	Neopolitan Business Park		near Quezon City	14.72937	121.05832	
 landmark	Nephrology Center of Davao		Davao City	7.09576	125.61699	
+landmark	Nepo Center		near Angeles	15.13353	120.58583	
 landmark	Nepo Mall		Angeles	15.13503	120.58855	
 landmark	Nepo Mall		Jaen	15.34033	120.91519	
 landmark	Nepo Mart		Alaminos	16.15544	119.98089	
@@ -16395,6 +16493,7 @@ landmark	New Cabugao Municipal Hall		Cabugao	17.79458	120.45526
 landmark	New Camiling Barangay Hall		Carmen	7.38198	125.66863	
 landmark	New Canaan Barangay Hall		Titay	7.89040	122.66080	
 landmark	New Carmen Barangay Hall		Davao City	7.17023	125.54911	
+landmark	New Cavite Government Center		near Trece Martires	14.28805	120.85301	
 landmark	New City Hall Socio-Economic and Multi-Purpose Building		Dasmariñas	14.33312	120.95270	
 landmark	New Corella Municipal Hall		New Corella	7.58748	125.82412	
 landmark	New Cortez Barangay Hall		New Corella	7.55236	125.84501	
@@ -16404,6 +16503,7 @@ landmark	New Era Barangay Hall		Quezon City	14.66477	121.05948
 landmark	New Era General Hospital		Quezon City	14.66433	121.06669	
 landmark	New Gumiad Barangay Hall			16.08866	121.35062	
 landmark	New Imus City Hall		Imus	14.39019	120.91975	
+landmark	New Imus City Hall Complex		Imus	14.39025	120.92012	
 landmark	New Israel Barangay Hall		Makilala	6.92294	125.19072	
 landmark	New Israel Youthville Paradise Recreational Park		Makilala	6.91988	125.19323	
 landmark	New Justice Hall		Puerto Princesa	9.78502	118.73162	
@@ -16423,6 +16523,7 @@ landmark	New Parada Barangay Hall		Santa Maria	14.80955	120.99071
 landmark	New Peñarrubia Municipal Hall	New Penarrubia Municipal Hall	Peñarrubia	17.55270	120.65137	
 landmark	New Poblacion Barangay Hall		La Trinidad	16.45392	120.57523	
 landmark	New Sambog Barangay Hall		New Corella	7.60004	125.80162	
+landmark	New Silang Municipal Government Administrative Center		near Silang	14.23927	120.97782	
 landmark	New Silang Municipal Hall		Silang	14.23888	120.97876	
 landmark	New Sinai MDI Hospital		Santa Rosa	14.31767	121.09867	
 landmark	New Tagaytay City Hall Complex		near Tagaytay	14.09650	120.93814	
@@ -16463,6 +16564,7 @@ landmark	North Caloocan City Hall		Caloocan	14.75054	121.05406
 landmark	North Caloocan Doctors Hospital		Caloocan	14.76608	121.08469	
 landmark	North Daang Hari Multi-purpose Hall		Taguig	14.48586	121.04837	
 landmark	North Fundidor Barangay Hall		Iloilo City	10.69143	122.53408	
+landmark	North Gate Industrial Park	Northgate Industrial Park; Northgate Industrial Subdivision	near Valenzuela	14.72401	120.98271	
 landmark	North General Hospital		Cebu City	10.37320	123.91456	
 landmark	North Luzon Adventist Hospital		near Sison	16.19330	120.51525	
 landmark	North Luzon Aero Industrial Park		near Binalonan	16.05032	120.57746	
@@ -16470,7 +16572,7 @@ landmark	North Poblacion Barangay Hall		Jimalalud	9.98030	123.20155
 landmark	North Poblacion Barangay Hall		San Fernando	10.16501	123.70779	
 landmark	North Poblacion Barangay Hall		Valencia	9.28217	123.24340	
 landmark	North Poblacion Barangay Hall		near Jose Panganiban	14.28946	122.69172	
-landmark	North Point Industrial Park		near Plaridel	14.86409	120.88779	
+landmark	North Point Industrial Park		near Guiguinto	14.86409	120.88779	
 landmark	North Ridge Park Multipurpose Hall		Quezon City	14.71281	121.05268	
 landmark	North Sanitary Camp Barangay Hall		Baguio	16.42943	120.59826	
 landmark	North Star Mall		near Gamu	17.09826	121.85474	
@@ -16480,7 +16582,7 @@ landmark	North Walk 1		San Fernando	15.04298	120.68460
 landmark	North Wing Expansion		Bacolod	10.67247	122.94463	
 landmark	North mall		Caloocan	14.65431	120.98419	
 landmark	NorthDrive Mall		Mandaue	10.32197	123.93375	
-landmark	Northeastern Leyte Agri-Pinoy Trading Center (Javier Trading Center)	NELAPTC	near Abuyog	10.77305	124.98611	
+landmark	Northeastern Leyte Agri-Pinoy Trading Center (Javier Trading Center)	NELAPTC	near Javier	10.77305	124.98611	
 landmark	Northern Benguet District Hospital		near Buguias	16.78711	120.81629	
 landmark	Northern Cagayan District Hospital		Sanchez Mira	18.60517	121.17241	
 landmark	Northern Kabuntalan Municipal Hall		Northern Kabuntalan	7.19196	124.45364	
@@ -16530,7 +16632,7 @@ landmark	Numancia Commercial Center		Del Carmen	9.86852	125.96900
 landmark	Numancia Town Hall		Numancia	11.70383	122.32873	
 landmark	Nurcia Barangay Hall		near Cortes	9.27086	126.13868	
 landmark	Nuro Barangay Hall		near North Upi	7.01104	124.16288	
-landmark	Nuvali TechnoHub		near Cabuyao	14.23758	121.06048	
+landmark	Nuvali TechnoHub		near Santa Rosa	14.23758	121.06048	
 landmark	O-ong Barangay Hall		Banaue	16.86968	121.06513	
 landmark	OFW Hospital		San Fernando	15.08059	120.63716	
 landmark	OISCA Bago Training Center		near Bacolod	10.58205	122.93493	
@@ -16550,6 +16652,7 @@ landmark	Ocaña Barangay Hall		Carcar	10.06576	123.62717
 landmark	Occidental Mindoro Provincial Capitol		Mamburao	13.22217	120.60723	
 landmark	Occidental Mindoro Provincial Government Center	Occidental Mindoro Provincial Capitol Complex	near Mamburao	13.22183	120.60776	
 landmark	Occidental Mindoro Provincial Hospital		Mamburao	13.23090	120.58628	
+landmark	Occupational Safety & Health Center		Quezon City	14.65329	121.03761	
 landmark	Octabon Building		Santo Tomas	14.10833	121.14342	
 landmark	Odeon Terminal Mall		Manila	14.60398	120.98228	
 landmark	Odiongan Barangay Hall		Gingoog	8.84834	125.16778	
@@ -16578,6 +16681,7 @@ landmark	Old Devine mercy hospital		Tuguegarao	17.61579	121.72931
 landmark	Old Executive Building		Ormoc	11.00476	124.60835	
 landmark	Old Hospital		Lakewood	7.85807	123.15373	
 landmark	Old Imus City Hall Annex Building		Imus	14.42847	120.93588	
+landmark	Old Imus City Hall Complex		Imus	14.42857	120.93590	
 landmark	Old Imus City Hall Main Building	Old Imus Municipal Hall	Imus	14.42874	120.93596	
 landmark	Old Mahayag Barangay Hall		Catbalogan	11.84548	124.82092	
 landmark	Old Municipal Hall		Tanauan	14.08501	121.15284	
@@ -16939,6 +17043,7 @@ landmark	Pandaitan Barangay Hall		Davao City	7.40134	125.54751
 landmark	Pandami Municipal Hall		Pandami	5.54240	120.80130	
 landmark	Pandan Barangay Hall		Bogo	11.04827	124.00706	
 landmark	Pandan Barangay Hall		near Bacnotan	16.73289	120.34240	
+landmark	Pandan Community Fish Landing Center		near Caoayan	17.53496	120.37101	
 landmark	Pandan District Hospital		Pandan	14.04659	124.17113	
 landmark	Pandan Municipal Hall		Pandan	14.04433	124.17017	
 landmark	Pandan Town Hall		Pandan	11.72040	122.09615	
@@ -17053,7 +17158,7 @@ landmark	Paranas Old Municipal Hall		near Paranas	11.77188	125.02276
 landmark	Parang Barangay Hall		near Madrid	9.28172	125.94228	
 landmark	Parang Municipal Hall		Parang	7.37568	124.26742	
 landmark	Parañaque City Hall		Parañaque	14.47054	121.02231	
-landmark	Parañaque City Hall Complex		near Las Piñas	14.47065	121.02232	
+landmark	Parañaque City Hall Complex		near Parañaque	14.47065	121.02232	
 landmark	Paredes Medical Center and Hospital		Imus	14.41295	120.94056	
 landmark	Parena Barangay Hall		Carigara	11.29856	124.71240	
 landmark	Pari-an Barangay Hall		Cebu City	10.29909	123.90315	
@@ -17061,10 +17166,11 @@ landmark	Parian Barangay Hall		Calamba	14.21401	121.15083
 landmark	Parian Barangay Hall		Mexico	15.06615	120.71864	
 landmark	Parian Oeste Barangay Hall		Nasugbu	14.08696	120.63138	
 landmark	Paril Barangay Hall		Kalamansig	6.46023	124.04248	
-landmark	Park Terrace		near Mandaue	10.35648	123.91491	
-landmark	Park Triangle Corporate Plaza, North Tower		near Pateros	14.55296	121.05370	
+landmark	Park Terrace		near Cebu City	10.35648	123.91491	
+landmark	Park Triangle Corporate Plaza, North Tower		near Taguig	14.55296	121.05370	
 landmark	Parklea		Mandaluyong	14.58138	121.05294	
 landmark	Parkmall		Mandaue	10.32489	123.93391	
+landmark	Parkson E-Com		near Imus	14.42509	120.94277	
 landmark	Parqal		Parañaque	14.52693	120.98754	
 landmark	Partida Barangay Hall		San Miguel	15.20754	121.02017	
 landmark	Parulog Barangay Hall		Bacolor	15.01153	120.64357	
@@ -17080,6 +17186,7 @@ landmark	Paseo de Bacoor		Bacoor	14.40702	120.97292
 landmark	Pasig Barangay Hall		Candaba	15.09492	120.81952	
 landmark	Pasig City Children's Hospital	Child's Hope Children's Hospital	Pasig	14.56197	121.07444	
 landmark	Pasig City General Hospital	PCGH	Pasig	14.57244	121.09923	
+landmark	Pasig City Parking & Impounding Area		near Pasig	14.56115	121.08218	
 landmark	Pasig Doctors Medical Center		Pasig	14.60085	121.09226	
 landmark	Pasig Regional Trial Court		Pasig	14.55965	121.08265	
 landmark	Pasil Municipal Hall		near Pasil	17.38949	121.15995	
@@ -17117,7 +17224,7 @@ landmark	Patnongon Town Hall		Patnongon	10.91391	121.99567
 landmark	Patong Barangay Hall		near San Miguel	8.93827	126.00720	
 landmark	Patong Patong Barangay Hall		near Janiuay	10.99837	122.47294	
 landmark	Patong-patong Barangay Hall		near Madrid	9.26348	125.94769	
-landmark	Patricia Paraiso Complex		near Caloocan	14.63431	120.97405	
+landmark	Patricia Paraiso Complex		near Manila	14.63431	120.97405	
 landmark	Patricia Rellosa-Sarabia, DMD		Siniloan	14.42093	121.44590	
 landmark	Patrocinio Barangay Hall		Santa Josefa	7.97757	126.05055	
 landmark	Patubig Barangay Hall		Marilao	14.77745	120.95953	
@@ -17161,6 +17268,7 @@ landmark	People's Center Compund		Palapag	12.54578	125.11558
 landmark	People's Palace		Balingasag	8.74240	124.77454	
 landmark	People's Palace	New Cotabato City Hall	Cotabato City	7.19719	124.23484	
 landmark	People's Plaza		near Pagadian	7.82234	123.43785	
+landmark	People's Technology Complex		near Carmona	14.31911	121.05716	
 landmark	People’s Hall		Malaybalay	8.16245	125.12644	
 landmark	Perez Barangay Hall		Bulakan	14.76897	120.89512	
 landmark	Perez Barangay Hall		Meycauayan	14.76483	120.99704	
@@ -17172,11 +17280,14 @@ landmark	Perpetual Succour Hospital		Cebu City	10.31483	123.89955
 landmark	Pescadores Barangay Hall		Candaba	15.09077	120.82717	
 landmark	Pescadores Barangay Hall Annex		Candaba	15.09165	120.82758	
 landmark	Peter Paul Hospital		Candelaria	13.92624	121.42334	
+landmark	Pettit Baracks Complex		Zamboanga	6.90341	122.07939	
 landmark	Peuriculture Hospital		General Santos	6.11357	125.17119	
 landmark	Peña Barangay Hall		Calbayog	12.19185	124.40080	
 landmark	Peñafrancia Barangay Hall		Daraga	13.12975	123.70341	
 landmark	Peñafrancia Barangay Hall		Naga	13.63372	123.19548	
 landmark	Peñaplata Barangay Hall		Samal	7.07442	125.70793	
+landmark	PhilExcel Business Park		near Mabalacat	15.17362	120.53226	
+landmark	PhilJA Training Center		Tagaytay	14.11632	120.95717	
 landmark	Philflex Bay Center		Pasay	14.53119	120.98681	
 landmark	Philippine Airlines Complex		near Lapu-Lapu	10.31828	123.98093	
 landmark	Philippine Airlines Inflight Center		Pasay	14.51184	121.00711	
@@ -17187,6 +17298,7 @@ landmark	Philippine General Hospital	PGH	Manila	14.57777	120.98566	1
 landmark	Philippine Heart Center		Quezon City	14.64392	121.04842	
 landmark	Philippine International Convention Center		Pasay	14.55418	120.98314	
 landmark	Philippine Medical Tests System		Quezon City	14.63588	121.02460	
+landmark	Philippine National Oil Company Industrial Park		near Mariveles	14.49827	120.60526	
 landmark	Philippine National Police General Hospital	PNP General Hospital	Quezon City	14.60962	121.05209	
 landmark	Philippine Navy Hospital		Taguig	14.53028	121.03166	
 landmark	Philippine Orthopedic Hospital		Quezon City	14.62780	121.00335	
@@ -17194,14 +17306,14 @@ landmark	Philippine Packing Agricultural Export Processing Zone		near Tagoloan	8
 landmark	Philippine Public Safety College - Regional Training Center 6		near Bacolod	10.63759	122.96634	
 landmark	Philippine Rabbit Central Maintenance Complex		near Tarlac City	15.48569	120.60096	
 landmark	Philippine Red Cross		Batangas City	13.76583	121.06525	
-landmark	Philippine Red Cross Logistics & Training Center		near Olongapo	14.78117	120.28616	
+landmark	Philippine Red Cross Logistics & Training Center		near Morong	14.78117	120.28616	
 landmark	Philippine Space Communications Center	Philcomsat Compound	near Baras	14.58489	121.29418	
 landmark	Philippine Trade Center, Inc.		near Cotabato City	7.23034	124.24768	
 landmark	Philippine-Korea Friendship Center		Taguig	14.52516	121.04584	
 landmark	Philippine-Korean Industrial Park		near San Pedro	14.34690	121.01912	
 landmark	Phillips Memorial Hospital	PMH	Manolo Fortich	8.32575	124.81723	
 landmark	Philsaga Mining Hospital		Bunawan	8.25185	126.03743	
-landmark	Phoenix Sun Business Park		near Marikina	14.61360	121.07572	
+landmark	Phoenix Sun Business Park		near Quezon City	14.61360	121.07572	
 landmark	Physical Medicine & Rehabilitation Malolos		Malolos	14.85562	120.81189	
 landmark	Piagapo Municipal Hall		Piagapo	8.01070	124.23711	
 landmark	Pias Barangay Hall		Porac	15.02154	120.55970	
@@ -17620,7 +17732,7 @@ landmark	Polong Norte Barangay Hall		Malasiqui	15.90123	120.42268
 landmark	Polonuling Barangay Hall		Tupi	6.28649	124.96800	
 landmark	Polymedic Medical Plaza		Cagayan de Oro	8.49828	124.63035	
 landmark	Polymedical Taal		Taal	13.88599	120.94202	
-landmark	Pombrera Business Park		near Santa Rita	14.97975	120.61599	
+landmark	Pombrera Business Park		near Guagua	14.97975	120.61599	
 landmark	Ponferrada Polymedic Hospital		Guiuan	11.04207	125.73112	
 landmark	Pong-on Barangay Hall		near San Agustin	8.77505	126.22653	
 landmark	Pongayan Barangay Hall		Kapangan	16.56105	120.59439	
@@ -17686,10 +17798,11 @@ landmark	Primark Town Center	Primark Supermall	Tacloban	11.21559	124.99631
 landmark	Primark Town Center Cauayan		Cauayan	16.94070	121.76767	
 landmark	Primark Town Center Mactan		Lapu-Lapu	10.29622	123.98389	
 landmark	Primark Town Center Noveleta		Noveleta	14.42799	120.88168	
+landmark	Prime Estates Iloilo		near Iloilo City	10.70550	122.55879	
 landmark	Prime Global Care Medical Center Inc.		Bacoor	14.39796	120.97434	
 landmark	Primera Clubhouse		Bacoor	14.39964	120.99897	
 landmark	Primera Parang Barangay Hall		Lumban	14.29209	121.46026	
-landmark	Primero Uno Cars & Tire Service Center		near Angeles	15.11158	120.61221	
+landmark	Primero Uno Cars & Tire Service Center		near San Fernando	15.11158	120.61221	
 landmark	Primicias Barangay Hall		Bautista	15.79025	120.55411	
 landmark	Prince Hypermart		San Francisco	10.64358	124.37889	
 landmark	Prince Mall		near Maasin	10.13338	124.83918	
@@ -17718,6 +17831,7 @@ landmark	Provincial Capitol of Occidental Negros	Negros Occidental Provincial Ca
 landmark	Provincial Capitol of Zamboanga del Sur		Pagadian	7.82824	123.43079	
 landmark	Provincial Heath Office		near Borongan	11.61104	125.43244	
 landmark	Provincial Malward		San Fernando	15.02322	120.68838	
+landmark	Pryce Business Park		near Davao City	7.08381	125.61107	
 landmark	Pucsusan Barangay Hall		Baguio	16.41800	120.62883	
 landmark	Pud-Pud Hospital		near Sogod	10.39744	124.98504	
 landmark	Pudo Barangay Hall		Pilar	13.00341	123.70756	
@@ -17882,7 +17996,7 @@ landmark	RIS Industrial Complex		near Guiguinto	14.83250	120.88194
 landmark	RIZAL CAGAYAN Municipal Trial Court		Rizal	17.79874	121.44139	
 landmark	RM Mall		near Castillejos	14.92894	120.20451	
 landmark	RMJR Grain Center Corporation		near Baliwag	14.96968	120.89610	
-landmark	RMT Industrial Complex	RMT	near San Pedro	14.37467	121.05081	
+landmark	RMT Industrial Complex	RMT	near Muntinlupa	14.37467	121.05081	
 landmark	RPHS II		Antipolo	14.57824	121.18608	
 landmark	RS City Square		San Fernando	15.04915	120.66714	
 landmark	RTC		Cotabato City	7.19825	124.24507	
@@ -17980,6 +18094,7 @@ landmark	Renmar Hospital		near Santiago	16.68725	121.54282
 landmark	Reparo Barangay Hall		Nasugbu	14.07469	120.69098	
 landmark	Research Institute for Tropical Medicine	RITM	Muntinlupa	14.40992	121.03698	
 landmark	Retuerma General Hospital		near Guinobatan	13.18941	123.60346	
+landmark	Revilla Business Park		near Bacoor	14.43956	120.94808	
 landmark	Reyes Barangay Hall		Banga	6.42941	124.77446	
 landmark	Reyes-Ulep Clinic and Hospital		Santa Maria	17.36609	120.48193	
 landmark	Rhine Industrial Zone		near Valenzuela	14.70452	120.95588	
@@ -17994,6 +18109,7 @@ landmark	Rillo Barangay Hall		Tuy	14.01792	120.72838
 landmark	Rimos No. 3 Barangay Hall		Luna	16.87141	120.39473	
 landmark	Rio Chico Barangay Hall		General Tinio	15.36202	121.06651	
 landmark	Rissing Barangay Hall		Luna	16.84884	120.43137	
+landmark	River Grove Lifestyle Center		near Dagupan	16.02678	120.32121	
 landmark	Rivera Barangay Hall		San Juan	14.60495	121.02084	
 landmark	Rivera Medical Center		Panabo	7.31309	125.68540	
 landmark	Riverbanks Center		Marikina	14.63099	121.08291	
@@ -18141,6 +18257,7 @@ landmark	Roxas Memorial Provincial Hospital		Roxas City	11.58808	122.75283
 landmark	Roxas Memorial Provincial Hospital OPD		Roxas City	11.52376	122.75412	
 landmark	Roxas Municipal Hall		Roxas	12.59045	121.51656	
 landmark	Roxas Municipal Hall		Roxas	17.12098	121.61957	
+landmark	Royal King Commercial Center		Dasmariñas	14.30084	120.95461	
 landmark	Royal Mall		Bayambang	15.80995	120.45739	
 landmark	Royal Place		Quezon City	14.67713	121.08543	
 landmark	Royal Rays Food Hub		near Dagupan	16.05301	120.33609	
@@ -18158,7 +18275,7 @@ landmark	S.M. Lao Memorial City General Hospital		Ozamiz	8.15401	123.85437
 landmark	S.M. Villa Barangay Hall		Janiuay	10.95199	122.50274	
 landmark	SAN AGUSTIN BRGY. HALL		Lubao	14.92691	120.57586	
 landmark	SAN MIGUEL MUNICIPAL TRIAL COURT ( MTC ) BULACAN		San Miguel	15.14037	120.97736	
-landmark	SAND Hub	San Antonio Digital Hub	near San Pedro	14.36882	121.04155	
+landmark	SAND Hub	San Antonio Digital Hub	near Muntinlupa	14.36882	121.04155	
 landmark	SB Building		Dimiao	9.60581	124.16273	
 landmark	SBMA Dispensary		Olongapo	14.82131	120.27661	
 landmark	SDS Medical Center		Marikina	14.63945	121.11002	
@@ -18264,6 +18381,7 @@ landmark	SM Lanang Premier	SM Lanang	Davao City	7.09896	125.63090
 landmark	SM Makati		Makati	14.54974	121.02673	
 landmark	SM Makati Annex		Makati	14.54911	121.02726	
 landmark	SM Mall of Asia	MOA; Mall of Asia; SM MOA	Pasay	14.53516	120.98198	1
+landmark	SM Mall of Asia Complex		Pasay	14.53677	120.98343	
 landmark	SM Marketmall Dasmariñas		Dasmariñas	14.32831	120.95998	
 landmark	SM Megamall	Megamall; SM	Mandaluyong	14.58455	121.05646	1
 landmark	SM North Block		Iloilo City	10.71629	122.55073	
@@ -18276,6 +18394,7 @@ landmark	SM South Point		Iloilo City	10.71280	122.55162
 landmark	SM Southmall		Las Piñas	14.43262	121.01022	
 landmark	SM at Iloilo Central Market		Iloilo City	10.69273	122.56958	
 landmark	SM at Iloilo Terminal Market		Iloilo City	10.69248	122.56430	
+landmark	SMC Complex	San Miguel Brewery	near Mandaue	10.33290	123.93061	
 landmark	SNW		Catanauan	13.59163	122.32855	
 landmark	SOGOD RHU & BIRTHING FACILITY		Sogod	10.38491	124.98169	
 landmark	SOLANA MCTC COURT		Solana	17.65000	121.69016	
@@ -18339,6 +18458,7 @@ landmark	Saguiaran Municipal Hall		Saguiaran	8.03422	124.26894
 landmark	Saguing Barangay Hall		Dinalupihan	14.86173	120.43998	
 landmark	Saguing Barangay Hall		Makilala	6.97889	125.07990	
 landmark	Sagunto Multipurpose Hall		near Sison	16.19817	120.51869	
+landmark	Sagñay Municipal Hall Complex		near Sagñay	13.60526	123.52235	
 landmark	Sahud Ulan Barangay Hall	Sahud-Ulan Barangay Hall	Tanza	14.37119	120.82381	
 landmark	Saint Andre Maternity and General Hospital		Capas	15.33471	120.58934	
 landmark	Saint Anthony Infirmary		Tabaco	13.35243	123.68698	
@@ -18904,7 +19024,7 @@ landmark	San Luis Municipal Hall		San Luis	15.03908	120.78927
 landmark	San Luis Municipal Hall		San Luis	8.49911	125.73799	
 landmark	San Luis Village Barangay Hall		Baguio	16.40570	120.57665	
 landmark	San Manuel Barangay Hall		Puerto Princesa	9.77916	118.75756	
-landmark	San Manuel Integrated Renewable Power Facility Hub		near San Manuel	16.06457	120.64841	
+landmark	San Manuel Integrated Renewable Power Facility Hub		near Binalonan	16.06457	120.64841	
 landmark	San Manuel Municipal Hall		near San Manuel	17.02878	121.62967	
 landmark	San Manuel Town Hall		San Manuel	15.79940	120.60718	
 landmark	San Manuel Town Hall		San Manuel	16.06391	120.67018	
@@ -18955,7 +19075,7 @@ landmark	San Miguel Barangay Hall		Santo Tomas	14.09731	121.16144
 landmark	San Miguel Barangay Hall		Tanjay	9.45320	123.15282	
 landmark	San Miguel Barangay Hall		Tarlac City	15.43249	120.59743	
 landmark	San Miguel Barangay Hall		near Baggao	17.84103	121.91951	
-landmark	San Miguel Corporation Training Center		near Alfonso	14.05920	120.84681	
+landmark	San Miguel Corporation Training Center		near Laurel	14.05920	120.84681	
 landmark	San Miguel District Hospital		San Miguel	15.13679	120.96495	
 landmark	San Miguel Municipal Hall		San Miguel	15.14041	120.97739	
 landmark	San Miguel Municipal Hall		San Miguel	7.64836	123.26748	
@@ -19069,6 +19189,7 @@ landmark	San Rafael Barangay Hall		Tarlac City	15.45265	120.59923
 landmark	San Rafael Baranggay Hall		near Maasin	10.20952	124.86887	
 landmark	San Rafael Baraŋgay Hall		near Taft	11.82879	125.27594	
 landmark	San Rafael Community Hospital		San Rafael	14.95695	120.96402	
+landmark	San Rafael Government Center		near San Rafael	14.98242	120.92845	
 landmark	San Rafael III Barangay Hall		Noveleta	14.43473	120.87817	
 landmark	San Rafael IV Barangay Hall		Noveleta	14.44894	120.88010	
 landmark	San Rafael Municipal Hall		near San Rafael	11.17635	122.82823	
@@ -19139,7 +19260,7 @@ landmark	San Sebastian Barangay Hall		Tarlac City	15.47145	120.59720
 landmark	San Sebastian District Hospital		Sablayan	12.84540	120.78754	
 landmark	San Sebastian Municipal Hall		San Sebastian	11.71010	125.01706	
 landmark	San Simon Barangay Hall		Dasmariñas	14.31905	120.97148	
-landmark	San Simon Industrial park		near San Simon	15.01493	120.75178	
+landmark	San Simon Industrial park		near Minalin	15.01493	120.75178	
 landmark	San Simon Municipal Hall		San Simon	14.98484	120.75162	
 landmark	San Simon West Barangay Hall		Aringay	16.39080	120.37728	
 landmark	San Sotero Barangay Hall		Santa Ignacia	15.53568	120.40737	
@@ -19208,6 +19329,7 @@ landmark	Santa Ana Barangay Hall		Barili	10.11705	123.51296
 landmark	Santa Ana Barangay Hall		San Francisco	8.50028	125.96014	
 landmark	Santa Ana Barangay Hall	Sta. Ana Barangay Hall	Taguig	14.52797	121.07689	
 landmark	Santa Ana Barangay Hall (Main)	Sta. Ana Barangay Hall	Taytay	14.56557	121.12664	
+landmark	Santa Ana Food Park		near Santa Ana	15.08621	120.76546	
 landmark	Santa Ana Hospital		Manila	14.58343	121.01616	
 landmark	Santa Ana Municipal Hall		Santa Ana	18.45753	122.14289	
 landmark	Santa Ana Town Hall		Santa Ana	15.08403	120.76297	
@@ -19324,7 +19446,7 @@ landmark	Santa Maria Barangay Hall		near San Jacinto	16.05493	120.45669
 landmark	Santa Maria Barangay Hall		near Tagbina	8.37001	126.21102	
 landmark	Santa Maria Commercial Park		near Santa Maria	14.81853	120.96105	
 landmark	Santa Maria Hall of Justice		Santa Maria	14.81958	120.96172	
-landmark	Santa Maria Industrial Park		near San Jose del Monte	14.84515	121.01160	
+landmark	Santa Maria Industrial Park		near Santa Maria	14.84515	121.01160	
 landmark	Santa Maria Magdalena Barangay Hall		San Pablo	14.09441	121.30301	
 landmark	Santa Maria Municipal Hall		Santa Maria	14.47030	121.42301	
 landmark	Santa Maria Municipal Hall		Santa Maria	14.81933	120.96042	
@@ -19538,6 +19660,7 @@ landmark	Sasmuan Municipal Hall		Sasmuan	14.93635	120.62227
 landmark	Sato Maternity Clinic		Carcar	10.10398	123.64103	
 landmark	Saub Barangay Hall		Matanao	6.61571	125.16156	
 landmark	Saunterfield Building		Cainta	14.58351	121.12349	
+landmark	Savano Park		near San Jose del Monte	14.78239	121.07326	
 landmark	Save More Canduman		Mandaue	10.36255	123.94885	
 landmark	Saver's Mall		Angeles	15.16237	120.59066	
 landmark	Saveway Shoppers Mall		Lemery	13.87951	120.91738	
@@ -19557,6 +19680,7 @@ landmark	Sebang Barangay Hall		Buguias	16.73918	120.84596
 landmark	Sebario Barangay Hall		San Lorenzo	10.52781	122.67908	
 landmark	Sebaste Community Hospital		Sebaste	11.58805	122.09468	
 landmark	Sebitanan Barangay Hall		Sasmuan	14.84451	120.61699	
+landmark	Second East Metro Manila Flood Control Operation District		near Taguig	14.55835	121.06625	
 landmark	Segunda Parang Barangay Hall		Lumban	14.29438	121.46116	
 landmark	Semba Barangay Hall		near Cotabato City	7.18042	124.21290	
 landmark	Semong Barangay Hall		Kapalong	7.63504	125.65282	
@@ -19701,6 +19825,7 @@ landmark	Sky Nature Park		Malungon	6.36479	125.27000
 landmark	Skyline Hospital and Medical Center		San Jose del Monte	14.79826	121.07055	
 landmark	Skymart General Trias		General Trias	14.29297	120.90958	
 landmark	Skytech IT Park		near Mabalacat	15.19109	120.58243	
+landmark	Smallville Business Complex		near Iloilo City	10.70480	122.55138	
 landmark	Smart Barangay Hall		Gonzaga	18.26016	121.99659	
 landmark	SoMo	South Molino	Bacoor	14.38345	120.98135	
 landmark	Sobredillo, Barangay Hall		Caba	16.42837	120.35859	
@@ -19758,7 +19883,7 @@ landmark	South Cotabato Provincial Capitol Complex		near Koronadal	6.49339	124.8
 landmark	South Cotabato Provincial Hospital		Koronadal	6.49286	124.83904	
 landmark	South Davao Medical Specialist Hospital		Padada	6.64802	125.34653	
 landmark	South Drive Barangay Hall		Baguio	16.40916	120.61080	
-landmark	South Horizon Business Park		near Carmona	14.30838	121.03273	
+landmark	South Horizon Business Park		near General Mariano Alvarez	14.30838	121.03273	
 landmark	South Imus Specialist Hospital		Imus	14.37676	120.93456	
 landmark	South Lamidan Barangay Hall		Don Marcelino	6.08780	125.70285	
 landmark	South Park Center		Muntinlupa	14.41166	121.04685	
@@ -19787,6 +19912,7 @@ landmark	Southern Poblacion Barangay Hall		San Francisco	10.62604	124.36868
 landmark	Southern Tagalog Regional Hospital	STRH; BDH	Bacoor	14.44132	120.94711	
 landmark	Southseas Mall		Cotabato City	7.22302	124.24886	
 landmark	Southwestern Poblacion		near Calamba	8.56119	123.64155	
+landmark	Southwoods Industrial Park		near General Mariano Alvarez	14.30592	121.03336	
 landmark	Southwoods Mall		Biñan	14.33145	121.05022	
 landmark	Sparkle Tooth Dental Clinic		Santa Rosa	14.26357	121.07888	
 landmark	Specialist Group Hospital and Trauma Center		Dagupan	16.03089	120.32913	
@@ -19865,12 +19991,14 @@ landmark	Starplaza Agro		Muntinlupa	14.39758	121.04455
 landmark	State Center II	Sta Lucia Realty & Development, Inc.	Mandaluyong	14.59360	121.05721	
 landmark	Station Mall		Bamban	15.29481	120.61089	
 landmark	Station X		Malay	11.95696	121.93064	
+landmark	Steel Center Philippines		near Pasig	14.59793	121.08910	
 landmark	Steel Tensil Strenght Test Center (Tensile Testing Machine)		near Quezon City	14.69995	121.03320	
 landmark	Stella Maris Multi-Purpose Hall		Pasig	14.57743	121.08196	
 landmark	Stepmart Inocencio		Trece Martires	14.26024	120.87641	
-landmark	Sterling Industrial Park		near Marilao	14.77120	120.99491	
+landmark	Sterling Business Park		Marilao	14.77276	120.95217	
+landmark	Sterling Industrial Park		near Meycauayan	14.77120	120.99491	
 landmark	Sterling Square Mall		Meycauayan	14.75046	120.97496	
-landmark	Sterling Technopark		near General Mariano Alvarez	14.27094	121.01318	
+landmark	Sterling Technopark		near Carmona	14.27094	121.01318	
 landmark	Stern Mall		near Candon	17.18361	120.44453	
 landmark	Sto. Cristo Barangay Hall		Tabaco	13.35794	123.73523	
 landmark	Sto. Domingo Municipal Hall		Santo Domingo	13.23705	123.77738	
@@ -19894,9 +20022,9 @@ landmark	Subasta Barangay Hall		Davao City	7.14953	125.43819
 landmark	Subayon Barangay Hall		Toledo	10.34642	123.63247	
 landmark	Subic Barangay Hall		Baliwag	14.96089	120.90439	
 landmark	Subic Bay Medical Center		Morong	14.77613	120.30790	
-landmark	Subic Bay Space Center		near Olongapo	14.75958	120.27864	
+landmark	Subic Bay Space Center		near Morong	14.75958	120.27864	
 landmark	Subic District Hospital		Subic	14.88996	120.23747	
-landmark	Subic Techno Park		near Olongapo	14.79294	120.30363	
+landmark	Subic Techno Park		near Morong	14.79294	120.30363	
 landmark	Subusob Barangay Hall		Sallapadan	17.45352	120.75627	
 landmark	Subusub Barangay Hall		Rosario	16.22891	120.49310	
 landmark	Sucat		Muntinlupa	14.45233	121.05093	
@@ -19978,9 +20106,12 @@ landmark	Suyo Barangay Hall		Pidigan	17.56185	120.55821
 landmark	Suyo Municipal Hall		near Suyo	16.98380	120.51383	
 landmark	Sweetland Barangay Hall		near Buenavista	10.07880	124.10517	
 landmark	T'Boli Municipal Hall		T'Boli	6.21366	124.82265	
+landmark	T12 Polo Land Industrial Estates		near Guiguinto	14.82817	120.86694	
+landmark	TARI Estate		near Tarlac City	15.45544	120.64043	
 landmark	TBK Manufacturing Corporation		Tacloban	11.25397	124.97377	
-landmark	TESDA Complex		near Makati	14.52102	121.02937	
+landmark	TESDA Complex		near Taguig	14.52102	121.02937	
 landmark	TESDA Provincial Training Center		Davao City	7.09000	125.50165	
+landmark	TESDA Provincial Training Center - Antique	Antique Provincial Training Center	Hamtic	10.64089	121.97911	
 landmark	TESDA Regional Center		Batangas City	13.76107	121.06444	
 landmark	TESDA Regional Training Center Central Luzon - Guiguinto		near Guiguinto	14.83470	120.86610	
 landmark	TLZ Business Park		near Gerona	15.55161	120.59497	
@@ -20062,6 +20193,7 @@ landmark	Tagabuli Barangay Hall		Santa Cruz	6.81051	125.37691
 landmark	Tagakpan Barangay Hall		Davao City	7.12605	125.43133	
 landmark	Tagalag 3S Center		Valenzuela	14.72780	120.93802	
 landmark	Tagalag Barangay Hall		Valenzuela	14.72759	120.93763	
+landmark	Tagalag Solar Park		Valenzuela	14.72561	120.94007	
 landmark	Taganito Barangay Hall		near Claver	9.54158	125.82156	
 landmark	Tagapua Barangay Hall		San Francisco	8.51361	125.90650	
 landmark	Tagapul-an Municipal Hall		Tagapul-an	12.04844	124.15832	
@@ -20104,6 +20236,7 @@ landmark	Tagudin Town Hall	Tagudin Municipal Hall	Tagudin	16.93375	120.44516
 landmark	Tagudtungan Barangay Hall		Parang	7.34464	124.05817	
 landmark	Taguibo Barangay Hall		Mati	7.03383	126.20698	
 landmark	Taguig City General Hospital		Taguig	14.51446	121.07257	
+landmark	Taguig City Government Center		near Taguig	14.49051	121.05522	
 landmark	Taguig City Hall		Taguig	14.52884	121.06985	
 landmark	Taguig City Hall - Napindan Satellite Office		Taguig	14.54023	121.09629	
 landmark	Taguig City Satellite Office		Taguig	14.54542	121.05311	
@@ -20334,7 +20467,7 @@ landmark	Tawiran Public Clinic		Obando	14.74450	120.91103
 landmark	Tawog Barangay Hall		Sigma	11.43086	122.63757	
 landmark	Tayabas Capitol		Lucena	13.92845	121.61330	
 landmark	Tayabas Community Hospital Inc.		Tayabas	14.02086	121.59755	
-landmark	Tayaga Barangay Hall		near Claver	9.57272	125.73312	
+landmark	Tayaga Barangay Hall		near Claver	9.57271	125.73313	
 landmark	Tayamaan Barangay Hall		Mamburao	13.23003	120.57128	
 landmark	Tayasan Municipal Hall		Tayasan	9.92241	123.17162	
 landmark	Tayawan Barangay Hall		Bayawan	9.49993	122.74007	
@@ -20382,6 +20515,7 @@ landmark	Ternate Municipal Hall		Ternate	14.28432	120.72005
 landmark	The Airmen's Mall		Pasay	14.51686	121.02085	
 landmark	The Atrium		Iloilo City	10.70108	122.56812	
 landmark	The Black Nazarene Hospital, Inc.		San Nicolas	18.17400	120.59301	
+landmark	The District Dasmariñas		Dasmariñas	14.35972	120.98235	
 landmark	The District Imus		Imus	14.37082	120.93963	
 landmark	The District North Point		Talisay	10.72194	122.96224	
 landmark	The Exchange at Trinoma by Ayala Malls		Quezon City	14.65461	121.03227	
@@ -20394,6 +20528,7 @@ landmark	The Legends Food Park		near Basista	15.85515	120.40202
 landmark	The Link		Makati	14.55291	121.02413	
 landmark	The Link		Pasig	14.61987	121.10039	
 landmark	The Lord's Hospital		Meycauayan	14.73719	120.95798	
+landmark	The M-Hub at GenTri		General Trias	14.29286	120.91323	
 landmark	The MGM Square		Dipolog	8.58663	123.34399	
 landmark	The Market Place		Dumaguete	9.29929	123.30604	
 landmark	The MarketPlace Shopping Mall		Mandaluyong	14.59192	121.02544	
@@ -20458,6 +20593,7 @@ landmark	Tigbao Barangay Hall		Carigara	11.23761	124.71325
 landmark	Tigbauan Municipal Hall		Tigbauan	10.67402	122.37660	
 landmark	Tigbawan Barangay Hall		Tabuelan	10.87809	123.88700	
 landmark	Tigbe Barangay Hall		Norzagaray	14.86695	121.03773	
+landmark	Tigerland Agro-Industrial Economic Zone		near Batangas City	13.65722	121.04989	
 landmark	Tiglao Medical Center		Mabalacat	15.23056	120.57163	
 landmark	Tigman Barangay Hall		near Aborlan	9.36087	118.53275	
 landmark	Tignapoloan Barangay Hall		Cagayan de Oro	8.25282	124.57126	
@@ -20556,7 +20692,7 @@ landmark	Town & Country Commercial Arcade		Cainta	14.62125	121.10612
 landmark	Town Center Solana		Solana	17.65080	121.69163	
 landmark	Town hall		Limasawa	9.92425	125.07383	
 landmark	Townsite Barangay Hall		Mariveles	14.45741	120.59306	
-landmark	Toyota Batangas Vehicle Center		near San Pascual	13.79810	121.05992	
+landmark	Toyota Batangas Vehicle Center		near Batangas City	13.79810	121.05992	
 landmark	Tradetown		San Jose de Buenavista	10.75582	121.93487	
 landmark	Tram Plaza		Santa Rosa	14.29765	121.10768	
 landmark	Tranca Barangay Hall		Bay	14.13205	121.26224	
@@ -20675,7 +20811,7 @@ landmark	Tuy-an Barangay Hall		near Janiuay	10.92068	122.47337
 landmark	Tuyan Barangay Hall		Naga	10.22823	123.76750	
 landmark	Tuyo Barangay Hall		Balanga	14.69469	120.53768	
 landmark	Tuyom Barangay Hall		Carcar	10.08688	123.67650	
-landmark	Twin Acacia Commercial Complex		near Los Baños	14.17323	121.19775	
+landmark	Twin Acacia Commercial Complex		near Calamba	14.17323	121.19775	
 landmark	Two Brothers Commercial Complex		Cabugao	17.80014	120.45513	
 landmark	Two Mango		Cebu City	10.31007	123.89596	
 landmark	Two Shopping Center		Pasay	14.53625	120.99926	
@@ -20689,6 +20825,7 @@ landmark	UP Health Service		Quezon City	14.65991	121.07105
 landmark	UP Shopping Center		Quezon City	14.65971	121.06951	
 landmark	UP Village Barangay Hall		Quezon City	14.64804	121.05805	
 landmark	UPLB University Health Service	UPLB UHS; UHS	Los Baños	14.16266	121.23838	
+landmark	URC Sandoval DIstribution Center		near Pasig	14.55215	121.10055	
 landmark	UST Hospital Clinical Division		Manila	14.61225	120.98982	
 landmark	Uba Barangay Hall		near Cortes	9.29306	126.19749	
 landmark	Ubalde Barangay Hall		Davao City	7.09526	125.63567	
@@ -20815,6 +20952,7 @@ landmark	V-Mall		San Juan	14.60215	121.04972
 landmark	V. L. Makabali Memorial Hospital		San Fernando	15.03184	120.68891	
 landmark	V. Mapa		Manila	14.60409	121.01711	
 landmark	V.G.C Grains Processing Center		near Calapan	13.38014	121.16469	
+landmark	VCDRRMO Training Center		Valenzuela	14.74200	120.98946	
 landmark	VI-A Barangay Hall		San Pablo	14.07374	121.32340	
 landmark	VI-B Barangay Hall		San Pablo	14.07871	121.32355	
 landmark	VI-D Barangay Hall		San Pablo	14.07804	121.31886	
@@ -20868,6 +21006,7 @@ landmark	Ventura Mall Dasmariñas		Dasmariñas	14.31702	120.96546
 landmark	Veranza Mall of GenSan		General Santos	6.11650	125.18796	
 landmark	Vergara Barangay Hall		Mandaluyong	14.57809	121.02545	
 landmark	Veruela Municipal Hall		Veruela	8.06948	125.95551	
+landmark	Veterans Industrial Complex	Veterans Center	near Taguig	14.51049	121.04282	
 landmark	Veterans Memorial Medical Center		Quezon City	14.65651	121.04005	
 landmark	Veterans Village		Quezon City	14.65363	121.02444	
 landmark	Viacrucis Medical Hospital		Bansalan	6.78760	125.21015	
@@ -20951,6 +21090,7 @@ landmark	Virac Municipal Hall		Virac	13.57964	124.23137
 landmark	Virac Town Center		Virac	13.57986	124.22845	
 landmark	Virgen Milagrosa University Foundation Hospital		San Carlos	15.92040	120.34168	
 landmark	Virgen de los Remedios Barangay Hall		Bamban	15.29773	120.58702	
+landmark	Visayas Brackish Aquaculture Center		near Zarraga	10.78855	122.63466	
 landmark	VisayasMed Hospital		Cebu City	10.30646	123.89511	
 landmark	Vista Mall Antipolo		Antipolo	14.57017	121.17836	
 landmark	Vista Mall Davao		Davao City	7.08681	125.50834	
@@ -21032,14 +21172,18 @@ landmark	Wao District Hospital		Wao	7.63812	124.72205
 landmark	Wao Municipal Hall		Wao	7.63834	124.72337	
 landmark	Wasag Barangay Hall		Palimbang	6.27543	124.16157	
 landmark	Washington Barangay Hall		Surigao City	9.78540	125.48755	
+landmark	Washington Place Commercial Complex		near Dasmariñas	14.27597	120.96582	
+landmark	Washington Place Training Center		Dasmariñas	14.27471	120.96594	
 landmark	Wasian Barangay Hall	Wasi-an Barangay Hall	Rosario	8.32275	126.00899	
 landmark	Watergate Centre		Butuan City	8.95100	125.52935	
-landmark	Watsons Distribution Center		near Carmona	14.28971	121.08439	
+landmark	Watsons Distribution Center		near Biñan	14.28971	121.08439	
 landmark	Wawa Barangay Hall		Balagtas	14.81769	120.90623	
 landmark	Wawa Barangay Hall		Batangas City	13.74191	121.05224	
 landmark	Wawa Barangay Hall		Lumban	14.30584	121.45894	
 landmark	Wawandue Barangay Hall		Subic	14.87809	120.23088	
 landmark	Wawang Pulo Barangay Hall		Valenzuela	14.73360	120.92773	
+landmark	WebJet Complex		near Bacoor	14.36799	120.98099	
+landmark	Welborne Industrial Park		near Carmona	14.28741	121.01407	
 landmark	Wellcome Mart		Basista	15.85265	120.40445	
 landmark	Wellcome Plaza		Pasay	14.54693	120.99910	
 landmark	Wenceslao Barangay Hall		Caba	16.45526	120.33270	
@@ -21064,7 +21208,7 @@ landmark	Western Mindoro Medical Center		San Jose	12.35342	121.06532
 landmark	Western Pangasinan District Hospital		Alaminos	16.16541	119.98616	
 landmark	Western Poblacion Barangay Hall		Poro	10.63338	124.40359	
 landmark	Western Poblacion Barangay Hall		near Lopez Jaena	8.55245	123.76127	
-landmark	Western Visayas Integrated Agricultural Research Center		near Leganes	10.77110	122.58087	
+landmark	Western Visayas Integrated Agricultural Research Center		near Iloilo City	10.77110	122.58087	
 landmark	Western Visayas Medical Center		Iloilo City	10.71881	122.54179	
 landmark	Western Visayas Sanitarium and General Hospital		near Santa Barbara	10.81366	122.52631	
 landmark	Westlake Medical Center		San Pedro	14.34690	121.06533	
@@ -21073,6 +21217,7 @@ landmark	White Beach Barangay Hall		near Dinagat	9.95910	125.59079
 landmark	Wilcon City Center		Quezon City	14.66637	121.04240	
 landmark	Wilfredo C. Aquino Barangay Hall		Davao City	7.08838	125.62559	
 landmark	Wilfredo C. Palma Memorial Hospital		Diplahan	7.68280	122.97995	
+landmark	Willim IndComPark		near Malabon	14.68645	120.95054	
 landmark	WinWin Mall		Naga	13.61510	123.18960	
 landmark	Wines Barangay Hall		Davao City	7.19287	125.38972	
 landmark	Women’s and Children’s Community Hospital		Mandaue	10.34142	123.92930	
@@ -21105,7 +21250,7 @@ landmark	Ynares Community Hospital		Pililla	14.48167	121.30587
 landmark	Yosemite Builders' Park		near Calumpit	14.88263	120.79075	
 landmark	Youka		near Naga	10.20685	123.75772	
 landmark	Youngfield Barangay Hall		Tacloban	11.23684	125.00093	
-landmark	Yspacio Creative Park		near General Trias	14.37508	120.92573	
+landmark	Yspacio Creative Park		near Imus	14.37508	120.92573	
 landmark	Ytaya Barangay Hall		Lazi	9.12699	123.58256	
 landmark	Yubenco		Zamboanga City	6.95548	121.95363	
 landmark	Yubengco Star Mall		Zamboanga City	6.93524	122.09199	
@@ -21123,6 +21268,7 @@ landmark	Zamboanga City Medical Center		Zamboanga City	6.90683	122.08132
 landmark	Zamboanga City Puericulture Hospital		Zamboanga City	6.90733	122.07581	
 landmark	Zamboanga Del Norte Medical Center		Dipolog	8.60475	123.34860	
 landmark	Zamboanga Doctors' Hospital		Zamboanga City	6.91523	122.08016	
+landmark	Zamboanga Ecozone	ZamboEcozone; Zamboanga Freeport	Zamboanga City	7.00333	121.92677	
 landmark	Zamboanga Fish Port Complex		Zamboanga City	7.07087	122.21243	
 landmark	Zamboanga Peninsula Medical Center	ZamPen Medical Center	Zamboanga City	6.93998	122.09198	
 landmark	Zamboanga Regional Medical Center		Zamboanga City	6.96591	122.13286	
@@ -23608,7 +23754,7 @@ school	University of Saint La Salle - Health Science Campus		Bacolod	10.67315	12
 school	University of Saint Louis		Tuguegarao	17.64362	121.74083	
 school	University of Saint Louis Tuguegarao		Tuguegarao	17.61015	121.72331	
 school	University of San Agustin		Iloilo City	10.69946	122.56300	
-school	University of San Carlos Downtown Campus		Cebu City	10.29948	123.89890	
+school	University of San Carlos Downtown Campus	USC; USC Downtown	Cebu City	10.29948	123.89890	1
 school	University of San Carlos Talamban Campus	USC Talamban Campus	Cebu City	10.35583	123.90894	
 school	University of San Jose Recoletos - Basak Campus		Cebu City	10.29007	123.86158	
 school	University of San Jose-Recoletos		Cebu City	10.29404	123.89748	
@@ -25982,7 +26128,6 @@ work	Alacaak Barangay Disaster Risk Reduction and Management Committee	Alacaak B
 work	Alacaak Local Government Unit		Santa Cruz	13.13089	120.73219	
 work	Alagao Barangay Disaster Risk Reduction and Management Committee	Alagao BDRRMC	San Ildefonso	15.05021	121.04494	
 work	Alaminos City Legislative Office		Alaminos	16.15511	119.97910	
-work	Alaminos City Water District		Alaminos	16.16473	119.96250	
 work	Alaminos Water District		Alaminos	16.15645	119.97853	
 work	Alay Buhay Community Development Foundation Inc.		Quezon City	14.63261	121.02731	
 work	Alay Buhay Community Development Foundation Incorporated		Quezon City	14.63253	121.02951	
@@ -26809,7 +26954,6 @@ work	Bangko Sentral ng Pilipinas (Printing Machinery)		Quezon City	14.64299	121.
 work	Bangko Sentral ng Pilipinas - Iloilo		Iloilo City	10.69893	122.56802	
 work	Bangko Sentral ng Pilipinas - La Union Regional Office		San Fernando	16.61109	120.31763	
 work	Bangko Sentral ng Pilipinas - Regional Office 2		Tuguegarao	17.65446	121.74875	
-work	Bangko Sentral ng Pilipinas Security Plant Complex		Quezon City	14.64288	121.04599	
 work	Bangko Sentral ng Pilpinas		Cagayan de Oro	8.48590	124.64875	
 work	Bangsamoro Economic Development Council		Kiamba	5.98872	124.62627	
 work	Bangsamoro Liaison Office in Metro Manila		Makati	14.55633	121.01846	
@@ -28801,7 +28945,6 @@ work	Coast Guard Weapons, Electronics and Information System Service Command	CGW
 work	Coast Guard Western Visayas District Headquarters		Iloilo City	10.69616	122.58651	
 work	Coast-guard Substation Aringay		Aringay	16.40835	120.33292	
 work	Coastal Resource Management Interpretative Center		near Masbate City	12.37168	123.62252	
-work	Coastal Resources and Ecoutourism Research, Development and Extension Center		Minglanilla	10.32216	123.77572	
 work	Coastal cargo		Quezon City	14.64572	121.00669	
 work	Coastguard		Malapatan	5.96912	125.28490	
 work	Coastguard		Tagbilaran	9.64397	123.85232	
@@ -29427,7 +29570,6 @@ work	DENR-CENRO Tubay		near Tubay	9.16158	125.56181
 work	DENR-ERDS Watershed And Water Resources Research Center		Baguio	16.38742	120.61365	
 work	DENR-LMS		Albuera	10.97718	124.74911	
 work	DENR-MENRO		near Hinundayan	10.35211	125.25311	
-work	DENR-NCR National Ecology Center		Quezon City	14.64479	121.04669	
 work	DENR-PAWB		Magdiwang	12.48283	122.54991	
 work	DENR-PENRO		near Bayombong	16.48688	121.15986	
 work	DENR-PENRO Batangas		Batangas City	13.77026	121.06573	
@@ -29646,7 +29788,6 @@ work	DPWH Aklan District Engineering Office		Kalibo	11.70960	122.37037
 work	DPWH Antique		San Jose de Buenavista	10.74667	121.93787	
 work	DPWH Area Equipment Section		Roxas City	11.51188	122.75434	
 work	DPWH Bacolod District		Bacolod	10.65378	122.95394	
-work	DPWH Batangas 3rd District Engineering Office		Tanauan	14.09015	121.14501	
 work	DPWH Benguet Second District Engineering Field Office		near Atok	16.64010	120.77371	
 work	DPWH Bulacan 2nd District Engineering Office		Santa Maria	14.88624	120.99917	
 work	DPWH Bulacan 2nd District-Satellite Office		San Rafael	14.97020	120.92468	
@@ -29676,7 +29817,6 @@ work	DPWH Lanao del Sur 2nd District Engineering Office		near Malabang	7.61953	1
 work	DPWH Las Piñas-Muntinlupa District Engineering Office		Manila	14.59450	120.96657	
 work	DPWH Lower Kalinga DEO		near Tabuk	17.40293	121.44137	
 work	DPWH Malabon-Navotas District Engineering Office	DPWH Malabon-Navotas	Navotas	14.65278	120.95089	
-work	DPWH Metro Manila 1st Engineering District Office		Pasig	14.59162	121.09101	
 work	DPWH National Capital Region		Manila	14.59461	120.96630	
 work	DPWH Negros Occidental 1st District Engineering Office		Talisay	10.71805	122.96049	
 work	DPWH Negros Occidental 2nd District Engineering Office	DPWH Negros Occidental 2nd DEO	Binalbagan	10.19658	122.86233	
@@ -29695,7 +29835,6 @@ work	DPWH Regional Office 1 Motorpool		Bauang	16.52636	120.34022
 work	DPWH Regional Office IV-A		Calamba	14.21234	121.12830	
 work	DPWH Regional Office IV-B		Quezon City	14.63696	121.04315	
 work	DPWH Regional Office VII	DPWH Region Office	Cebu City	10.26316	123.87098	
-work	DPWH Samar 2nd District Engineering Office	DPWH Samar 2nd District	Catbalogan	11.77229	124.88736	
 work	DPWH San Agustin Sub-Office		San Agustin	12.56714	122.13366	
 work	DPWH Sarangani		near Alabel	6.05942	125.28476	
 work	DPWH Second District		Dumangas	10.84416	122.65814	
@@ -34990,7 +35129,6 @@ work	Metropolitan Manila Development Authority		Makati	14.56115	121.04301
 work	Metropolitan Trial Court - Branch 214		Mandaluyong	14.57772	121.03436	
 work	Metropolitan Trial Court Branch 57	METC Branch 57	San Juan	14.60441	121.03208	
 work	Metropolitan Trial Court Branch 58	METC Branch 58	San Juan	14.60446	121.03220	
-work	Metropolitan Tuguegarao Water District		Tuguegarao	17.62208	121.72167	
 work	MetropolitanTrial Court, Branch 81	RTC/MTC/MTCC Branch 81	Valenzuela	14.69410	120.96915	
 work	Metrowear Inc.		Lapu-Lapu	10.32401	123.98553	
 work	MevBuilt		Quezon City	14.69548	121.04853	
@@ -35381,7 +35519,7 @@ work	NAC Cargo		Manila	14.59807	120.97379
 work	NAMARCO		Don Carlos	7.68523	124.96488	
 work	NAMRIA - Hydrography Branch		Manila	14.59814	120.97264	
 work	NANTECH		Antipolo	14.56690	121.18110	
-work	NAPOCOR		near San Manuel	16.12923	120.68213	
+work	NAPOCOR		near San Nicolas	16.12923	120.68213	
 work	NAPOLCOM - RO2		Tuguegarao	17.65467	121.75277	
 work	NAPOLCOM-Regional Office 9		near Pagadian	7.83283	123.42990	
 work	NAPOLCOM8		Tacloban	11.21824	125.00600	
@@ -35500,7 +35638,7 @@ work	NORFIL Foundation Inc.		Quezon City	14.63074	121.02054
 work	NORSAM Builders		Catarman	12.48324	124.63644	
 work	NORSAMELCO		near Bobon	12.50956	124.59042	
 work	NOW OUtsourcing Services		Davao City	7.05374	125.59739	
-work	NPC Flood Forecasting and Warning Center for Dam Operations		near San Manuel	16.13228	120.67950	
+work	NPC Flood Forecasting and Warning Center for Dam Operations		near San Nicolas	16.13228	120.67950	
 work	NPCA		Mariveles	14.49552	120.60590	
 work	NQM Derma		Legazpi	13.14494	123.74991	
 work	NRU Trading		Dumaguete	9.29972	123.30779	
@@ -36469,7 +36607,7 @@ work	PAGIBIG		near Pagadian	7.82486	123.43714
 work	PAGIBIG FUND - Kalibo Extension Office		Kalibo	11.70229	122.36674	
 work	PAMANA Barongis		Palimbang	6.16769	124.24451	
 work	PAMANA Water District - Pagadian		near Pagadian	7.82581	123.43544	
-work	PANELCO III		near San Manuel	16.06268	120.65861	
+work	PANELCO III		near Binalonan	16.06268	120.65861	
 work	PANELCO III Northern Area Office		Binalonan	16.04528	120.58582	
 work	PANTAY Pilipinas		Quezon City	14.64462	121.05781	
 work	PAO - Malolos		Malolos	14.85605	120.81569	
@@ -37384,7 +37522,6 @@ work	PhilHealth Regional Office Caraga		Butuan	8.94275	125.51602
 work	PhilHealth Regional Office NCR North		Caloocan	14.65497	120.98354	
 work	PhilHealth Regional Office VII		Bais	9.59033	123.11939	
 work	PhilHealth Soccsksargen		Koronadal	6.45165	124.87894	
-work	PhilJA Training Center		Tagaytay	14.11632	120.95717	
 work	PhilLife		Quezon City	14.61658	121.05406	
 work	PhilLife		San Fernando	15.03733	120.68236	
 work	PhilLife Financial		Imus	14.43018	120.94553	
@@ -37531,7 +37668,7 @@ work	Philippine Coconut Authority		Legazpi	13.14307	123.72669
 work	Philippine Coconut Authority		Tandag	9.06944	126.19318	
 work	Philippine Coconut Authority		Zamboanga City	6.90352	122.07869	
 work	Philippine Coconut Authority		near Hinundayan	10.35178	125.25317	
-work	Philippine Coconut Authority		near Mapandan	15.97994	120.46894	
+work	Philippine Coconut Authority		near Urdaneta	15.97994	120.46894	
 work	Philippine Coconut Authority	PCA	Davao City	7.06895	125.49600	
 work	Philippine Coconut Authority	PCA	Palo	11.17463	125.00814	
 work	Philippine Coconut Authority - Albay Research Center		near Guinobatan	13.21692	123.57366	
@@ -38588,7 +38725,7 @@ work	Region 12 Public Safety Batallion		Cotabato City	7.20194	124.24404
 work	Region XII Disaster Risk Reduction Management Office		Cotabato City	7.19566	124.24574	
 work	Regional Agrarian Reform Adjudicator		Davao City	7.07248	125.52270	
 work	Regional Animal Disease Diagnostic Laboratory		Tacloban	11.25048	125.00588	
-work	Regional Animal Disease Diagnostic Laboratory		near Mapandan	15.98173	120.46435	
+work	Regional Animal Disease Diagnostic Laboratory		near Urdaneta	15.98173	120.46435	
 work	Regional Animal Diseases and Diagnostic Laboratory 6 (RADDL)		Iloilo City	10.69204	122.58223	
 work	Regional Board of Investments		Cotabato City	7.19776	124.24715	
 work	Regional Climate Change Research Center		Baybay	10.74758	124.79722	
@@ -39416,8 +39553,8 @@ work	San Roque Barangay Hall		Buenavista	10.67886	122.65478
 work	San Roque Barangay Hall		near San Juan	10.26733	125.17830	
 work	San Roque Chapel		Batangas City	13.76771	121.15068	
 work	San Roque Coast Guard Sub-station		Maco	7.34957	125.85517	
-work	San Roque Dam Admin		near San Manuel	16.12883	120.68206	
-work	San Roque Dam Admin office		near San Manuel	16.13018	120.67936	
+work	San Roque Dam Admin		near San Nicolas	16.12883	120.68206	
+work	San Roque Dam Admin office		near San Nicolas	16.13018	120.67936	
 work	San Roque Local Government Unit		Hilongos	10.36256	124.77003	
 work	San Roque Parish Office		Lemery	13.88326	120.91322	
 work	San Roque Parish Office		Muntinlupa	14.41857	121.04828	
@@ -41866,7 +42003,7 @@ work	Sangguniang Pambarangay ng Milagrosa		Quezon City	14.62176	121.07094
 work	Sangguniang Pambarangay ng Miligan		Molave	8.07783	123.45860	
 work	Sangguniang Pambarangay ng Minalulan		Maria	9.12354	123.67583	
 work	Sangguniang Pambarangay ng Minane		Concepcion	15.31879	120.64880	
-work	Sangguniang Pambarangay ng Minien West		near Mapandan	15.97908	120.47223	
+work	Sangguniang Pambarangay ng Minien West		near Urdaneta	15.97908	120.47223	
 work	Sangguniang Pambarangay ng Minolos		Barili	10.10325	123.47342	
 work	Sangguniang Pambarangay ng Minsulao		Siay	7.73101	122.95148	
 work	Sangguniang Pambarangay ng Miputak		Dipolog	8.58430	123.33827	
@@ -42508,7 +42645,7 @@ work	Sangguniang Pambarangay ng Taytay		near Loboc	9.62775	124.03508
 work	Sangguniang Pambarangay ng Tayud		Consolacion	10.36292	123.98256	
 work	Sangguniang Pambarangay ng Tayud		Liloan	10.38199	123.99647	
 work	Sangguniang Pambarangay ng Teachers Village West		Quezon City	14.64579	121.06084	
-work	Sangguniang Pambarangay ng Tebag East		near Mapandan	15.98025	120.46809	
+work	Sangguniang Pambarangay ng Tebag East		near Urdaneta	15.98025	120.46809	
 work	Sangguniang Pambarangay ng Tejero		Jagna	9.65606	124.37154	
 work	Sangguniang Pambarangay ng Telaje		Tandag	9.07260	126.19221	
 work	Sangguniang Pambarangay ng Teniente Benito		near Tubungan	10.76671	122.31927	
