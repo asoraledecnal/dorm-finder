@@ -3,12 +3,12 @@
 Compare the real monthly cost of dorms you have already found. For Android and the web. It works offline and has no account.
 
 **Website:** https://asoraledecnal.github.io/dorm-finder/  
-**Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases)  
+**Android:** [download the APK](https://github.com/asoraledecnal/dorm-finder/releases) for Android 7 or later ([why older phones are supported](older-android/README.md))  
 **Help:** [user guide](docs/user-guide.md)
 
 ![Dorm Finder on a phone-sized screen](docs/images/phone.png)
 
-Status: 0.9.0, a test version. The automated tests pass. Tests on a real phone and with students are not done yet.
+Status: 0.9.1, a test version. The website is still 0.9.0, with the same features. The automated tests pass. Tests on a real phone and with students are not done yet.
 
 **Real monthly cost = rent + water + electricity + Wi-Fi + monthly fare.** The deposit is shown separately.
 
@@ -29,7 +29,7 @@ flutter pub get
 dart run build_runner build      # creates lib/data/database.g.dart
 flutter analyze
 flutter test
-flutter build apk --release --target-platform android-arm64
+flutter build apk --release --target-platform android-arm,android-arm64
 python3 tool/build_web.py        # website in build/web
 ```
 
@@ -58,6 +58,7 @@ and answers.
 | `lib/screens/` | All screens |
 | `web/` | Offline support (`sw.js`, `offline.js`) and the browser database files |
 | `test/` | Automated tests |
+| `older-android/` | Why and how the app supports older Android phones |
 
 ## Documents
 
@@ -76,6 +77,7 @@ and removed Windows. The agents' documents still mention Windows.
 
 Changes from the design:
 
+- The oldest Android version is 7, not 10. See [older Android phones](older-android/README.md).
 - A fifth small table remembers which dorm an open camera belongs to, so a photo is not lost if Android closes the app.
 - The website's security policy is in `index.html`, so it works on hosts that do not allow custom headers.
 

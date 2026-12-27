@@ -1,6 +1,7 @@
-# Test results, version 0.9.0
+# Test results, version 0.9.1
 
-Checked December 26 and 27, 2026.
+Checked December 26 and 27, 2026. The automated tests and the APK checks are for 0.9.1. The line coverage and the Chrome
+tests are from 0.9.0, which has the same app code except for the version number.
 
 **Release decision: not ready for 1.0.0.** The automated and Chrome tests pass. Tests on a real phone and with students are
 not done.
@@ -39,7 +40,10 @@ GitHub Pages was slow.
 |---|---|
 | No internet or camera permission | Pass |
 | Backup is off, with rules against cloud backup and device transfer | Pass |
-| Android 10 is the oldest version allowed | Pass |
+| Android 7 is the oldest version allowed (0.9.0: Android 10) | Pass |
+| 32-bit and 64-bit ARM code is included | Pass |
+
+Version 0.9.0 did not install on an old phone. See [older Android phones](../older-android/README.md).
 
 ## Not done
 

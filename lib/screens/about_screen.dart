@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'compare_screen.dart';
 
-const appVersion = '0.9.0';
+const appVersion = '0.9.1';
 
 /// The privacy notice and data loss warnings (FR-19).
 const aboutSections = [

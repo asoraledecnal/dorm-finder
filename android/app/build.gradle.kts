@@ -29,7 +29,7 @@ android {
         applicationId = "io.github.asoraledecnal.dorm_finder"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = 29 // Android 10 (NFR-11)
+        minSdk = 24 // Android 7, for older phones (NFR-11 asked for Android 10)
         targetSdk = flutter.targetSdkVersion
         // Uses the version code from pubspec.yaml. When using split APKs, 1000 * ABI_VERSION
         // is added automatically by Flutter. (https://developer.android.com/studio/build/configure-apk-splits#configure-APK-versions)

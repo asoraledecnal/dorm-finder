@@ -8,12 +8,15 @@
 2. Open the file. Android asks you to allow installs from your browser or file app. Allow it, then tap **Install**.
 3. Turn that permission off again after the install.
 
-You need Android 10 or later on a 64-bit ARM phone, which most current phones are.
+You need Android 7 or later. To check, open **Settings**, then **About phone**, then **Android version**.
+
+If Android says **There was a problem parsing the package**, the phone may be older than Android 7, or the download may be
+incomplete. Check the Android version, then download the file again.
 
 **This is a test version.** It is signed with a test key. A later version signed with the final key cannot update it. You
 would have to remove the test version first, and that deletes its data.
 
-To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.9.0.apk`
+To check the download, compare its SHA-256 value with the one on the releases page: `sha256sum dorm-finder-0.9.1.apk`
 
 ## Use the website
 
